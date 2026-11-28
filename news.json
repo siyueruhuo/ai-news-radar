@@ -1,0 +1,162 @@
+[
+  {
+    "title": "200亿美元…史上最贵AI自媒体",
+    "original_title": "200亿美元…史上最贵AI自媒体",
+    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+    "link": "https://www.qbitai.com/2026/11/513577.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "original_title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "summary": "这两天转投Gemini的有福了！",
+    "link": "https://www.qbitai.com/2026/11/513555.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "original_title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+    "link": "https://www.qbitai.com/2026/11/513535.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "original_title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "summary": "这还只是热身",
+    "link": "https://www.qbitai.com/2026/11/513507.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "最新：黎曼猜想证明通过独立验证！",
+    "original_title": "最新：黎曼猜想证明通过独立验证！",
+    "summary": "六种检查全通过",
+    "link": "https://www.qbitai.com/2026/11/513484.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+    "original_title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+    "summary": "为了证明黎曼猜想，他已经准备了十几年",
+    "link": "https://www.qbitai.com/2026/11/513463.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+    "original_title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
+    "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
+    "link": "https://www.qbitai.com/2026/11/513428.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+    "original_title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+    "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
+    "link": "https://www.qbitai.com/2026/11/513352.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795888474,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "Bathys: Advancing Deep Search Agents",
+    "original_title": "Bathys: Advancing Deep Search Agents",
+    "summary": "Deep search is a critical capability for agents tackling complex, open-ended tasks, where solving a problem requires ite",
+    "link": "https://tldr.takara.ai/p/2611.32660",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "PinGround: Pinning Queries to Points for Parallel Grounding in Vision-Language Models",
+    "original_title": "PinGround: Pinning Queries to Points for Parallel Grounding in Vision-Language Models",
+    "summary": "Vision-language models (VLMs) can localize through their text interface, grounding open-vocabulary objects, complex refe",
+    "link": "https://tldr.takara.ai/p/2611.30304",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "Auditing Identity and Timing Signals in Operational Logs",
+    "original_title": "Auditing Identity and Timing Signals in Operational Logs",
+    "summary": "Models that predict events from operational logs, such as sepsis in ICU records or failures in hard drives, can score we",
+    "link": "https://tldr.takara.ai/p/2611.34493",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
+    "original_title": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
+    "summary": "Automated understanding of handwritten Arabic student essays remains challenging due to script complexity and high varia",
+    "link": "https://tldr.takara.ai/p/2611.32211",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
+    "original_title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
+    "summary": "Multimodal retrieval must match dense pages, fine-grained entities, ordered video, and agent tools and memory. Single-ve",
+    "link": "https://tldr.takara.ai/p/2611.32203",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "AXE: AlpaSim E2E Closed Loop Challenge Technical Report",
+    "original_title": "AXE: AlpaSim E2E Closed Loop Challenge Technical Report",
+    "summary": "This report presents a comprehensive pipeline for developing an end-to-end (E2E) autonomous driving model for the Physic",
+    "link": "https://tldr.takara.ai/p/2611.30511",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "AnyCam: Anything Can Represent Camera for Video Generation",
+    "original_title": "AnyCam: Anything Can Represent Camera for Video Generation",
+    "summary": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an ",
+    "link": "https://tldr.takara.ai/p/2611.34944",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  },
+  {
+    "title": "Spec$^2$R: Recovering Emergent Properties in Supervised Vision Transformers",
+    "original_title": "Spec$^2$R: Recovering Emergent Properties in Supervised Vision Transformers",
+    "summary": "Vision Transformers (ViTs) have achieved strong performance across computer vision tasks, but the quality of their learn",
+    "link": "https://tldr.takara.ai/p/2611.31589",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795888479,
+    "date_str": "11-28 17:54"
+  }
+]

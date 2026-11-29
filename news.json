@@ -1,5 +1,115 @@
 [
   {
+    "title": "腾讯AI赛马：WorkBuddy已立",
+    "original_title": "腾讯AI赛马：WorkBuddy已立",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/11/513721.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795964036,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "original_title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/11/513695.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795964036,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
+    "original_title": "机器人也有“三折叠”了！明年量产进家庭",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/11/513654.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795964036,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving",
+    "original_title": "MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving",
+    "summary": "Sparse world models for 4D semantic occupancy forecasting represent scenes with a small set of evolving queries to effic",
+    "link": "https://tldr.takara.ai/p/2611.32745",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "Gaussian Belief Propagation and Periodic Jacobi Matrices on Trees: Spectral Curve, Antibound Poles, and Fixed Points",
+    "original_title": "Gaussian Belief Propagation and Periodic Jacobi Matrices on Trees: Spectral Curve, Antibound Poles, and Fixed Points",
+    "summary": "Diagonal Green functions of a periodic Jacobi operator on a universal covering tree satisfy the scalar Gaussian belief p",
+    "link": "https://tldr.takara.ai/p/2611.29381",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
+    "original_title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
+    "summary": "How does task complexity shape firms' willingness to substitute entry-level labour with artificial intelligence (AI) too",
+    "link": "https://tldr.takara.ai/p/2611.34099",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?",
+    "original_title": "Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?",
+    "summary": "Embodied vision systems rely on complementary sensors to perceive and act as conditions change. Even models that accept ",
+    "link": "https://tldr.takara.ai/p/2611.30836",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems",
+    "original_title": "GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems",
+    "summary": "Sustained Large Language Model (LLM) inference generates significant heat that exacerbates silicon aging and reduces GPU",
+    "link": "https://tldr.takara.ai/p/2611.31737",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "PVFormer: Proper Velocity Transformer for Stable and Scalable Hyperbolic Representation Learning",
+    "original_title": "PVFormer: Proper Velocity Transformer for Stable and Scalable Hyperbolic Representation Learning",
+    "summary": "Hyperbolic representations have shown remarkable success on hierarchical and tree-like data, and Transformers have becom",
+    "link": "https://tldr.takara.ai/p/2611.30785",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning",
+    "original_title": "DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning",
+    "summary": "We present DiaCap, an audiovisual LLM for comprehensive dialogue captioning, which produces the transcript, timestamps, ",
+    "link": "https://tldr.takara.ai/p/2611.33153",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
+    "title": "Anatomy-Aware Pseudo-Labels and Homotopy-Annealed Hausdorff Supervision for Semi-Supervised Pancreas Segmentation",
+    "original_title": "Anatomy-Aware Pseudo-Labels and Homotopy-Annealed Hausdorff Supervision for Semi-Supervised Pancreas Segmentation",
+    "summary": "Confidence-gated co-training assumes that pseudo-label errors are uncertain and concentrated at organ boundaries. We arg",
+    "link": "https://tldr.takara.ai/p/2611.33425",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1795964039,
+    "date_str": "11-29 14:53"
+  },
+  {
     "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
     "original_title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
     "summary": "让安全训练持续获得新的挑战与反馈",

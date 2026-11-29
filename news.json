@@ -1,5 +1,115 @@
 [
   {
+    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "original_title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "summary": "让安全训练持续获得新的挑战与反馈",
+    "link": "https://www.qbitai.com/2026/11/513642.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795928702,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "original_title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "summary": "怕是要被Claude给搅黄了",
+    "link": "https://www.qbitai.com/2026/11/513627.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795928702,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "original_title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "summary": "马斯克：亟需反内鬼机制",
+    "link": "https://www.qbitai.com/2026/11/513611.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1795928702,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "Beyond the AI Black Box (AnjouRan)",
+    "original_title": "Beyond the AI Black Box (AnjouRan)",
+    "summary": "Article URL: <a href=\"https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001\">https://github.com/anjou1975ran-gif/LIHUO-",
+    "link": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+    "original_title": "Code-driven AI illustrations more useful than images from dedicated image models",
+    "summary": "Article URL: <a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">https://simonwillison.net/202",
+    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+    "original_title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+    "summary": "I just ran into this when I posted a \"Show HN\" and tried replying to some comments. I was using AI to help me draft repl",
+    "link": "https://news.ycombinator.com/item?id=50685061",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "FLEY AI Web Version",
+    "original_title": "FLEY AI Web Version",
+    "summary": "Article URL: <a href=\"https://fleyaiweb.netlify.app/\">https://fleyaiweb.netlify.app/</a>\nComments URL: <a href=\"https://",
+    "link": "https://fleyaiweb.netlify.app/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+    "original_title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
+    "summary": "Article URL: <a href=\"https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main\">https://github.com/Aissamohammedi8",
+    "link": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "Learning Smalltalk with AI after reading a 1981 paper",
+    "original_title": "Learning Smalltalk with AI after reading a 1981 paper",
+    "summary": "Article URL: <a href=\"https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html\">https://www.cs.virginia.edu/~eva",
+    "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
+    "original_title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
+    "summary": "Article URL: <a href=\"https://twitter.com/itsnoahd/status/2126815531189596363\">https://twitter.com/itsnoahd/status/21268",
+    "link": "https://twitter.com/itsnoahd/status/2126815531189596363",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
+    "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+    "original_title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+    "summary": "Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1795928724,
+    "date_str": "11-29 05:05"
+  },
+  {
     "title": "200亿美元…史上最贵AI自媒体",
     "original_title": "200亿美元…史上最贵AI自媒体",
     "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",

@@ -1,5 +1,215 @@
 [
   {
+    "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+    "original_title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+    "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+    "link": "https://www.qbitai.com/2026/12/514127.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796116363,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+    "original_title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+    "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+    "link": "https://www.qbitai.com/2026/12/514115.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796116363,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+    "original_title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+    "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+    "link": "https://www.qbitai.com/2026/12/514071.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796116363,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+    "original_title": "赛场煮饺子、机器人求签卜卦，自变量这届具身黑客松有点超前…",
+    "summary": "不必从头训模型",
+    "link": "https://www.qbitai.com/2026/12/514038.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796116363,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+    "original_title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+    "summary": "全球AI前沿研究，又盯上了游戏",
+    "link": "https://www.qbitai.com/2026/12/514008.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796116363,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "After the trace: what 1,085 Reddit comments reveal about debugging AI agents",
+    "original_title": "After the trace: what 1,085 Reddit comments reveal about debugging AI agents",
+    "summary": "Article URL: <a href=\"https://traceroot.ai/blog/2026-10-06-after-the-trace-reddit-agent-debugging\">https://traceroot.ai/",
+    "link": "https://traceroot.ai/blog/2026-10-06-after-the-trace-reddit-agent-debugging",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "It seems a Gemini ban might not be limited to just Gemini",
+    "original_title": "It seems a Gemini ban might not be limited to just Gemini",
+    "summary": "Article URL: <a href=\"https://flaviocopes.com/google-ai-account-bans/\">https://flaviocopes.com/google-ai-account-bans/</",
+    "link": "https://flaviocopes.com/google-ai-account-bans/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "AI infrastructure security: Taking over a vector database without credentials",
+    "original_title": "AI infrastructure security: Taking over a vector database without credentials",
+    "summary": "Article URL: <a href=\"https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/\">https://re",
+    "link": "https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+    "original_title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+    "summary": "Article URL: <a href=\"https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure\">https://github.com/grfdsasdvef/awe",
+    "link": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Communion of Saints: The Dawn of an LLM New Age",
+    "original_title": "Communion of Saints: The Dawn of an LLM New Age",
+    "summary": "Article URL: <a href=\"https://harpers.org/archive/2026/11/communion-saints-sam-kestenbaum-chatbot-spirituality/\">https:/",
+    "link": "https://harpers.org/archive/2026/11/communion-saints-sam-kestenbaum-chatbot-spirituality/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+    "original_title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+    "summary": "Article URL: <a href=\"https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-stand",
+    "link": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Ask HN: How do you keep up with AI?",
+    "original_title": "Ask HN: How do you keep up with AI?",
+    "summary": "Hi, I'm overwhelmed with new findings, usecases, strategies etc. in AI field. How do you keep up with it, do you guys ha",
+    "link": "https://news.ycombinator.com/item?id=50711426",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
+    "original_title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
+    "summary": "Article URL: <a href=\"https://twitter.com/jdlichtman/status/2127576567090188736\">https://twitter.com/jdlichtman/status/2",
+    "link": "https://twitter.com/jdlichtman/status/2127576567090188736",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
+    "original_title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
+    "summary": "Dynamic obstacle avoidance is essential for safely deploying humanoid robots in real-world environments, where rapidly a",
+    "link": "https://tldr.takara.ai/p/2611.32642",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs",
+    "original_title": "Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs",
+    "summary": "A watermark lets the provider of a language model recognise the text its model wrote, which matters more as generated te",
+    "link": "https://tldr.takara.ai/p/2611.34505",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Rethinking Unsupervised Cross-Modal Homography Estimation:Spatially Aware Representations and Geometric Consistency Learning",
+    "original_title": "Rethinking Unsupervised Cross-Modal Homography Estimation:Spatially Aware Representations and Geometric Consistency Learning",
+    "summary": "Unsupervised cross-modal homography estimation is challenging because appearance differences obscure shared geometric st",
+    "link": "https://tldr.takara.ai/p/2611.34021",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "LiteCalib: Fast, Model-Agnostic Single-View Camera Calibration",
+    "original_title": "LiteCalib: Fast, Model-Agnostic Single-View Camera Calibration",
+    "summary": "Recent learning-based methods for single-image camera calibration rely on predicting dense per-pixel fields as an interm",
+    "link": "https://tldr.takara.ai/p/2611.36291",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Wi-Fi Enabled Edge Intelligence Framework for Smart City Traffic Monitoring using Low-Power IoT Cameras",
+    "original_title": "Wi-Fi Enabled Edge Intelligence Framework for Smart City Traffic Monitoring using Low-Power IoT Cameras",
+    "summary": "Real-time traffic monitoring in smart cities demands ultra-low latency processing to support time-critical decisions suc",
+    "link": "https://tldr.takara.ai/p/2611.32517",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+    "original_title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+    "summary": "Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world softwa",
+    "link": "https://tldr.takara.ai/p/2611.36559",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models",
+    "original_title": "TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models",
+    "summary": "Selective attention reduces the number of key-value (KV) entries used by streaming video-language models, but finding th",
+    "link": "https://tldr.takara.ai/p/2611.35568",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
+    "title": "Linear Probes Can Guide: Training-Free Control of Representation Generators",
+    "original_title": "Linear Probes Can Guide: Training-Free Control of Representation Generators",
+    "summary": "Representation-space generative models, such as Representation Autoencoders (RAEs), leverage pretrained vision foundatio",
+    "link": "https://tldr.takara.ai/p/2611.33037",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796116369,
+    "date_str": "12-01 09:12"
+  },
+  {
     "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
     "original_title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
     "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",

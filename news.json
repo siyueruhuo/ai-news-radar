@@ -1,5 +1,85 @@
 [
   {
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "original_title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "summary": "万亿参数，2200 Token/s",
+    "link": "https://www.qbitai.com/2026/12/514404.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "original_title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+    "link": "https://www.qbitai.com/2026/12/514400.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
+    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+    "original_title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+    "summary": "12月9日，锁定MEET2027智能未来大会",
+    "link": "https://www.qbitai.com/2026/12/514391.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
+    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+    "original_title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+    "summary": "李斌：蔚来在国内还有翻倍空间",
+    "link": "https://www.qbitai.com/2026/12/514369.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
+    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "original_title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "summary": "明年要把72颗Rubin送进太空",
+    "link": "https://www.qbitai.com/2026/12/514331.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
+    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+    "original_title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+    "summary": "“造车不是主要瓶颈了”",
+    "link": "https://www.qbitai.com/2026/12/514312.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
+    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+    "original_title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+    "summary": "技术红利正在向建模之外的制作链条扩散。",
+    "link": "https://www.qbitai.com/2026/12/514272.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
+    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+    "original_title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+    "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+    "link": "https://www.qbitai.com/2026/12/514239.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796196564,
+    "date_str": "12-02 07:29"
+  },
+  {
     "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
     "original_title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
     "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",

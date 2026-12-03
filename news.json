@@ -1,5 +1,165 @@
 [
   {
+    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "original_title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "summary": "AI数据行业的游戏规则变了",
+    "link": "https://www.qbitai.com/2026/12/514545.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+    "original_title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+    "summary": "魏牌迈向全动力布局",
+    "link": "https://www.qbitai.com/2026/12/514540.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+    "original_title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+    "summary": "跻身300B量级第一梯队",
+    "link": "https://www.qbitai.com/2026/12/514531.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+    "original_title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+    "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+    "link": "https://www.qbitai.com/2026/12/514527.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+    "original_title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+    "summary": "人类不在，AI先替老马小播（ber）一会儿～",
+    "link": "https://www.qbitai.com/2026/12/514522.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+    "original_title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+    "summary": "一次性看懂中国人工智能的全貌",
+    "link": "https://www.qbitai.com/2026/12/514512.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "啥？连影视飓风也开始做benchmark了？",
+    "original_title": "啥？连影视飓风也开始做benchmark了？",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/514496.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+    "original_title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+    "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+    "link": "https://www.qbitai.com/2026/12/514476.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796291044,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+    "original_title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+    "summary": "Knowledge Distillation (KD) is widely adopted to compress Large Language Models (LLMs) by aligning the output distributi",
+    "link": "https://tldr.takara.ai/p/2612.03091",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
+    "original_title": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
+    "summary": "Video understanding is a fundamental capability of video large language models (Video-LLMs), yet existing benchmarks lar",
+    "link": "https://tldr.takara.ai/p/2612.03202",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "WatchWeave: Concurrent Proactive Perception and Transactional Action over Streaming Video",
+    "original_title": "WatchWeave: Concurrent Proactive Perception and Transactional Action over Streaming Video",
+    "summary": "Streaming video assistants must sustain user requests across ongoing observations, intervening questions, and instructio",
+    "link": "https://tldr.takara.ai/p/2612.03640",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
+    "original_title": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
+    "summary": "We present Nuqta OCR, two open-weights vision-language models for Arabic document OCR, at 0.89B and 4.75B parameters. Bo",
+    "link": "https://tldr.takara.ai/p/2612.03484",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
+    "original_title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
+    "summary": "A large-scale quantum computer would break the public-key cryptography that protects today's communications, and NIST ha",
+    "link": "https://tldr.takara.ai/p/2612.03088",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+    "original_title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+    "summary": "In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquir",
+    "link": "https://tldr.takara.ai/p/2612.03266",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry",
+    "original_title": "H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry",
+    "summary": "Recovering metric geometry from a single image remains challenging for monocular depth and point-map estimators. Human b",
+    "link": "https://tldr.takara.ai/p/2612.03132",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
+    "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+    "original_title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+    "summary": "Speculative decoding speeds up large language models: a small drafter proposes several tokens, and the target model veri",
+    "link": "https://tldr.takara.ai/p/2612.03576",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796291051,
+    "date_str": "12-03 09:44"
+  },
+  {
     "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
     "original_title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
     "summary": "万亿参数，2200 Token/s",

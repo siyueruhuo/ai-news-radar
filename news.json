@@ -1,5 +1,55 @@
 [
   {
+    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "original_title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/515018.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796402166,
+    "date_str": "12-04 16:36"
+  },
+  {
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "original_title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "summary": "全组共用一个AI同事，超丝滑！",
+    "link": "https://www.qbitai.com/2026/12/514978.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796402166,
+    "date_str": "12-04 16:36"
+  },
+  {
+    "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+    "original_title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+    "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+    "link": "https://www.qbitai.com/2026/12/514970.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796402166,
+    "date_str": "12-04 16:36"
+  },
+  {
+    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+    "original_title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+    "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+    "link": "https://www.qbitai.com/2026/12/514935.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796402166,
+    "date_str": "12-04 16:36"
+  },
+  {
+    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+    "original_title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+    "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+    "link": "https://www.qbitai.com/2026/12/514932.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796402166,
+    "date_str": "12-04 16:36"
+  },
+  {
     "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
     "original_title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
     "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
@@ -1144,46 +1194,6 @@
     "original_title": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
     "summary": "Automated understanding of handwritten Arabic student essays remains challenging due to script complexity and high varia",
     "link": "https://tldr.takara.ai/p/2611.32211",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
-    "original_title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
-    "summary": "Multimodal retrieval must match dense pages, fine-grained entities, ordered video, and agent tools and memory. Single-ve",
-    "link": "https://tldr.takara.ai/p/2611.32203",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "AXE: AlpaSim E2E Closed Loop Challenge Technical Report",
-    "original_title": "AXE: AlpaSim E2E Closed Loop Challenge Technical Report",
-    "summary": "This report presents a comprehensive pipeline for developing an end-to-end (E2E) autonomous driving model for the Physic",
-    "link": "https://tldr.takara.ai/p/2611.30511",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "AnyCam: Anything Can Represent Camera for Video Generation",
-    "original_title": "AnyCam: Anything Can Represent Camera for Video Generation",
-    "summary": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an ",
-    "link": "https://tldr.takara.ai/p/2611.34944",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "Spec$^2$R: Recovering Emergent Properties in Supervised Vision Transformers",
-    "original_title": "Spec$^2$R: Recovering Emergent Properties in Supervised Vision Transformers",
-    "summary": "Vision Transformers (ViTs) have achieved strong performance across computer vision tasks, but the quality of their learn",
-    "link": "https://tldr.takara.ai/p/2611.31589",
     "source": "HuggingFace Papers",
     "category": "开源论文",
     "timestamp": 1795888479,

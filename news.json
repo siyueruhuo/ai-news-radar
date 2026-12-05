@@ -1,5 +1,85 @@
 [
   {
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "original_title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "summary": "循环放进编码器，真的更有用吗？",
+    "link": "https://www.qbitai.com/2026/12/515552.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "original_title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "summary": "Anthropic公开历代Claude训练底牌",
+    "link": "https://www.qbitai.com/2026/12/515539.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "original_title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "summary": "1999年，Agent就得有记忆了",
+    "link": "https://www.qbitai.com/2026/12/515519.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "original_title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "summary": "两条技术路线，寻找四维空间的反例",
+    "link": "https://www.qbitai.com/2026/12/515507.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "original_title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+    "link": "https://www.qbitai.com/2026/12/515458.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
+    "title": "最新研究：失眠怕不是缺维D了",
+    "original_title": "最新研究：失眠怕不是缺维D了",
+    "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+    "link": "https://www.qbitai.com/2026/12/515422.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
+    "title": "Claude之父：黄仁勋是个贪婪的人",
+    "original_title": "Claude之父：黄仁勋是个贪婪的人",
+    "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+    "link": "https://www.qbitai.com/2026/12/515393.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "original_title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+    "link": "https://www.qbitai.com/2026/12/515122.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796465006,
+    "date_str": "12-05 10:03"
+  },
+  {
     "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
     "original_title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
     "summary": "",
@@ -1117,86 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "最新：黎曼猜想证明通过独立验证！",
-    "original_title": "最新：黎曼猜想证明通过独立验证！",
-    "summary": "六种检查全通过",
-    "link": "https://www.qbitai.com/2026/11/513484.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-    "original_title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-    "summary": "为了证明黎曼猜想，他已经准备了十几年",
-    "link": "https://www.qbitai.com/2026/11/513463.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-    "original_title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-    "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-    "link": "https://www.qbitai.com/2026/11/513428.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-    "original_title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-    "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-    "link": "https://www.qbitai.com/2026/11/513352.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "Bathys: Advancing Deep Search Agents",
-    "original_title": "Bathys: Advancing Deep Search Agents",
-    "summary": "Deep search is a critical capability for agents tackling complex, open-ended tasks, where solving a problem requires ite",
-    "link": "https://tldr.takara.ai/p/2611.32660",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "PinGround: Pinning Queries to Points for Parallel Grounding in Vision-Language Models",
-    "original_title": "PinGround: Pinning Queries to Points for Parallel Grounding in Vision-Language Models",
-    "summary": "Vision-language models (VLMs) can localize through their text interface, grounding open-vocabulary objects, complex refe",
-    "link": "https://tldr.takara.ai/p/2611.30304",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "Auditing Identity and Timing Signals in Operational Logs",
-    "original_title": "Auditing Identity and Timing Signals in Operational Logs",
-    "summary": "Models that predict events from operational logs, such as sepsis in ICU records or failures in hard drives, can score we",
-    "link": "https://tldr.takara.ai/p/2611.34493",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
-    "original_title": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
-    "summary": "Automated understanding of handwritten Arabic student essays remains challenging due to script complexity and high varia",
-    "link": "https://tldr.takara.ai/p/2611.32211",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795888479,
     "date_str": "11-28 17:54"
   }
 ]

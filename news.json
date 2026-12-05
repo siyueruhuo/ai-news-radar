@@ -1,5 +1,165 @@
 [
   {
+    "title": "Praxis AI – an AI gateway. Composable by design",
+    "original_title": "Praxis AI – an AI gateway. Composable by design",
+    "summary": "Article URL: <a href=\"https://praxis.fast\">https://praxis.fast</a>\nComments URL: <a href=\"https://news.ycombinator.com/i",
+    "link": "https://praxis.fast",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
+    "original_title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
+    "summary": "Article URL: <a href=\"https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-a",
+    "link": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
+    "original_title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
+    "summary": "Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776838\">https://news.ycombinator.com/item?id=50776838</a>\n",
+    "link": "https://news.ycombinator.com/item?id=50776838",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "Show HN: Keep the AI polish. Show your human thinking for social media posts",
+    "original_title": "Show HN: Keep the AI polish. Show your human thinking for social media posts",
+    "summary": "Article URL: <a href=\"https://original-thinking.github.io/\">https://original-thinking.github.io/</a>\nComments URL: <a hr",
+    "link": "https://original-thinking.github.io/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "AI is to academic research what the tractor was to farming",
+    "original_title": "AI is to academic research what the tractor was to farming",
+    "summary": "Article URL: <a href=\"https://lemire.me/blog/2026/12/05/smaller-teams-will-win/\">https://lemire.me/blog/2026/12/05/small",
+    "link": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
+    "original_title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
+    "summary": "Article URL: <a href=\"https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence\">https://www.aboutamazon.co",
+    "link": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "AI-related job cuts resurge in November",
+    "original_title": "AI-related job cuts resurge in November",
+    "summary": "Article URL: <a href=\"https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/\">https://www.cfo",
+    "link": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "Collection of AI-checked math and CS formalizations in Lean 4",
+    "original_title": "Collection of AI-checked math and CS formalizations in Lean 4",
+    "summary": "Article URL: <a href=\"https://github.com/google-deepmind/formal-papers\">https://github.com/google-deepmind/formal-papers",
+    "link": "https://github.com/google-deepmind/formal-papers",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796499999,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "Predicting falls and near falls with wearable IMU and ECG in parkinson",
+    "original_title": "Predicting falls and near falls with wearable IMU and ECG in parkinson",
+    "summary": "Falls are a major cause of injury in people with Parkinson disease(PwP), yet nowadays wearable systems mostly detect fal",
+    "link": "https://tldr.takara.ai/p/2612.03135",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering",
+    "original_title": "TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering",
+    "summary": "3D Gaussian Splatting (3DGS) renders each pixel via alpha-compositing, whose weights form a proper probability distribut",
+    "link": "https://tldr.takara.ai/p/2612.03164",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding",
+    "original_title": "SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding",
+    "summary": "Speculative decoding obtains draft tokens in diverse ways - copying from the context, n-gram lookup, a small draft model",
+    "link": "https://tldr.takara.ai/p/2612.00644",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+    "original_title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+    "summary": "Vision-language-action (VLA) policies and streaming egocentric video models must track task progress when recurring visu",
+    "link": "https://tldr.takara.ai/p/2612.05789",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+    "original_title": "GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM Attack and Defense Agents",
+    "summary": "Large language models (LLMs) enable attackers to rapidly generate and adapt exploit payloads in response to defensive up",
+    "link": "https://tldr.takara.ai/p/2612.04641",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "SHEMA: Learning to Listen with Temporal-Depth Prefixes for Frozen SpeechLLMs",
+    "original_title": "SHEMA: Learning to Listen with Temporal-Depth Prefixes for Frozen SpeechLLMs",
+    "summary": "Existing SpeechLLM adaptation methods primarily focus on improving language model reasoning, while largely overlooking h",
+    "link": "https://tldr.takara.ai/p/2612.03229",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA",
+    "original_title": "PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA",
+    "summary": "Vision-language-action (VLA) agents in 3D games need to retain past cues and track task progress, yet processing long vi",
+    "link": "https://tldr.takara.ai/p/2612.01586",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
+    "title": "Trajectory Drift Guides Dynamic Inference for Image Restoration",
+    "original_title": "Trajectory Drift Guides Dynamic Inference for Image Restoration",
+    "summary": "Image restoration is spatially heterogeneous: regions within the same degraded image can differ substantially in content",
+    "link": "https://tldr.takara.ai/p/2612.02943",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796500000,
+    "date_str": "12-05 19:46"
+  },
+  {
     "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
     "original_title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
     "summary": "循环放进编码器，真的更有用吗？",
@@ -1038,165 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1795964039,
     "date_str": "11-29 14:53"
-  },
-  {
-    "title": "Anatomy-Aware Pseudo-Labels and Homotopy-Annealed Hausdorff Supervision for Semi-Supervised Pancreas Segmentation",
-    "original_title": "Anatomy-Aware Pseudo-Labels and Homotopy-Annealed Hausdorff Supervision for Semi-Supervised Pancreas Segmentation",
-    "summary": "Confidence-gated co-training assumes that pseudo-label errors are uncertain and concentrated at organ boundaries. We arg",
-    "link": "https://tldr.takara.ai/p/2611.33425",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-    "original_title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
-    "summary": "让安全训练持续获得新的挑战与反馈",
-    "link": "https://www.qbitai.com/2026/11/513642.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795928702,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-    "original_title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-    "summary": "怕是要被Claude给搅黄了",
-    "link": "https://www.qbitai.com/2026/11/513627.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795928702,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-    "original_title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-    "summary": "马斯克：亟需反内鬼机制",
-    "link": "https://www.qbitai.com/2026/11/513611.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795928702,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "Beyond the AI Black Box (AnjouRan)",
-    "original_title": "Beyond the AI Black Box (AnjouRan)",
-    "summary": "Article URL: <a href=\"https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001\">https://github.com/anjou1975ran-gif/LIHUO-",
-    "link": "https://github.com/anjou1975ran-gif/LIHUO-LOCALITY-001",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "Code-driven AI illustrations more useful than images from dedicated image models",
-    "original_title": "Code-driven AI illustrations more useful than images from dedicated image models",
-    "summary": "Article URL: <a href=\"https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\">https://simonwillison.net/202",
-    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-    "original_title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-    "summary": "I just ran into this when I posted a \"Show HN\" and tried replying to some comments. I was using AI to help me draft repl",
-    "link": "https://news.ycombinator.com/item?id=50685061",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "FLEY AI Web Version",
-    "original_title": "FLEY AI Web Version",
-    "summary": "Article URL: <a href=\"https://fleyaiweb.netlify.app/\">https://fleyaiweb.netlify.app/</a>\nComments URL: <a href=\"https://",
-    "link": "https://fleyaiweb.netlify.app/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
-    "original_title": "I built my own sovereign AI infrastructure (Nexus/Forge/Nercel)",
-    "summary": "Article URL: <a href=\"https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main\">https://github.com/Aissamohammedi8",
-    "link": "https://github.com/Aissamohammedi88/narcel-v15-forge/tree/main",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "Learning Smalltalk with AI after reading a 1981 paper",
-    "original_title": "Learning Smalltalk with AI after reading a 1981 paper",
-    "summary": "Article URL: <a href=\"https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html\">https://www.cs.virginia.edu/~eva",
-    "link": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
-    "original_title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
-    "summary": "Article URL: <a href=\"https://twitter.com/itsnoahd/status/2126815531189596363\">https://twitter.com/itsnoahd/status/21268",
-    "link": "https://twitter.com/itsnoahd/status/2126815531189596363",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-    "original_title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-    "summary": "Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1795928724,
-    "date_str": "11-29 05:05"
-  },
-  {
-    "title": "200亿美元…史上最贵AI自媒体",
-    "original_title": "200亿美元…史上最贵AI自媒体",
-    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-    "link": "https://www.qbitai.com/2026/11/513577.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-    "original_title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-    "summary": "这两天转投Gemini的有福了！",
-    "link": "https://www.qbitai.com/2026/11/513555.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-    "original_title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-    "link": "https://www.qbitai.com/2026/11/513535.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
-  },
-  {
-    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-    "original_title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-    "summary": "这还只是热身",
-    "link": "https://www.qbitai.com/2026/11/513507.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795888474,
-    "date_str": "11-28 17:54"
   }
 ]

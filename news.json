@@ -1,5 +1,185 @@
 [
   {
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "original_title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "summary": "Agent框架也有苦涩的教训",
+    "link": "https://www.qbitai.com/2026/12/515599.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796581666,
+    "date_str": "12-06 18:27"
+  },
+  {
+    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+    "original_title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+    "summary": "皮衣换成了夹克，没变的是面临的危机。",
+    "link": "https://www.qbitai.com/2026/12/515585.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796581666,
+    "date_str": "12-06 18:27"
+  },
+  {
+    "title": "Anthropic's AI coding boom pushed it to replace Git",
+    "original_title": "Anthropic's AI coding boom pushed it to replace Git",
+    "summary": "Article URL: <a href=\"https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12\">https://www.business",
+    "link": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
+    "original_title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=B7B0FaxazeI\">https://www.youtube.com/watch?v=B7B0FaxazeI</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=B7B0FaxazeI",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Liquid-metal security device resists physical and AI-based cloning",
+    "original_title": "Liquid-metal security device resists physical and AI-based cloning",
+    "summary": "Article URL: <a href=\"https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html\">https://techxplore.co",
+    "link": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Rambling thoughts on LLM consistency and harness inflexibility",
+    "original_title": "Rambling thoughts on LLM consistency and harness inflexibility",
+    "summary": "ive been thinking about llm's struggle to stay consistent and follow nuanced instructions over time due to swiss cheese ",
+    "link": "https://news.ycombinator.com/item?id=50785957",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)",
+    "original_title": "Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)",
+    "summary": "Article URL: <a href=\"https://arxiv.org/abs/2612.04113\">https://arxiv.org/abs/2612.04113</a>\nComments URL: <a href=\"http",
+    "link": "https://arxiv.org/abs/2612.04113",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "AI's Half-Used Data Centers",
+    "original_title": "AI's Half-Used Data Centers",
+    "summary": "Article URL: <a href=\"https://www.isambrooks.com/p/ais-half-used-data-centers\">https://www.isambrooks.com/p/ais-half-use",
+    "link": "https://www.isambrooks.com/p/ais-half-used-data-centers",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Show HN: ButterSim – RTL simulation accelerator built with Gemini",
+    "original_title": "Show HN: ButterSim – RTL simulation accelerator built with Gemini",
+    "summary": "Hi HN,Over the past year I've been building ButterSim, a HW/SW platform for accelerating RTL simulation inspired by the ",
+    "link": "https://github.com/manili/ButterSim",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "The NSA's scramble to slow down AI",
+    "original_title": "The NSA's scramble to slow down AI",
+    "summary": "Article URL: <a href=\"https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\">https://www.axios.com/2026/12",
+    "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796581684,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+    "original_title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+    "summary": "Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behavi",
+    "link": "https://tldr.takara.ai/p/2612.02385",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+    "original_title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+    "summary": "Generative AI is moving from assisting individuals to exercising delegated decision authority within organizations. This",
+    "link": "https://tldr.takara.ai/p/2612.00874",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+    "original_title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+    "summary": "Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poor",
+    "link": "https://tldr.takara.ai/p/2612.03019",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
+    "original_title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
+    "summary": "Accurately recovering human motion in the context of a 3D environment is fundamental to creating realistic digital twins",
+    "link": "https://tldr.takara.ai/p/2612.02040",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift",
+    "original_title": "Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift",
+    "summary": "Class-wise conformal prediction promises that a segmentation model's prediction sets contain the true class with a chose",
+    "link": "https://tldr.takara.ai/p/2612.05740",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations",
+    "original_title": "ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations",
+    "summary": "Implicit Neural Representations (INRs) are the standard tool for novel view synthesis of rigid scenes, but articulated o",
+    "link": "https://tldr.takara.ai/p/2612.05011",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Deformation as Evidence: Registration-Guided Change Detection in OCT",
+    "original_title": "Deformation as Evidence: Registration-Guided Change Detection in OCT",
+    "summary": "Detecting change between images acquired at two time points requires separating changes of interest from pseudo-changes ",
+    "link": "https://tldr.takara.ai/p/2612.05801",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
+    "title": "Reluplex made more practical: Leaky ReLU",
+    "original_title": "Reluplex made more practical: Leaky ReLU",
+    "summary": "In recent years, Deep Neural Networks (DNNs) have been experiencing rapid development and have been widely used in vario",
+    "link": "https://tldr.takara.ai/p/2612.04451",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796581685,
+    "date_str": "12-06 18:28"
+  },
+  {
     "title": "Booby-trapping an LLM with weight-space tripwires",
     "original_title": "Booby-trapping an LLM with weight-space tripwires",
     "summary": "Article URL: <a href=\"https://deepaksingh98.github.io/projects/safety-wire/\">https://deepaksingh98.github.io/projects/sa",
@@ -1018,185 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1796116369,
     "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-    "original_title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-    "summary": "Article URL: <a href=\"https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-stand",
-    "link": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Ask HN: How do you keep up with AI?",
-    "original_title": "Ask HN: How do you keep up with AI?",
-    "summary": "Hi, I'm overwhelmed with new findings, usecases, strategies etc. in AI field. How do you keep up with it, do you guys ha",
-    "link": "https://news.ycombinator.com/item?id=50711426",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
-    "original_title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
-    "summary": "Article URL: <a href=\"https://twitter.com/jdlichtman/status/2127576567090188736\">https://twitter.com/jdlichtman/status/2",
-    "link": "https://twitter.com/jdlichtman/status/2127576567090188736",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
-    "original_title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
-    "summary": "Dynamic obstacle avoidance is essential for safely deploying humanoid robots in real-world environments, where rapidly a",
-    "link": "https://tldr.takara.ai/p/2611.32642",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs",
-    "original_title": "Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs",
-    "summary": "A watermark lets the provider of a language model recognise the text its model wrote, which matters more as generated te",
-    "link": "https://tldr.takara.ai/p/2611.34505",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Rethinking Unsupervised Cross-Modal Homography Estimation:Spatially Aware Representations and Geometric Consistency Learning",
-    "original_title": "Rethinking Unsupervised Cross-Modal Homography Estimation:Spatially Aware Representations and Geometric Consistency Learning",
-    "summary": "Unsupervised cross-modal homography estimation is challenging because appearance differences obscure shared geometric st",
-    "link": "https://tldr.takara.ai/p/2611.34021",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "LiteCalib: Fast, Model-Agnostic Single-View Camera Calibration",
-    "original_title": "LiteCalib: Fast, Model-Agnostic Single-View Camera Calibration",
-    "summary": "Recent learning-based methods for single-image camera calibration rely on predicting dense per-pixel fields as an interm",
-    "link": "https://tldr.takara.ai/p/2611.36291",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Wi-Fi Enabled Edge Intelligence Framework for Smart City Traffic Monitoring using Low-Power IoT Cameras",
-    "original_title": "Wi-Fi Enabled Edge Intelligence Framework for Smart City Traffic Monitoring using Low-Power IoT Cameras",
-    "summary": "Real-time traffic monitoring in smart cities demands ultra-low latency processing to support time-critical decisions suc",
-    "link": "https://tldr.takara.ai/p/2611.32517",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
-    "original_title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
-    "summary": "Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world softwa",
-    "link": "https://tldr.takara.ai/p/2611.36559",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models",
-    "original_title": "TaRo: Temporal Reuse of Top-Ranked KV Cache Entries for Efficient Streaming Video-Language Models",
-    "summary": "Selective attention reduces the number of key-value (KV) entries used by streaming video-language models, but finding th",
-    "link": "https://tldr.takara.ai/p/2611.35568",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "Linear Probes Can Guide: Training-Free Control of Representation Generators",
-    "original_title": "Linear Probes Can Guide: Training-Free Control of Representation Generators",
-    "summary": "Representation-space generative models, such as Representation Autoencoders (RAEs), leverage pretrained vision foundatio",
-    "link": "https://tldr.takara.ai/p/2611.33037",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796116369,
-    "date_str": "12-01 09:12"
-  },
-  {
-    "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-    "original_title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-    "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-    "link": "https://www.qbitai.com/2026/11/513962.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796061844,
-    "date_str": "11-30 18:04"
-  },
-  {
-    "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-    "original_title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/11/513919.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796061844,
-    "date_str": "11-30 18:04"
-  },
-  {
-    "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-    "original_title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-    "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-    "link": "https://www.qbitai.com/2026/11/513915.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796061844,
-    "date_str": "11-30 18:04"
-  },
-  {
-    "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-    "original_title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-    "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-    "link": "https://www.qbitai.com/2026/11/513878.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796061844,
-    "date_str": "11-30 18:04"
-  },
-  {
-    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-    "original_title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-    "summary": "加速布局国产化推理服务新赛道",
-    "link": "https://www.qbitai.com/2026/11/513872.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796061844,
-    "date_str": "11-30 18:04"
-  },
-  {
-    "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-    "original_title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-    "summary": "无须传统仿真器或真机，练好后直接部署",
-    "link": "https://www.qbitai.com/2026/11/513865.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796061844,
-    "date_str": "11-30 18:04"
-  },
-  {
-    "title": "马斯克围观“Claude攻破RSA”，反转了",
-    "original_title": "马斯克围观“Claude攻破RSA”，反转了",
-    "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
-    "link": "https://www.qbitai.com/2026/11/513838.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796061844,
-    "date_str": "11-30 18:04"
   }
 ]

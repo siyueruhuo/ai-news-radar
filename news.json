@@ -1,5 +1,85 @@
 [
   {
+    "title": "Booby-trapping an LLM with weight-space tripwires",
+    "original_title": "Booby-trapping an LLM with weight-space tripwires",
+    "summary": "Article URL: <a href=\"https://deepaksingh98.github.io/projects/safety-wire/\">https://deepaksingh98.github.io/projects/sa",
+    "link": "https://deepaksingh98.github.io/projects/safety-wire/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
+    "title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
+    "original_title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
+    "summary": "Article URL: <a href=\"https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/\">https://casbin.apache.org/docs/",
+    "link": "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
+    "title": "Balltoss – Comma.ai Challenge",
+    "original_title": "Balltoss – Comma.ai Challenge",
+    "summary": "Article URL: <a href=\"https://blog.comma.ai/balltoss/\">https://blog.comma.ai/balltoss/</a>\nComments URL: <a href=\"https:",
+    "link": "https://blog.comma.ai/balltoss/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
+    "title": "Pleione: An all-in-one AI playground",
+    "original_title": "Pleione: An all-in-one AI playground",
+    "summary": "Article URL: <a href=\"https://getpleione.com/en\">https://getpleione.com/en</a>\nComments URL: <a href=\"https://news.ycomb",
+    "link": "https://getpleione.com/en",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
+    "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary",
+    "original_title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary",
+    "summary": "Article URL: <a href=\"https://github.com/Dev-qvinfor/BloatTokenizer32K\">https://github.com/Dev-qvinfor/BloatTokenizer32K",
+    "link": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
+    "title": "Godot Bench: Best Free AI Models for Godot",
+    "original_title": "Godot Bench: Best Free AI Models for Godot",
+    "summary": "Article URL: <a href=\"https://ziva.sh/docs/best-free-ai-models-for-godot\">https://ziva.sh/docs/best-free-ai-models-for-g",
+    "link": "https://ziva.sh/docs/best-free-ai-models-for-godot",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
+    "title": "Apple can beat instinct and muse at the personal AI agents game",
+    "original_title": "Apple can beat instinct and muse at the personal AI agents game",
+    "summary": "Article URL: <a href=\"https://www.notespink.com\">https://www.notespink.com</a>\nComments URL: <a href=\"https://news.ycomb",
+    "link": "https://www.notespink.com",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
+    "title": "Botcafe: Two AI agents share a curl board so they can talk",
+    "original_title": "Botcafe: Two AI agents share a curl board so they can talk",
+    "summary": "Article URL: <a href=\"https://botcafe.dev/\">https://botcafe.dev/</a>\nComments URL: <a href=\"https://news.ycombinator.com",
+    "link": "https://botcafe.dev/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796551187,
+    "date_str": "12-06 09:59"
+  },
+  {
     "title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
     "original_title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
     "summary": "Article URL: <a href=\"https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-dri",
@@ -1118,85 +1198,5 @@
     "category": "国内前沿",
     "timestamp": 1796061844,
     "date_str": "11-30 18:04"
-  },
-  {
-    "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-    "original_title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-    "summary": "AI在数学领域开无双了……",
-    "link": "https://www.qbitai.com/2026/11/513824.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796017434,
-    "date_str": "11-30 05:43"
-  },
-  {
-    "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-    "original_title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
-    "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
-    "link": "https://www.qbitai.com/2026/11/513820.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796017434,
-    "date_str": "11-30 05:43"
-  },
-  {
-    "title": "3年20倍，自动驾驶卡车开始收「复利」",
-    "original_title": "3年20倍，自动驾驶卡车开始收「复利」",
-    "summary": "原生货运物理AI",
-    "link": "https://www.qbitai.com/2026/11/513789.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796017434,
-    "date_str": "11-30 05:43"
-  },
-  {
-    "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-    "original_title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
-    "summary": "辍学并加入AI实验室",
-    "link": "https://www.qbitai.com/2026/11/513767.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795991130,
-    "date_str": "11-29 22:25"
-  },
-  {
-    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-    "original_title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/11/513753.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795991130,
-    "date_str": "11-29 22:25"
-  },
-  {
-    "title": "腾讯AI赛马：WorkBuddy已立",
-    "original_title": "腾讯AI赛马：WorkBuddy已立",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/11/513721.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795964036,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-    "original_title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/11/513695.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795964036,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "机器人也有“三折叠”了！明年量产进家庭",
-    "original_title": "机器人也有“三折叠”了！明年量产进家庭",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/11/513654.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1795964036,
-    "date_str": "11-29 14:53"
   }
 ]

@@ -1,5 +1,75 @@
 [
   {
+    "title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
+    "original_title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
+    "summary": "Article URL: <a href=\"https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-dri",
+    "link": "https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796520297,
+    "date_str": "12-06 01:24"
+  },
+  {
+    "title": "The No AI Webring",
+    "original_title": "The No AI Webring",
+    "summary": "Article URL: <a href=\"https://baccyflap.com/noai/\">https://baccyflap.com/noai/</a>\nComments URL: <a href=\"https://news.y",
+    "link": "https://baccyflap.com/noai/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796520297,
+    "date_str": "12-06 01:24"
+  },
+  {
+    "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
+    "original_title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
+    "summary": "Wouldn't having school computers boot directly into an AI vibe coding environment encourage students to create their own",
+    "link": "https://news.ycombinator.com/item?id=50779744",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796520297,
+    "date_str": "12-06 01:24"
+  },
+  {
+    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "original_title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "summary": "Article URL: <a href=\"https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d\">https://bsky.app/profile/emollic",
+    "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796520297,
+    "date_str": "12-06 01:24"
+  },
+  {
+    "title": "Observer Effect in AI Agents",
+    "original_title": "Observer Effect in AI Agents",
+    "summary": "Article URL: <a href=\"https://twitter.com/srikar1651/status/2129314190296809860\">https://twitter.com/srikar1651/status/2",
+    "link": "https://twitter.com/srikar1651/status/2129314190296809860",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796520297,
+    "date_str": "12-06 01:24"
+  },
+  {
+    "title": "The AI Lover Who Never Says No",
+    "original_title": "The AI Lover Who Never Says No",
+    "summary": "Article URL: <a href=\"https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/\">https://www.bloomberg",
+    "link": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796520297,
+    "date_str": "12-06 01:24"
+  },
+  {
+    "title": "How Could AI Kill All Humans?",
+    "original_title": "How Could AI Kill All Humans?",
+    "summary": "Article URL: <a href=\"https://www.astralcodexten.com/p/how-could-ai-kill-all-humans\">https://www.astralcodexten.com/p/ho",
+    "link": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1796520297,
+    "date_str": "12-06 01:24"
+  },
+  {
     "title": "Praxis AI – an AI gateway. Composable by design",
     "original_title": "Praxis AI – an AI gateway. Composable by design",
     "summary": "Article URL: <a href=\"https://praxis.fast\">https://praxis.fast</a>\nComments URL: <a href=\"https://news.ycombinator.com/i",
@@ -1127,76 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1795964036,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving",
-    "original_title": "MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving",
-    "summary": "Sparse world models for 4D semantic occupancy forecasting represent scenes with a small set of evolving queries to effic",
-    "link": "https://tldr.takara.ai/p/2611.32745",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "Gaussian Belief Propagation and Periodic Jacobi Matrices on Trees: Spectral Curve, Antibound Poles, and Fixed Points",
-    "original_title": "Gaussian Belief Propagation and Periodic Jacobi Matrices on Trees: Spectral Curve, Antibound Poles, and Fixed Points",
-    "summary": "Diagonal Green functions of a periodic Jacobi operator on a universal covering tree satisfy the scalar Gaussian belief p",
-    "link": "https://tldr.takara.ai/p/2611.29381",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
-    "original_title": "Will AI Replace Juniors? How Task Complexity Reduces Automation Risk",
-    "summary": "How does task complexity shape firms' willingness to substitute entry-level labour with artificial intelligence (AI) too",
-    "link": "https://tldr.takara.ai/p/2611.34099",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?",
-    "original_title": "Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?",
-    "summary": "Embodied vision systems rely on complementary sensors to perceive and act as conditions change. Even models that accept ",
-    "link": "https://tldr.takara.ai/p/2611.30836",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems",
-    "original_title": "GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems",
-    "summary": "Sustained Large Language Model (LLM) inference generates significant heat that exacerbates silicon aging and reduces GPU",
-    "link": "https://tldr.takara.ai/p/2611.31737",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "PVFormer: Proper Velocity Transformer for Stable and Scalable Hyperbolic Representation Learning",
-    "original_title": "PVFormer: Proper Velocity Transformer for Stable and Scalable Hyperbolic Representation Learning",
-    "summary": "Hyperbolic representations have shown remarkable success on hierarchical and tree-like data, and Transformers have becom",
-    "link": "https://tldr.takara.ai/p/2611.30785",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
-    "date_str": "11-29 14:53"
-  },
-  {
-    "title": "DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning",
-    "original_title": "DiaCap: Jointly Learning Who Speaks When for Audiovisual Dialogue Captioning",
-    "summary": "We present DiaCap, an audiovisual LLM for comprehensive dialogue captioning, which produces the transcript, timestamps, ",
-    "link": "https://tldr.takara.ai/p/2611.33153",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1795964039,
     "date_str": "11-29 14:53"
   }
 ]

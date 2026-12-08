@@ -1,5 +1,105 @@
 [
   {
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "original_title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "summary": "20万用户验证、覆盖29省招录库",
+    "link": "https://www.qbitai.com/2026/12/515849.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796691974,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+    "original_title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+    "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+    "link": "https://www.qbitai.com/2026/12/515845.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796691974,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
+    "original_title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
+    "summary": "We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned fr",
+    "link": "https://tldr.takara.ai/p/2612.05644",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+    "original_title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+    "summary": "Shown two videos with the same content but different temporal structure, Multimodal LLMs (MLLMs) struggle to tell them a",
+    "link": "https://tldr.takara.ai/p/2612.03034",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "Behavioral Hijacking of World Models",
+    "original_title": "Behavioral Hijacking of World Models",
+    "summary": "Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausib",
+    "link": "https://tldr.takara.ai/p/2612.04135",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation",
+    "original_title": "GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation",
+    "summary": "Cross-domain one-shot medical image segmentation aims to delineate anatomical structures in unseen target domains using ",
+    "link": "https://tldr.takara.ai/p/2612.05237",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation",
+    "original_title": "VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation",
+    "summary": "Accurate vessel segmentation is clinically important but particularly challenging because vascular structures are sparse",
+    "link": "https://tldr.takara.ai/p/2612.02073",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+    "original_title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+    "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safe",
+    "link": "https://tldr.takara.ai/p/2612.02409",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "MindPrism: Faithful fMRI-to-Image Reconstruction through Structured Conditioning and Initialization",
+    "original_title": "MindPrism: Faithful fMRI-to-Image Reconstruction through Structured Conditioning and Initialization",
+    "summary": "While recent generative models have enabled highly realistic image reconstruction from functional magnetic resonance ima",
+    "link": "https://tldr.takara.ai/p/2612.05150",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
+    "title": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
+    "original_title": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
+    "summary": "Our earlier method, CHAIR, chooses among the candidate answers a benchmark provides: it reads each candidate's score at ",
+    "link": "https://tldr.takara.ai/p/2612.02088",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796691978,
+    "date_str": "12-08 01:06"
+  },
+  {
     "title": "评测，正在成为端侧AI的“最后一公里”",
     "original_title": "评测，正在成为端侧AI的“最后一公里”",
     "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
@@ -1098,105 +1198,5 @@
     "category": "国内前沿",
     "timestamp": 1796291044,
     "date_str": "12-03 09:44"
-  },
-  {
-    "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
-    "original_title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
-    "summary": "Knowledge Distillation (KD) is widely adopted to compress Large Language Models (LLMs) by aligning the output distributi",
-    "link": "https://tldr.takara.ai/p/2612.03091",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
-    "original_title": "Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts",
-    "summary": "Video understanding is a fundamental capability of video large language models (Video-LLMs), yet existing benchmarks lar",
-    "link": "https://tldr.takara.ai/p/2612.03202",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "WatchWeave: Concurrent Proactive Perception and Transactional Action over Streaming Video",
-    "original_title": "WatchWeave: Concurrent Proactive Perception and Transactional Action over Streaming Video",
-    "summary": "Streaming video assistants must sustain user requests across ongoing observations, intervening questions, and instructio",
-    "link": "https://tldr.takara.ai/p/2612.03640",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
-    "original_title": "Nuqta OCR: Open Vision-Language Models for Arabic Document OCR with Faithful Diacritics (Tashkeel)",
-    "summary": "We present Nuqta OCR, two open-weights vision-language models for Arabic document OCR, at 0.89B and 4.75B parameters. Bo",
-    "link": "https://tldr.takara.ai/p/2612.03484",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
-    "original_title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
-    "summary": "A large-scale quantum computer would break the public-key cryptography that protects today's communications, and NIST ha",
-    "link": "https://tldr.takara.ai/p/2612.03088",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
-    "original_title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
-    "summary": "In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquir",
-    "link": "https://tldr.takara.ai/p/2612.03266",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry",
-    "original_title": "H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry",
-    "summary": "Recovering metric geometry from a single image remains challenging for monocular depth and point-map estimators. Human b",
-    "link": "https://tldr.takara.ai/p/2612.03132",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
-    "original_title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
-    "summary": "Speculative decoding speeds up large language models: a small drafter proposes several tokens, and the target model veri",
-    "link": "https://tldr.takara.ai/p/2612.03576",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796291051,
-    "date_str": "12-03 09:44"
-  },
-  {
-    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-    "original_title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-    "summary": "万亿参数，2200 Token/s",
-    "link": "https://www.qbitai.com/2026/12/514404.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796196564,
-    "date_str": "12-02 07:29"
-  },
-  {
-    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-    "original_title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-    "link": "https://www.qbitai.com/2026/12/514400.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796196564,
-    "date_str": "12-02 07:29"
   }
 ]

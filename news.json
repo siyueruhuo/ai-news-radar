@@ -1,5 +1,85 @@
 [
   {
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "original_title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "summary": "技术闭环始终取决于核心业务场景。",
+    "link": "https://www.qbitai.com/2026/12/516191.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
+    "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+    "original_title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+    "summary": "构建智能的前沿，以及用智能去构建的前沿",
+    "link": "https://www.qbitai.com/2026/12/516185.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
+    "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+    "original_title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+    "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+    "link": "https://www.qbitai.com/2026/12/516163.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
+    "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "original_title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "summary": "全球大模型代码能力强弱分化明显",
+    "link": "https://www.qbitai.com/2026/12/516148.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
+    "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+    "original_title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+    "summary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+    "link": "https://www.qbitai.com/2026/12/516144.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
+    "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+    "original_title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+    "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+    "link": "https://www.qbitai.com/2026/12/516116.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
+    "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+    "original_title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+    "summary": "MEET2027智能未来大会",
+    "link": "https://www.qbitai.com/2026/12/516096.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
+    "title": "千问创作上线HappyWan，首次生成限时免费",
+    "original_title": "千问创作上线HappyWan，首次生成限时免费",
+    "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+    "link": "https://www.qbitai.com/2026/12/516091.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796825170,
+    "date_str": "12-09 14:06"
+  },
+  {
     "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
     "original_title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
     "summary": "把中国智算实战经验带向全球",
@@ -1118,85 +1198,5 @@
     "category": "国内前沿",
     "timestamp": 1796402166,
     "date_str": "12-04 16:36"
-  },
-  {
-    "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-    "original_title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-    "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-    "link": "https://www.qbitai.com/2026/12/514926.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
-  },
-  {
-    "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-    "original_title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-    "summary": "许华哲创业最新交卷",
-    "link": "https://www.qbitai.com/2026/12/514914.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
-  },
-  {
-    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-    "original_title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-    "summary": "让认知与“感知行动”高效协作",
-    "link": "https://www.qbitai.com/2026/12/514888.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
-  },
-  {
-    "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-    "original_title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/12/514860.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
-  },
-  {
-    "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-    "original_title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
-    "summary": "奇点真的存在",
-    "link": "https://www.qbitai.com/2026/12/514845.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
-  },
-  {
-    "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
-    "original_title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
-    "summary": "小鹏图灵世界模型完成重要升级",
-    "link": "https://www.qbitai.com/2026/12/514773.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
-  },
-  {
-    "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
-    "original_title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
-    "summary": "配乐、音效、对话全拿捏",
-    "link": "https://www.qbitai.com/2026/12/514731.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
-  },
-  {
-    "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
-    "original_title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
-    "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
-    "link": "https://www.qbitai.com/2026/12/514618.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796367830,
-    "date_str": "12-04 07:03"
   }
 ]

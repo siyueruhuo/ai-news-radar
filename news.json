@@ -1,5 +1,85 @@
 [
   {
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "original_title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "summary": "两款语音模型，一并放送",
+    "link": "https://www.qbitai.com/2026/12/516661.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
+    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "original_title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "summary": "SenseNova Realita",
+    "link": "https://www.qbitai.com/2026/12/516571.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
+    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+    "original_title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+    "summary": "“部分前沿研究能力超出预期”",
+    "link": "https://www.qbitai.com/2026/12/516558.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
+    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "original_title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+    "link": "https://www.qbitai.com/2026/12/516554.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
+    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "original_title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "summary": "攻坚整机推理、端云协同与内生安全三道关",
+    "link": "https://www.qbitai.com/2026/12/516549.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
+    "title": "刚刚，OpenAI被曝解散了数学团队",
+    "original_title": "刚刚，OpenAI被曝解散了数学团队",
+    "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+    "link": "https://www.qbitai.com/2026/12/516523.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
+    "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+    "original_title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+    "summary": "接入1.5万插件",
+    "link": "https://www.qbitai.com/2026/12/516515.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
+    "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+    "original_title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+    "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+    "link": "https://www.qbitai.com/2026/12/516501.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797010237,
+    "date_str": "12-11 17:30"
+  },
+  {
     "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
     "original_title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
     "summary": "激辩Agent时代",
@@ -1118,85 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1796551187,
     "date_str": "12-06 09:59"
-  },
-  {
-    "title": "Balltoss – Comma.ai Challenge",
-    "original_title": "Balltoss – Comma.ai Challenge",
-    "summary": "Article URL: <a href=\"https://blog.comma.ai/balltoss/\">https://blog.comma.ai/balltoss/</a>\nComments URL: <a href=\"https:",
-    "link": "https://blog.comma.ai/balltoss/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
-  },
-  {
-    "title": "Pleione: An all-in-one AI playground",
-    "original_title": "Pleione: An all-in-one AI playground",
-    "summary": "Article URL: <a href=\"https://getpleione.com/en\">https://getpleione.com/en</a>\nComments URL: <a href=\"https://news.ycomb",
-    "link": "https://getpleione.com/en",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
-  },
-  {
-    "title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary",
-    "original_title": "• Matching GPT-4's 100k tokenizer compression with a 32k vocabulary",
-    "summary": "Article URL: <a href=\"https://github.com/Dev-qvinfor/BloatTokenizer32K\">https://github.com/Dev-qvinfor/BloatTokenizer32K",
-    "link": "https://github.com/Dev-qvinfor/BloatTokenizer32K",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
-  },
-  {
-    "title": "Godot Bench: Best Free AI Models for Godot",
-    "original_title": "Godot Bench: Best Free AI Models for Godot",
-    "summary": "Article URL: <a href=\"https://ziva.sh/docs/best-free-ai-models-for-godot\">https://ziva.sh/docs/best-free-ai-models-for-g",
-    "link": "https://ziva.sh/docs/best-free-ai-models-for-godot",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
-  },
-  {
-    "title": "Apple can beat instinct and muse at the personal AI agents game",
-    "original_title": "Apple can beat instinct and muse at the personal AI agents game",
-    "summary": "Article URL: <a href=\"https://www.notespink.com\">https://www.notespink.com</a>\nComments URL: <a href=\"https://news.ycomb",
-    "link": "https://www.notespink.com",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
-  },
-  {
-    "title": "Botcafe: Two AI agents share a curl board so they can talk",
-    "original_title": "Botcafe: Two AI agents share a curl board so they can talk",
-    "summary": "Article URL: <a href=\"https://botcafe.dev/\">https://botcafe.dev/</a>\nComments URL: <a href=\"https://news.ycombinator.com",
-    "link": "https://botcafe.dev/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
-  },
-  {
-    "title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
-    "original_title": "Production Companies, Literary Agents, Foreign Languages: AI-Driven Scams",
-    "summary": "Article URL: <a href=\"https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-dri",
-    "link": "https://writerbeware.blog/2026/08/28/production-companies-literary-agents-foreign-languages-ai-driven-scams-continue-to-morph/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796520297,
-    "date_str": "12-06 01:24"
-  },
-  {
-    "title": "The No AI Webring",
-    "original_title": "The No AI Webring",
-    "summary": "Article URL: <a href=\"https://baccyflap.com/noai/\">https://baccyflap.com/noai/</a>\nComments URL: <a href=\"https://news.y",
-    "link": "https://baccyflap.com/noai/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796520297,
-    "date_str": "12-06 01:24"
   }
 ]

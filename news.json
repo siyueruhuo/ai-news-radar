@@ -1,5 +1,165 @@
 [
   {
+    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+    "original_title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+    "summary": "激辩Agent时代",
+    "link": "https://www.qbitai.com/2026/12/516410.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+    "original_title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+    "summary": "奖金和新股票也暂停了",
+    "link": "https://www.qbitai.com/2026/12/516403.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+    "original_title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+    "summary": "触觉训练数据暴涨近10倍",
+    "link": "https://www.qbitai.com/2026/12/516393.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "original_title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+    "link": "https://www.qbitai.com/2026/12/516330.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+    "original_title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+    "link": "https://www.qbitai.com/2026/12/516326.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+    "original_title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+    "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+    "link": "https://www.qbitai.com/2026/12/516318.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+    "original_title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+    "summary": "一句话，说给全世界听。",
+    "link": "https://www.qbitai.com/2026/12/516312.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+    "original_title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+    "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+    "link": "https://www.qbitai.com/2026/12/516244.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1796950771,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "$π^2$: A Simple Framework for 2D-to-3D Registration",
+    "original_title": "$π^2$: A Simple Framework for 2D-to-3D Registration",
+    "summary": "In this paper, we present \\mymodel, a simple, efficient, and accurate image-to-point-cloud (I2P) registration framework.",
+    "link": "https://tldr.takara.ai/p/2612.14862",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization",
+    "original_title": "Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization",
+    "summary": "Transforming animatable 4D Gaussian head avatars into target styles requires modifying appearance and geometry while pre",
+    "link": "https://tldr.takara.ai/p/2612.14733",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
+    "original_title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
+    "summary": "Reliable detection of distant obstacles is essential for autonomous driving, as it enables timely hazard assessment and ",
+    "link": "https://tldr.takara.ai/p/2612.14576",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "ChangeVF: Modeling Divergent Source Changes for Infrared-Visible Video Fusion",
+    "original_title": "ChangeVF: Modeling Divergent Source Changes for Infrared-Visible Video Fusion",
+    "summary": "Infrared-visible video fusion combines complementary thermal and visual information while maintaining temporal continuit",
+    "link": "https://tldr.takara.ai/p/2612.14942",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+    "original_title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+    "summary": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a",
+    "link": "https://tldr.takara.ai/p/2612.15329",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+    "original_title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+    "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact,",
+    "link": "https://tldr.takara.ai/p/2612.15111",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation",
+    "original_title": "CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation",
+    "summary": "End-to-End Speech Translation (ST) relies on speech encoders to capture semantic information for target-language generat",
+    "link": "https://tldr.takara.ai/p/2612.14442",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
+    "title": "Pictorial Bias in Two-View Feed-Forward 3D Reconstruction",
+    "original_title": "Pictorial Bias in Two-View Feed-Forward 3D Reconstruction",
+    "summary": "Feed-forward 3D reconstruction models estimate depth and cameras from multiple images. Their depth predictions may draw ",
+    "link": "https://tldr.takara.ai/p/2612.14400",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1796950775,
+    "date_str": "12-11 00:59"
+  },
+  {
     "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
     "original_title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
     "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
@@ -1038,165 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1796520297,
     "date_str": "12-06 01:24"
-  },
-  {
-    "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
-    "original_title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
-    "summary": "Wouldn't having school computers boot directly into an AI vibe coding environment encourage students to create their own",
-    "link": "https://news.ycombinator.com/item?id=50779744",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796520297,
-    "date_str": "12-06 01:24"
-  },
-  {
-    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-    "original_title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-    "summary": "Article URL: <a href=\"https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d\">https://bsky.app/profile/emollic",
-    "link": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796520297,
-    "date_str": "12-06 01:24"
-  },
-  {
-    "title": "Observer Effect in AI Agents",
-    "original_title": "Observer Effect in AI Agents",
-    "summary": "Article URL: <a href=\"https://twitter.com/srikar1651/status/2129314190296809860\">https://twitter.com/srikar1651/status/2",
-    "link": "https://twitter.com/srikar1651/status/2129314190296809860",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796520297,
-    "date_str": "12-06 01:24"
-  },
-  {
-    "title": "The AI Lover Who Never Says No",
-    "original_title": "The AI Lover Who Never Says No",
-    "summary": "Article URL: <a href=\"https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/\">https://www.bloomberg",
-    "link": "https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796520297,
-    "date_str": "12-06 01:24"
-  },
-  {
-    "title": "How Could AI Kill All Humans?",
-    "original_title": "How Could AI Kill All Humans?",
-    "summary": "Article URL: <a href=\"https://www.astralcodexten.com/p/how-could-ai-kill-all-humans\">https://www.astralcodexten.com/p/ho",
-    "link": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796520297,
-    "date_str": "12-06 01:24"
-  },
-  {
-    "title": "Praxis AI – an AI gateway. Composable by design",
-    "original_title": "Praxis AI – an AI gateway. Composable by design",
-    "summary": "Article URL: <a href=\"https://praxis.fast\">https://praxis.fast</a>\nComments URL: <a href=\"https://news.ycombinator.com/i",
-    "link": "https://praxis.fast",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
-    "original_title": "Are Nvidia's AI chips still reaching China? What Jensen Huang's admission shows",
-    "summary": "Article URL: <a href=\"https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-a",
-    "link": "https://www.euronews.com/2026/12/04/are-nvidias-ai-chips-still-reaching-china-what-jensen-huangs-admission-shows",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
-    "original_title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
-    "summary": "Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776838\">https://news.ycombinator.com/item?id=50776838</a>\n",
-    "link": "https://news.ycombinator.com/item?id=50776838",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "Show HN: Keep the AI polish. Show your human thinking for social media posts",
-    "original_title": "Show HN: Keep the AI polish. Show your human thinking for social media posts",
-    "summary": "Article URL: <a href=\"https://original-thinking.github.io/\">https://original-thinking.github.io/</a>\nComments URL: <a hr",
-    "link": "https://original-thinking.github.io/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "AI is to academic research what the tractor was to farming",
-    "original_title": "AI is to academic research what the tractor was to farming",
-    "summary": "Article URL: <a href=\"https://lemire.me/blog/2026/12/05/smaller-teams-will-win/\">https://lemire.me/blog/2026/12/05/small",
-    "link": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
-    "original_title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
-    "summary": "Article URL: <a href=\"https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence\">https://www.aboutamazon.co",
-    "link": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "AI-related job cuts resurge in November",
-    "original_title": "AI-related job cuts resurge in November",
-    "summary": "Article URL: <a href=\"https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/\">https://www.cfo",
-    "link": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "Collection of AI-checked math and CS formalizations in Lean 4",
-    "original_title": "Collection of AI-checked math and CS formalizations in Lean 4",
-    "summary": "Article URL: <a href=\"https://github.com/google-deepmind/formal-papers\">https://github.com/google-deepmind/formal-papers",
-    "link": "https://github.com/google-deepmind/formal-papers",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796499999,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "Predicting falls and near falls with wearable IMU and ECG in parkinson",
-    "original_title": "Predicting falls and near falls with wearable IMU and ECG in parkinson",
-    "summary": "Falls are a major cause of injury in people with Parkinson disease(PwP), yet nowadays wearable systems mostly detect fal",
-    "link": "https://tldr.takara.ai/p/2612.03135",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796500000,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering",
-    "original_title": "TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering",
-    "summary": "3D Gaussian Splatting (3DGS) renders each pixel via alpha-compositing, whose weights form a proper probability distribut",
-    "link": "https://tldr.takara.ai/p/2612.03164",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796500000,
-    "date_str": "12-05 19:46"
-  },
-  {
-    "title": "SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding",
-    "original_title": "SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding",
-    "summary": "Speculative decoding obtains draft tokens in diverse ways - copying from the context, n-gram lookup, a small draft model",
-    "link": "https://tldr.takara.ai/p/2612.00644",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796500000,
-    "date_str": "12-05 19:46"
   }
 ]

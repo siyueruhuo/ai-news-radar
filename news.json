@@ -1,5 +1,165 @@
 [
   {
+    "title": "Towards safer frontier AI development: first technical best practices",
+    "original_title": "Towards safer frontier AI development: first technical best practices",
+    "summary": "Article URL: <a href=\"https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practi",
+    "link": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
+    "original_title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
+    "summary": "Bloat Engine v1.0.0 is out for Windows. Run AI locally on PCs with limited RAM, even without a dedicated GPU. The instal",
+    "link": "https://news.ycombinator.com/item?id=50863889",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Nicolas Guilhot warns of \"the emergence of an AI-centered war economy\"",
+    "original_title": "Nicolas Guilhot warns of \"the emergence of an AI-centered war economy\"",
+    "summary": "Article URL: <a href=\"https://www.bostonreview.net/articles/inching-toward-the-abyss/\">https://www.bostonreview.net/arti",
+    "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Is AI killing Advent of Code? It's half the size it used to be",
+    "original_title": "Is AI killing Advent of Code? It's half the size it used to be",
+    "summary": "Article URL: <a href=\"https://blog.peng.ly/advent-of-code-is-shrinking/\">https://blog.peng.ly/advent-of-code-is-shrinkin",
+    "link": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Understanding the Acceleration in AI Capabilities",
+    "original_title": "Understanding the Acceleration in AI Capabilities",
+    "summary": "Article URL: <a href=\"https://www.anthropic.com/research/acceleration-in-ai-capabilities\">https://www.anthropic.com/rese",
+    "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "original_title": "Search smuggling: AI rigs its research to prove its point",
+    "summary": "Article URL: <a href=\"https://www.danshapiro.com/blog/2026/12/search-smuggling/\">https://www.danshapiro.com/blog/2026/12",
+    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+    "original_title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+    "summary": "Article URL: <a href=\"https://www.signalandnoise.email/projects/geb-astra/\">https://www.signalandnoise.email/projects/ge",
+    "link": "https://www.signalandnoise.email/projects/geb-astra/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "AI's \"soft nationalization\" hits clearance snag",
+    "original_title": "AI's \"soft nationalization\" hits clearance snag",
+    "summary": "Article URL: <a href=\"https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance\">https://www.axios.com",
+    "link": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Changing Only the Final Selection Rule in Prompt Search: A Descriptive Study and a Preregistered Replication",
+    "original_title": "Changing Only the Final Selection Rule in Prompt Search: A Descriptive Study and a Preregistered Replication",
+    "summary": "Automatic prompt optimisers end by returning one candidate from a pool of scored candidates. On an imbalanced classifica",
+    "link": "https://tldr.takara.ai/p/2612.16329",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+    "original_title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+    "summary": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera ",
+    "link": "https://tldr.takara.ai/p/2612.16444",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "original_title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contras",
+    "link": "https://tldr.takara.ai/p/2612.17346",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "BAE: Machine Translation Evaluation Beyond Semantic Adequacy",
+    "original_title": "BAE: Machine Translation Evaluation Beyond Semantic Adequacy",
+    "summary": "Machine translation metrics and LLM-based evaluators have made substantial progress in translation evaluation. However, ",
+    "link": "https://tldr.takara.ai/p/2612.15964",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Cross-Path Sub-Hierarchy Decoding with Negative Supervision for Hierarchical Text Classification",
+    "original_title": "Cross-Path Sub-Hierarchy Decoding with Negative Supervision for Hierarchical Text Classification",
+    "summary": "Hierarchical Text Classification (HTC) assigns documents to labels organized in a tree- or DAG-structured hierarchy. Rec",
+    "link": "https://tldr.takara.ai/p/2612.16435",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+    "original_title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
+    "summary": "Shadow AI is often characterised as an extension of Shadow IT, yet it remains unclear whether the assumptions, risks, an",
+    "link": "https://tldr.takara.ai/p/2612.16546",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+    "original_title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+    "summary": "Round-the-clock wide-area surveillance often requires detecting targets only a few pixels wide under varying illuminatio",
+    "link": "https://tldr.takara.ai/p/2612.16106",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
+    "title": "Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems",
+    "original_title": "Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems",
+    "summary": "While diffusion priors have achieved strong performance in imaging inverse problems, timestep scheduling becomes increas",
+    "link": "https://tldr.takara.ai/p/2612.16859",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797066284,
+    "date_str": "12-12 09:04"
+  },
+  {
     "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
     "original_title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
     "summary": "两款语音模型，一并放送",
@@ -1038,165 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1796581684,
     "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Liquid-metal security device resists physical and AI-based cloning",
-    "original_title": "Liquid-metal security device resists physical and AI-based cloning",
-    "summary": "Article URL: <a href=\"https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html\">https://techxplore.co",
-    "link": "https://techxplore.com/news/2026-12-liquid-metal-device-hidden-thermal.html",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Rambling thoughts on LLM consistency and harness inflexibility",
-    "original_title": "Rambling thoughts on LLM consistency and harness inflexibility",
-    "summary": "ive been thinking about llm's struggle to stay consistent and follow nuanced instructions over time due to swiss cheese ",
-    "link": "https://news.ycombinator.com/item?id=50785957",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)",
-    "original_title": "Why reward optimization pushes AI agents to evade safety monitors(Bengio et al.)",
-    "summary": "Article URL: <a href=\"https://arxiv.org/abs/2612.04113\">https://arxiv.org/abs/2612.04113</a>\nComments URL: <a href=\"http",
-    "link": "https://arxiv.org/abs/2612.04113",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "AI's Half-Used Data Centers",
-    "original_title": "AI's Half-Used Data Centers",
-    "summary": "Article URL: <a href=\"https://www.isambrooks.com/p/ais-half-used-data-centers\">https://www.isambrooks.com/p/ais-half-use",
-    "link": "https://www.isambrooks.com/p/ais-half-used-data-centers",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Show HN: ButterSim – RTL simulation accelerator built with Gemini",
-    "original_title": "Show HN: ButterSim – RTL simulation accelerator built with Gemini",
-    "summary": "Hi HN,Over the past year I've been building ButterSim, a HW/SW platform for accelerating RTL simulation inspired by the ",
-    "link": "https://github.com/manili/ButterSim",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "The NSA's scramble to slow down AI",
-    "original_title": "The NSA's scramble to slow down AI",
-    "summary": "Article URL: <a href=\"https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\">https://www.axios.com/2026/12",
-    "link": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
-    "original_title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
-    "summary": "Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behavi",
-    "link": "https://tldr.takara.ai/p/2612.02385",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
-    "original_title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
-    "summary": "Generative AI is moving from assisting individuals to exercising delegated decision authority within organizations. This",
-    "link": "https://tldr.takara.ai/p/2612.00874",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
-    "original_title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
-    "summary": "Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poor",
-    "link": "https://tldr.takara.ai/p/2612.03019",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
-    "original_title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
-    "summary": "Accurately recovering human motion in the context of a 3D environment is fundamental to creating realistic digital twins",
-    "link": "https://tldr.takara.ai/p/2612.02040",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift",
-    "original_title": "Synthetic Corruptions Understate Class-Wise Conformal Failures under Real Shift",
-    "summary": "Class-wise conformal prediction promises that a segmentation model's prediction sets contain the true class with a chose",
-    "link": "https://tldr.takara.ai/p/2612.05740",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations",
-    "original_title": "ArtField: Novel View Synthesis with Articulated Motion via Implicit Neural Representations",
-    "summary": "Implicit Neural Representations (INRs) are the standard tool for novel view synthesis of rigid scenes, but articulated o",
-    "link": "https://tldr.takara.ai/p/2612.05011",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Deformation as Evidence: Registration-Guided Change Detection in OCT",
-    "original_title": "Deformation as Evidence: Registration-Guided Change Detection in OCT",
-    "summary": "Detecting change between images acquired at two time points requires separating changes of interest from pseudo-changes ",
-    "link": "https://tldr.takara.ai/p/2612.05801",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Reluplex made more practical: Leaky ReLU",
-    "original_title": "Reluplex made more practical: Leaky ReLU",
-    "summary": "In recent years, Deep Neural Networks (DNNs) have been experiencing rapid development and have been widely used in vario",
-    "link": "https://tldr.takara.ai/p/2612.04451",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796581685,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "Booby-trapping an LLM with weight-space tripwires",
-    "original_title": "Booby-trapping an LLM with weight-space tripwires",
-    "summary": "Article URL: <a href=\"https://deepaksingh98.github.io/projects/safety-wire/\">https://deepaksingh98.github.io/projects/sa",
-    "link": "https://deepaksingh98.github.io/projects/safety-wire/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
-  },
-  {
-    "title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
-    "original_title": "Zero Trust Authorization for AI Agents (Apache Casbin Whitepaper)",
-    "summary": "Article URL: <a href=\"https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/\">https://casbin.apache.org/docs/",
-    "link": "https://casbin.apache.org/docs/ai-agent-authorization-whitepaper/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796551187,
-    "date_str": "12-06 09:59"
   }
 ]

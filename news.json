@@ -1,5 +1,205 @@
 [
   {
+    "title": "Qwen-SVG离大谱，连声音都能Coding了",
+    "original_title": "Qwen-SVG离大谱，连声音都能Coding了",
+    "summary": "纯代码Coding出有声视频",
+    "link": "https://www.qbitai.com/2026/12/516721.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797126287,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "original_title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "summary": "机器人必须及时应对变化",
+    "link": "https://www.qbitai.com/2026/12/516713.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797126287,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "original_title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+    "link": "https://www.qbitai.com/2026/12/516705.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797126287,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+    "original_title": "京东这个Personal Agent，已经进化到替我尽孝了",
+    "summary": "把自家生态整闭环了…",
+    "link": "https://www.qbitai.com/2026/12/516677.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797126287,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Troubled Dreams: what simulator priors may reveal about AI welfare and alignment",
+    "original_title": "Troubled Dreams: what simulator priors may reveal about AI welfare and alignment",
+    "summary": "Article URL: <a href=\"https://troubleddreams.animalabs.ai/\">https://troubleddreams.animalabs.ai/</a>\nComments URL: <a hr",
+    "link": "https://troubleddreams.animalabs.ai/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Tom Scott knew exactly what AI brainrot would feel like, eight years ago! (2018)",
+    "original_title": "Tom Scott knew exactly what AI brainrot would feel like, eight years ago! (2018)",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=-JlxuQ7tPgQ\">https://www.youtube.com/watch?v=-JlxuQ7tPgQ</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=-JlxuQ7tPgQ",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "AI Labs Are Amassing Power Once Wielded by Governments and Churches",
+    "original_title": "AI Labs Are Amassing Power Once Wielded by Governments and Churches",
+    "summary": "Article URL: <a href=\"https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-gov",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Fred Hutch researcher accuses GPT Astra of passing off synthetic data as real",
+    "original_title": "Fred Hutch researcher accuses GPT Astra of passing off synthetic data as real",
+    "summary": "Article URL: <a href=\"https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-of",
+    "link": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Run 400B+ LLM Models on Your 4GB Laptop AirLLM [video]",
+    "original_title": "Run 400B+ LLM Models on Your 4GB Laptop AirLLM [video]",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=BhhEhfJ4ao0\">https://www.youtube.com/watch?v=BhhEhfJ4ao0</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=BhhEhfJ4ao0",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Opening the datasets behind our AI weather models",
+    "original_title": "Opening the datasets behind our AI weather models",
+    "summary": "Article URL: <a href=\"https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/\">https://deepmind.",
+    "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Character.ai is poised to sell user data for $10M to an anonymous bidder",
+    "original_title": "Character.ai is poised to sell user data for $10M to an anonymous bidder",
+    "summary": "Article URL: <a href=\"https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-",
+    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "The Superpowers plugin is probably making your AI coding agent worse",
+    "original_title": "The Superpowers plugin is probably making your AI coding agent worse",
+    "summary": "Article URL: <a href=\"https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/\">https://www.randalolson.c",
+    "link": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797126297,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+    "original_title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+    "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent ",
+    "link": "https://tldr.takara.ai/p/2612.11660",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter",
+    "original_title": "A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter",
+    "summary": "FLAME aims to filter malicious directions in federated learning, yet our geometric and empirical audit shows it structur",
+    "link": "https://tldr.takara.ai/p/2612.12487",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models",
+    "original_title": "From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models",
+    "summary": "Masked Diffusion Language Models (MDLMs) generate text by unmasking several tokens per step, so their output quality dep",
+    "link": "https://tldr.takara.ai/p/2612.14222",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "original_title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observati",
+    "link": "https://tldr.takara.ai/p/2612.13005",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+    "original_title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+    "summary": "Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of querie",
+    "link": "https://tldr.takara.ai/p/2612.16865",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+    "original_title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+    "summary": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is",
+    "link": "https://tldr.takara.ai/p/2612.16769",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache",
+    "original_title": "LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache",
+    "summary": "Streaming video understanding requires answering queries at any time as frames arrive, using only observations available",
+    "link": "https://tldr.takara.ai/p/2612.12010",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
+    "title": "RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation",
+    "original_title": "RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation",
+    "summary": "3D scene flow estimation recovers per-point motion between consecutive point clouds, where ambiguous cross-frame corresp",
+    "link": "https://tldr.takara.ai/p/2612.14907",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797126298,
+    "date_str": "12-13 01:44"
+  },
+  {
     "title": "Towards safer frontier AI development: first technical best practices",
     "original_title": "Towards safer frontier AI development: first technical best practices",
     "summary": "Article URL: <a href=\"https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practi",
@@ -998,205 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1796691978,
     "date_str": "12-08 01:06"
-  },
-  {
-    "title": "评测，正在成为端侧AI的“最后一公里”",
-    "original_title": "评测，正在成为端侧AI的“最后一公里”",
-    "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-    "link": "https://www.qbitai.com/2026/12/515814.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-    "original_title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-    "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
-    "link": "https://www.qbitai.com/2026/12/515803.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "就在周三！MEET2027就要来了！",
-    "original_title": "就在周三！MEET2027就要来了！",
-    "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
-    "link": "https://www.qbitai.com/2026/12/515731.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-    "original_title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-    "summary": "还有福利可以领取",
-    "link": "https://www.qbitai.com/2026/12/515753.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-    "original_title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-    "summary": "奥特曼：我根本没派活",
-    "link": "https://www.qbitai.com/2026/12/515687.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-    "original_title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-    "summary": "模型、数据、训练框架都开源了",
-    "link": "https://www.qbitai.com/2026/12/515669.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
-    "original_title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
-    "summary": "大规模回环DiT视频生成模型即将发布",
-    "link": "https://www.qbitai.com/2026/12/515661.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-    "original_title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-    "summary": "千禧年七大难题在ShoaI开启全网直播",
-    "link": "https://www.qbitai.com/2026/12/515631.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796640779,
-    "date_str": "12-07 10:52"
-  },
-  {
-    "title": "AI Detector in Clojure – Application for Clojurists Together Funding in 2027",
-    "original_title": "AI Detector in Clojure – Application for Clojurists Together Funding in 2027",
-    "summary": "Article URL: <a href=\"https://dragan.rocks/articles/26/Clojurists-Together-Project-Proposal-AI-Detector-in-Clojure\">http",
-    "link": "https://dragan.rocks/articles/26/Clojurists-Together-Project-Proposal-AI-Detector-in-Clojure",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "Measuring the Agentic Web: Only 1 in 750 websites tells AI agents what it offers",
-    "original_title": "Measuring the Agentic Web: Only 1 in 750 websites tells AI agents what it offers",
-    "summary": "Article URL: <a href=\"https://probelab.io/blog/measuring-the-agentic-web-part-1/\">https://probelab.io/blog/measuring-the",
-    "link": "https://probelab.io/blog/measuring-the-agentic-web-part-1/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
-    "original_title": "Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see",
-    "summary": "Article URL: <a href=\"https://github.com/ixchio/nakedeye\">https://github.com/ixchio/nakedeye</a>\nComments URL: <a href=\"",
-    "link": "https://github.com/ixchio/nakedeye",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "Cartography of Generative AI",
-    "original_title": "Cartography of Generative AI",
-    "summary": "Article URL: <a href=\"https://cartography-of-generative-ai.net/\">https://cartography-of-generative-ai.net/</a>\nComments ",
-    "link": "https://cartography-of-generative-ai.net/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "Moflin, the AI Pet from Casio",
-    "original_title": "Moflin, the AI Pet from Casio",
-    "summary": "Article URL: <a href=\"https://www.casio.com/uk/moflin/\">https://www.casio.com/uk/moflin/</a>\nComments URL: <a href=\"http",
-    "link": "https://www.casio.com/uk/moflin/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "Show HN: Volang – a language for back end services written by AI agents",
-    "original_title": "Show HN: Volang – a language for back end services written by AI agents",
-    "summary": "Article URL: <a href=\"https://github.com/d4n-larsson/volang\">https://github.com/d4n-larsson/volang</a>\nComments URL: <a ",
-    "link": "https://github.com/d4n-larsson/volang",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "Show HN: Double-Charge Bench – Do AI agents double-wire $25K on 500s?",
-    "original_title": "Show HN: Double-Charge Bench – Do AI agents double-wire $25K on 500s?",
-    "summary": "Article URL: <a href=\"https://github.com/digbijoylabs/double-charge-bench\">https://github.com/digbijoylabs/double-charge",
-    "link": "https://github.com/digbijoylabs/double-charge-bench",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "Apple could build an App Store for AI agents",
-    "original_title": "Apple could build an App Store for AI agents",
-    "summary": "Article URL: <a href=\"https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store\">https://www.",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796640815,
-    "date_str": "12-07 10:53"
-  },
-  {
-    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-    "original_title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-    "summary": "Agent框架也有苦涩的教训",
-    "link": "https://www.qbitai.com/2026/12/515599.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796581666,
-    "date_str": "12-06 18:27"
-  },
-  {
-    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-    "original_title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-    "summary": "皮衣换成了夹克，没变的是面临的危机。",
-    "link": "https://www.qbitai.com/2026/12/515585.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796581666,
-    "date_str": "12-06 18:27"
-  },
-  {
-    "title": "Anthropic's AI coding boom pushed it to replace Git",
-    "original_title": "Anthropic's AI coding boom pushed it to replace Git",
-    "summary": "Article URL: <a href=\"https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12\">https://www.business",
-    "link": "https://www.businessinsider.com/anthropic-claude-ai-coding-git-scion-2026-12",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
-  },
-  {
-    "title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
-    "original_title": "British spies tracking potentially serious risks involving AI and bio weapons [video]",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=B7B0FaxazeI\">https://www.youtube.com/watch?v=B7B0FaxazeI</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=B7B0FaxazeI",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796581684,
-    "date_str": "12-06 18:28"
   }
 ]

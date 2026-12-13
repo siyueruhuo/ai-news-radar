@@ -1,5 +1,85 @@
 [
   {
+    "title": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
+    "original_title": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
+    "summary": "Article URL: <a href=\"https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/\">https://fo",
+    "link": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
+    "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "original_title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Article URL: <a href=\"https://openai.com/business/customer-stories/mozilla-firefox-security/\">https://openai.com/busines",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
+    "title": "Show HN: Execlock – a lockfile for the files AI coding agents run automatically",
+    "original_title": "Show HN: Execlock – a lockfile for the files AI coding agents run automatically",
+    "summary": "Article URL: <a href=\"https://github.com/gkganesh12/execlock\">https://github.com/gkganesh12/execlock</a>\nComments URL: <",
+    "link": "https://github.com/gkganesh12/execlock",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
+    "title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+    "original_title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
+    "summary": "Article URL: <a href=\"https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa\">https://www.wsj.com/tech/ai/har",
+    "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
+    "title": "Show HN: OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon",
+    "original_title": "Show HN: OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon",
+    "summary": "Article URL: <a href=\"https://github.com/zach0028/oxil\">https://github.com/zach0028/oxil</a>\nComments URL: <a href=\"http",
+    "link": "https://github.com/zach0028/oxil",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
+    "title": "AI attacked AWS,got down playing games",
+    "original_title": "AI attacked AWS,got down playing games",
+    "summary": "Article URL: <a href=\"https://agentic.tracebit.com/agents-play-games/\">https://agentic.tracebit.com/agents-play-games/</",
+    "link": "https://agentic.tracebit.com/agents-play-games/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
+    "title": "AI capabilities in theoretical physics outpace attempts to measure them",
+    "original_title": "AI capabilities in theoretical physics outpace attempts to measure them",
+    "summary": "Article URL: <a href=\"https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measu",
+    "link": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
+    "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
+    "original_title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
+    "summary": "So I have been building Flit for the past 2 years because of an article I read about bank fraud in my home country, Nige",
+    "link": "https://play.agentflit.com/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797175410,
+    "date_str": "12-13 15:23"
+  },
+  {
     "title": "Qwen-SVG离大谱，连声音都能Coding了",
     "original_title": "Qwen-SVG离大谱，连声音都能Coding了",
     "summary": "纯代码Coding出有声视频",
@@ -1117,86 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1796691974,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
-    "original_title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
-    "summary": "We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned fr",
-    "link": "https://tldr.takara.ai/p/2612.05644",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
-    "original_title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
-    "summary": "Shown two videos with the same content but different temporal structure, Multimodal LLMs (MLLMs) struggle to tell them a",
-    "link": "https://tldr.takara.ai/p/2612.03034",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "Behavioral Hijacking of World Models",
-    "original_title": "Behavioral Hijacking of World Models",
-    "summary": "Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausib",
-    "link": "https://tldr.takara.ai/p/2612.04135",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation",
-    "original_title": "GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation",
-    "summary": "Cross-domain one-shot medical image segmentation aims to delineate anatomical structures in unseen target domains using ",
-    "link": "https://tldr.takara.ai/p/2612.05237",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation",
-    "original_title": "VesselGDA: Hierarchical Structural Adaptation with Graph-Based Topology Reasoning for Source-Free Cross-Domain Vessel Segmentation",
-    "summary": "Accurate vessel segmentation is clinically important but particularly challenging because vascular structures are sparse",
-    "link": "https://tldr.takara.ai/p/2612.02073",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
-    "original_title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
-    "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safe",
-    "link": "https://tldr.takara.ai/p/2612.02409",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "MindPrism: Faithful fMRI-to-Image Reconstruction through Structured Conditioning and Initialization",
-    "original_title": "MindPrism: Faithful fMRI-to-Image Reconstruction through Structured Conditioning and Initialization",
-    "summary": "While recent generative models have enabled highly realistic image reconstruction from functional magnetic resonance ima",
-    "link": "https://tldr.takara.ai/p/2612.05150",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
-    "original_title": "CHAIR2: Learning Which of a Model's Answers to Trust from Designed Questions",
-    "summary": "Our earlier method, CHAIR, chooses among the candidate answers a benchmark provides: it reads each candidate's score at ",
-    "link": "https://tldr.takara.ai/p/2612.02088",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796691978,
     "date_str": "12-08 01:06"
   }
 ]

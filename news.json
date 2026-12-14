@@ -1,5 +1,155 @@
 [
   {
+    "title": "2026年度AI十大趋势发布｜量子位智库",
+    "original_title": "2026年度AI十大趋势发布｜量子位智库",
+    "summary": "如何组织智能成为关键命题",
+    "link": "https://www.qbitai.com/2026/12/516918.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797228028,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+    "original_title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+    "summary": "量子计算将以“双指数规律”增长",
+    "link": "https://www.qbitai.com/2026/12/516805.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797228028,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+    "original_title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+    "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+    "link": "https://www.qbitai.com/2026/12/516849.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797228028,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "OpenAI证明π与e代数独立，只用21页",
+    "original_title": "OpenAI证明π与e代数独立，只用21页",
+    "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+    "link": "https://www.qbitai.com/2026/12/516837.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797228028,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+    "original_title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+    "summary": "“AI时代的奈飞正在冉冉升起”",
+    "link": "https://www.qbitai.com/2026/12/516815.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797228028,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+    "original_title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+    "summary": "数学家已验证",
+    "link": "https://www.qbitai.com/2026/12/516751.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797228028,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+    "original_title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+    "summary": "奥特曼：OpenAI彻底回来了",
+    "link": "https://www.qbitai.com/2026/12/516739.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797228028,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Do Empathy Rewards Reflect Real Users?",
+    "original_title": "Do Empathy Rewards Reflect Real Users?",
+    "summary": "Emotional-support language models are post-trained against counseling reward models, rubric judges, simulated users, and",
+    "link": "https://tldr.takara.ai/p/2612.12758",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+    "original_title": "Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation",
+    "summary": "Earth observation archives hold decades of imagery, yet finding where and when a described change occurred remains an op",
+    "link": "https://tldr.takara.ai/p/2612.13564",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Resilient One-Class SVM and kNN Under Data Drift",
+    "original_title": "Resilient One-Class SVM and kNN Under Data Drift",
+    "summary": "One-class classification tools can achieve anomaly detection or outlier detection that only depends on statistical knowl",
+    "link": "https://tldr.takara.ai/p/2612.16847",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
+    "original_title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
+    "summary": "A dialogue judge can identify a factual error yet miss what the user reported about the answer. We tested whether judges",
+    "link": "https://tldr.takara.ai/p/2612.15729",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Time Flies: Preserving Temporal Information in Video LLMs at Ultra-Low Token Budgets",
+    "original_title": "Time Flies: Preserving Temporal Information in Video LLMs at Ultra-Low Token Budgets",
+    "summary": "Video large language models (Video-LLMs) excel at video understanding, yet processing dense visual-token sequences remai",
+    "link": "https://tldr.takara.ai/p/2612.12221",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Learning to Be Biased: Controlled Bias Specialization for Debiased Image Classification",
+    "original_title": "Learning to Be Biased: Controlled Bias Specialization for Debiased Image Classification",
+    "summary": "Deep neural networks exhibit a strong inductive bias towards simplicity, often latching onto spurious correlations such ",
+    "link": "https://tldr.takara.ai/p/2612.16263",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Ask Before You Guess: Using Belief Rule Bases of Expert Knowledge to Warm Start EMO",
+    "original_title": "Ask Before You Guess: Using Belief Rule Bases of Expert Knowledge to Warm Start EMO",
+    "summary": "Evolutionary multiobjective optimization (EMO) methods often start from a random population, assuming minimal prior know",
+    "link": "https://tldr.takara.ai/p/2612.16759",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
+    "title": "Just Point Transformers",
+    "original_title": "Just Point Transformers",
+    "summary": "Point cloud Transformers achieve strong performance but often rely on specialized spatial data structures, sparse convol",
+    "link": "https://tldr.takara.ai/p/2612.11389",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797228034,
+    "date_str": "12-14 06:00"
+  },
+  {
     "title": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
     "original_title": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
     "summary": "Article URL: <a href=\"https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/\">https://fo",
@@ -1048,155 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1796776189,
     "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Harness engineering patterns for building with AI coding tools",
-    "original_title": "Harness engineering patterns for building with AI coding tools",
-    "summary": "Article URL: <a href=\"https://www.jereme.net/writings/harness-engineering-patterns\">https://www.jereme.net/writings/harn",
-    "link": "https://www.jereme.net/writings/harness-engineering-patterns",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Satya Nadella calls for AI regulations",
-    "original_title": "Satya Nadella calls for AI regulations",
-    "summary": "Article URL: <a href=\"https://twitter.com/satyanadella/status/2130308889682063790\">https://twitter.com/satyanadella/stat",
-    "link": "https://twitter.com/satyanadella/status/2130308889682063790",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
-    "original_title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
-    "summary": "Article URL: <a href=\"https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/\">htt",
-    "link": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "An open letter to the people building advanced AI",
-    "original_title": "An open letter to the people building advanced AI",
-    "summary": "Article URL: <a href=\"https://whatsyourredline.ai/\">https://whatsyourredline.ai/</a>\nComments URL: <a href=\"https://news",
-    "link": "https://whatsyourredline.ai/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
-    "original_title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
-    "summary": "Article URL: <a href=\"https://jaz-lang.ai/\">https://jaz-lang.ai/</a>\nComments URL: <a href=\"https://news.ycombinator.com",
-    "link": "https://jaz-lang.ai/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Structure-from-Motion by Looping a Feedforward Transformer",
-    "original_title": "Structure-from-Motion by Looping a Feedforward Transformer",
-    "summary": "Feedforward 3D reconstruction models predict cameras and geometry in a single pass: unlike classical Structure-from-Moti",
-    "link": "https://tldr.takara.ai/p/2612.10865",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
-    "original_title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
-    "summary": "Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared w",
-    "link": "https://tldr.takara.ai/p/2612.11542",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Antenna Mesh Graph Surrogate for Knowledge Transfer Across Substrates and Structures",
-    "original_title": "Antenna Mesh Graph Surrogate for Knowledge Transfer Across Substrates and Structures",
-    "summary": "Neural network (NN) surrogates speed up antenna design, but existing models only predict reflection, directivity, or rad",
-    "link": "https://tldr.takara.ai/p/2612.10190",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Towards Multidimensional Span-Level Summarization Evaluation",
-    "original_title": "Towards Multidimensional Span-Level Summarization Evaluation",
-    "summary": "Automatic summarization metrics typically return a single holistic score, which reveals little about where errors occur,",
-    "link": "https://tldr.takara.ai/p/2612.10210",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play",
-    "original_title": "SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play",
-    "summary": "Image retouching agents edit photographs through executable operations in professional software, yet improving their pol",
-    "link": "https://tldr.takara.ai/p/2612.11545",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Code Currents: Visualizing Drift in How a Codebase Is Produced",
-    "original_title": "Code Currents: Visualizing Drift in How a Codebase Is Produced",
-    "summary": "Code-generating agents now build whole repositories faster than their changes can be read one by one, and the author on ",
-    "link": "https://tldr.takara.ai/p/2612.11109",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
-    "original_title": "MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training",
-    "summary": "In large-scale LLM training, distributed synchronization and concurrent streams obscure what truly limits end-to-end per",
-    "link": "https://tldr.takara.ai/p/2612.11421",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "Enhancing Neural Network-Based CFD Prediction Through Synthetic Vascular Data Augmentation",
-    "original_title": "Enhancing Neural Network-Based CFD Prediction Through Synthetic Vascular Data Augmentation",
-    "summary": "Although AI-based tools are already available -and quite effective- to assist neuroradiologists in aneurysm detection, p",
-    "link": "https://tldr.takara.ai/p/2612.11233",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796776189,
-    "date_str": "12-09 00:29"
-  },
-  {
-    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-    "original_title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-    "summary": "20万用户验证、覆盖29省招录库",
-    "link": "https://www.qbitai.com/2026/12/515849.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796691974,
-    "date_str": "12-08 01:06"
-  },
-  {
-    "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-    "original_title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-    "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-    "link": "https://www.qbitai.com/2026/12/515845.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796691974,
-    "date_str": "12-08 01:06"
   }
 ]

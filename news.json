@@ -1,5 +1,235 @@
 [
   {
+    "title": "李连杰，已经在用Seedance 2.6了！",
+    "original_title": "李连杰，已经在用Seedance 2.6了！",
+    "summary": "用上了5年前的芯片",
+    "link": "https://www.qbitai.com/2026/12/517567.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+    "original_title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+    "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+    "link": "https://www.qbitai.com/2026/12/517585.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+    "original_title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+    "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+    "link": "https://www.qbitai.com/2026/12/517538.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+    "original_title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+    "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+    "link": "https://www.qbitai.com/2026/12/517531.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+    "original_title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+    "summary": "多场景交互AI硬件解决方案发布",
+    "link": "https://www.qbitai.com/2026/12/517527.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+    "original_title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+    "summary": "怎么开的？没准你也能自己搓一个",
+    "link": "https://www.qbitai.com/2026/12/517519.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+    "original_title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+    "summary": "“每瓦吞吐量就是收入。”",
+    "link": "https://www.qbitai.com/2026/12/517511.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+    "original_title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+    "summary": "重塑算力分配",
+    "link": "https://www.qbitai.com/2026/12/517503.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797458376,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Show HN: Hush – Local encrypted vault for temporary LLM chats",
+    "original_title": "Show HN: Hush – Local encrypted vault for temporary LLM chats",
+    "summary": "Article URL: <a href=\"https://github.com/leiaru/Hush\">https://github.com/leiaru/Hush</a>\nComments URL: <a href=\"https://",
+    "link": "https://github.com/leiaru/Hush",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797458383,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Show HN: DRYScala – compiler plugin makes it harder for AI to repeat itself",
+    "original_title": "Show HN: DRYScala – compiler plugin makes it harder for AI to repeat itself",
+    "summary": "I wanted to see whether a compiler plugin could catch cases where developers or AI coding assistants reimplement somethi",
+    "link": "https://github.com/paveljee/dryscala",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797458383,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Ask HN: What should tech interviews even be like in the age of AI?",
+    "original_title": "Ask HN: What should tech interviews even be like in the age of AI?",
+    "summary": "I kind of stepped away for a few years to help out with a startup which I now know isn't going to lead to income so I'm ",
+    "link": "https://news.ycombinator.com/item?id=50926250",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797458383,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "How we made snow with GPT-6.3 Astra",
+    "original_title": "How we made snow with GPT-6.3 Astra",
+    "summary": "Article URL: <a href=\"https://faceport.com/blog/how-we-made-snow-fall-twice\">https://faceport.com/blog/how-we-made-snow-",
+    "link": "https://faceport.com/blog/how-we-made-snow-fall-twice",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797458383,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "AI in Science: Early Insights [pdf]",
+    "original_title": "AI in Science: Early Insights [pdf]",
+    "summary": "Article URL: <a href=\"https://ai.google/static/documents/AIinScience2.0.pdf\">https://ai.google/static/documents/AIinScie",
+    "link": "https://ai.google/static/documents/AIinScience2.0.pdf",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797458383,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Including AI Features in Software",
+    "original_title": "Including AI Features in Software",
+    "summary": "Article URL: <a href=\"https://www.thebuilders.fm/podcast/episode-307-max-dunn-part-2-why-ai-comes-last-building-better-p",
+    "link": "https://www.thebuilders.fm/podcast/episode-307-max-dunn-part-2-why-ai-comes-last-building-better-products-with-human-judgment-and-automation/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797458383,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "MNT Research: AI Policy",
+    "original_title": "MNT Research: AI Policy",
+    "summary": "Article URL: <a href=\"https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html\">https://mntre.com/media/reform_md",
+    "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797458383,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization",
+    "original_title": "SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization",
+    "summary": "UAV-to-satellite cross-view geo-localization provides an alternative for autonomous UAV positioning in Global Navigation",
+    "link": "https://tldr.takara.ai/p/2612.24413",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction",
+    "original_title": "Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction",
+    "summary": "Human perception extends beyond immediate visual observations, enabling us to actively reconstruct a coherent spatial wo",
+    "link": "https://tldr.takara.ai/p/2612.23658",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+    "original_title": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+    "summary": "We present Lumo-2-PT (PT stands for post-training), a vision-language-action (VLA) policy that follows fine-grained mani",
+    "link": "https://tldr.takara.ai/p/2612.23741",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "original_title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surface",
+    "link": "https://tldr.takara.ai/p/2612.24800",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
+    "original_title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
+    "summary": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic ",
+    "link": "https://tldr.takara.ai/p/2612.24001",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Understanding and Enhancing the Phase-Dependent Acceleration of SAM",
+    "original_title": "Understanding and Enhancing the Phase-Dependent Acceleration of SAM",
+    "summary": "Sharpness-Aware Minimization (SAM) has achieved remarkable empirical success across machine learning applications, large",
+    "link": "https://tldr.takara.ai/p/2612.23798",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation",
+    "original_title": "Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation",
+    "summary": "Human-scene interaction (HSI) synthesis aims to generate natural human motion that accomplishes intended actions while r",
+    "link": "https://tldr.takara.ai/p/2612.23561",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
+    "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+    "original_title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+    "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, s",
+    "link": "https://tldr.takara.ai/p/2612.25016",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797458384,
+    "date_str": "12-16 21:59"
+  },
+  {
     "title": "Performance of AI radiographic suite across 258,373 X-rays from 26 countries",
     "original_title": "Performance of AI radiographic suite across 258,373 X-rays from 26 countries",
     "summary": "Article URL: <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S1078817426000374?dgcid=author\">https://www.",
@@ -968,235 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1797126298,
     "date_str": "12-13 01:44"
-  },
-  {
-    "title": "RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation",
-    "original_title": "RectifiedSF: Mamba-Fused Rectified Flow for Point Cloud Scene Flow Estimation",
-    "summary": "3D scene flow estimation recovers per-point motion between consecutive point clouds, where ambiguous cross-frame corresp",
-    "link": "https://tldr.takara.ai/p/2612.14907",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Towards safer frontier AI development: first technical best practices",
-    "original_title": "Towards safer frontier AI development: first technical best practices",
-    "summary": "Article URL: <a href=\"https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practi",
-    "link": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
-    "original_title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
-    "summary": "Bloat Engine v1.0.0 is out for Windows. Run AI locally on PCs with limited RAM, even without a dedicated GPU. The instal",
-    "link": "https://news.ycombinator.com/item?id=50863889",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Nicolas Guilhot warns of \"the emergence of an AI-centered war economy\"",
-    "original_title": "Nicolas Guilhot warns of \"the emergence of an AI-centered war economy\"",
-    "summary": "Article URL: <a href=\"https://www.bostonreview.net/articles/inching-toward-the-abyss/\">https://www.bostonreview.net/arti",
-    "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Is AI killing Advent of Code? It's half the size it used to be",
-    "original_title": "Is AI killing Advent of Code? It's half the size it used to be",
-    "summary": "Article URL: <a href=\"https://blog.peng.ly/advent-of-code-is-shrinking/\">https://blog.peng.ly/advent-of-code-is-shrinkin",
-    "link": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Understanding the Acceleration in AI Capabilities",
-    "original_title": "Understanding the Acceleration in AI Capabilities",
-    "summary": "Article URL: <a href=\"https://www.anthropic.com/research/acceleration-in-ai-capabilities\">https://www.anthropic.com/rese",
-    "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Search smuggling: AI rigs its research to prove its point",
-    "original_title": "Search smuggling: AI rigs its research to prove its point",
-    "summary": "Article URL: <a href=\"https://www.danshapiro.com/blog/2026/12/search-smuggling/\">https://www.danshapiro.com/blog/2026/12",
-    "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-    "original_title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-    "summary": "Article URL: <a href=\"https://www.signalandnoise.email/projects/geb-astra/\">https://www.signalandnoise.email/projects/ge",
-    "link": "https://www.signalandnoise.email/projects/geb-astra/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "AI's \"soft nationalization\" hits clearance snag",
-    "original_title": "AI's \"soft nationalization\" hits clearance snag",
-    "summary": "Article URL: <a href=\"https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance\">https://www.axios.com",
-    "link": "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Changing Only the Final Selection Rule in Prompt Search: A Descriptive Study and a Preregistered Replication",
-    "original_title": "Changing Only the Final Selection Rule in Prompt Search: A Descriptive Study and a Preregistered Replication",
-    "summary": "Automatic prompt optimisers end by returning one candidate from a pool of scored candidates. On an imbalanced classifica",
-    "link": "https://tldr.takara.ai/p/2612.16329",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
-    "original_title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
-    "summary": "Robotic manipulation requires precise visual detail and broader scene context, yet their relevance shifts across camera ",
-    "link": "https://tldr.takara.ai/p/2612.16444",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-    "original_title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-    "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contras",
-    "link": "https://tldr.takara.ai/p/2612.17346",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "BAE: Machine Translation Evaluation Beyond Semantic Adequacy",
-    "original_title": "BAE: Machine Translation Evaluation Beyond Semantic Adequacy",
-    "summary": "Machine translation metrics and LLM-based evaluators have made substantial progress in translation evaluation. However, ",
-    "link": "https://tldr.takara.ai/p/2612.15964",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Cross-Path Sub-Hierarchy Decoding with Negative Supervision for Hierarchical Text Classification",
-    "original_title": "Cross-Path Sub-Hierarchy Decoding with Negative Supervision for Hierarchical Text Classification",
-    "summary": "Hierarchical Text Classification (HTC) assigns documents to labels organized in a tree- or DAG-structured hierarchy. Rec",
-    "link": "https://tldr.takara.ai/p/2612.16435",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
-    "original_title": "SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path Assurance",
-    "summary": "Shadow AI is often characterised as an extension of Shadow IT, yet it remains unclear whether the assumptions, risks, an",
-    "link": "https://tldr.takara.ai/p/2612.16546",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
-    "original_title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
-    "summary": "Round-the-clock wide-area surveillance often requires detecting targets only a few pixels wide under varying illuminatio",
-    "link": "https://tldr.takara.ai/p/2612.16106",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems",
-    "original_title": "Learning Instance-Specific Timestep Schedules for Few-Step Diffusion Inverse Problems",
-    "summary": "While diffusion priors have achieved strong performance in imaging inverse problems, timestep scheduling becomes increas",
-    "link": "https://tldr.takara.ai/p/2612.16859",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797066284,
-    "date_str": "12-12 09:04"
-  },
-  {
-    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-    "original_title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-    "summary": "两款语音模型，一并放送",
-    "link": "https://www.qbitai.com/2026/12/516661.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
-  },
-  {
-    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-    "original_title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-    "summary": "SenseNova Realita",
-    "link": "https://www.qbitai.com/2026/12/516571.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
-  },
-  {
-    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-    "original_title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-    "summary": "“部分前沿研究能力超出预期”",
-    "link": "https://www.qbitai.com/2026/12/516558.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
-  },
-  {
-    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-    "original_title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-    "link": "https://www.qbitai.com/2026/12/516554.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
-  },
-  {
-    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-    "original_title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-    "summary": "攻坚整机推理、端云协同与内生安全三道关",
-    "link": "https://www.qbitai.com/2026/12/516549.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
-  },
-  {
-    "title": "刚刚，OpenAI被曝解散了数学团队",
-    "original_title": "刚刚，OpenAI被曝解散了数学团队",
-    "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-    "link": "https://www.qbitai.com/2026/12/516523.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
   }
 ]

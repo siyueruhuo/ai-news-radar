@@ -1,5 +1,165 @@
 [
   {
+    "title": "Performance of AI radiographic suite across 258,373 X-rays from 26 countries",
+    "original_title": "Performance of AI radiographic suite across 258,373 X-rays from 26 countries",
+    "summary": "Article URL: <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S1078817426000374?dgcid=author\">https://www.",
+    "link": "https://www.sciencedirect.com/science/article/abs/pii/S1078817426000374?dgcid=author",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "States sue AI companies, seeking halt to new models",
+    "original_title": "States sue AI companies, seeking halt to new models",
+    "summary": "Article URL: <a href=\"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai\">https://www.axios.com/2026/12/",
+    "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Ask HN: Am I the only one addicted to LLM tokens?",
+    "original_title": "Ask HN: Am I the only one addicted to LLM tokens?",
+    "summary": "The problem is, guys, I'm actively looking for a job, and while I don't have one, I'm having such FOMO.So I'm spending a",
+    "link": "https://news.ycombinator.com/item?id=50918847",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Show HN: Snowman- Local AI, running on wllama spreading through WebTorrent",
+    "original_title": "Show HN: Snowman- Local AI, running on wllama spreading through WebTorrent",
+    "summary": "While waiting at New Delhi railway station for the train to stop, I thought about the amazing architecture thePirateBay ",
+    "link": "https://adoptasnowman.vercel.app",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+    "original_title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+    "summary": "I had a separate \"search\" tool but I realized bash can handle that too, so I deleted it and now it's down to 69 lines fr",
+    "link": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "What makes this AI revolution scary – A SWE perspective",
+    "original_title": "What makes this AI revolution scary – A SWE perspective",
+    "summary": "Article URL: <a href=\"https://bytesizedchunks.net/blog/20261216/\">https://bytesizedchunks.net/blog/20261216/</a>\nComment",
+    "link": "https://bytesizedchunks.net/blog/20261216/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
+    "original_title": "Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
+    "summary": "Article URL: <a href=\"https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-",
+    "link": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+    "original_title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+    "summary": "Article URL: <a href=\"https://thezvi.substack.com/p/dario-amodei-downplays-misalignment\">https://thezvi.substack.com/p/d",
+    "link": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement",
+    "original_title": "Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement",
+    "summary": "Unsupervised learning of deep neural networks (DNNs) for image-quality enhancement can overcome real-world challenges re",
+    "link": "https://tldr.takara.ai/p/2612.22266",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "original_title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "summary": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where ",
+    "link": "https://tldr.takara.ai/p/2612.22897",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "ShinySDF: Neural Surface Rendering for Anisotropic Reflectance",
+    "original_title": "ShinySDF: Neural Surface Rendering for Anisotropic Reflectance",
+    "summary": "Reconstructing objects with anisotropic reflective materials is challenging because their appearance depends jointly on ",
+    "link": "https://tldr.takara.ai/p/2612.22592",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Same Text, More Tokens: A Controlled Test of the Token Tax on Bangla",
+    "original_title": "Same Text, More Tokens: A Controlled Test of the Token Tax on Bangla",
+    "summary": "Tokenizers split Bangla into far more tokens per word than English, and languages with more tokens per word tend to get ",
+    "link": "https://tldr.takara.ai/p/2612.21574",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "A Model-Agnostic Randomized Learning Framework based on Random Model Ensemble",
+    "original_title": "A Model-Agnostic Randomized Learning Framework based on Random Model Ensemble",
+    "summary": "Randomized machine learning algorithms have been studied for different hypothesis classes. In this paper, we propose a m",
+    "link": "https://tldr.takara.ai/p/2612.22256",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+    "original_title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+    "summary": "Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for ",
+    "link": "https://tldr.takara.ai/p/2612.21282",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Systematic lumbar vertebral trabecula assessment: micro photon-counting CT vs. clinical CT",
+    "original_title": "Systematic lumbar vertebral trabecula assessment: micro photon-counting CT vs. clinical CT",
+    "summary": "Purpose To quantify the gaps between clinical CT and photon-counting CT (PCCT) in lumbar vertebrae CT, and to identify c",
+    "link": "https://tldr.takara.ai/p/2612.22205",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
+    "title": "Humor Tax: Post-Training Improves LLM Humor But At What Cost?",
+    "original_title": "Humor Tax: Post-Training Improves LLM Humor But At What Cost?",
+    "summary": "Does post-training impose a measurable \"humor tax\" on language models? We start by separating three outcomes often confl",
+    "link": "https://tldr.takara.ai/p/2612.21459",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797426318,
+    "date_str": "12-16 13:05"
+  },
+  {
     "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
     "original_title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
     "summary": "商汤SenseNova 6.9 Flash",
@@ -1038,165 +1198,5 @@
     "category": "国内前沿",
     "timestamp": 1797010237,
     "date_str": "12-11 17:30"
-  },
-  {
-    "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-    "original_title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-    "summary": "接入1.5万插件",
-    "link": "https://www.qbitai.com/2026/12/516515.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
-  },
-  {
-    "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-    "original_title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-    "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-    "link": "https://www.qbitai.com/2026/12/516501.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797010237,
-    "date_str": "12-11 17:30"
-  },
-  {
-    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-    "original_title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-    "summary": "激辩Agent时代",
-    "link": "https://www.qbitai.com/2026/12/516410.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-    "original_title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-    "summary": "奖金和新股票也暂停了",
-    "link": "https://www.qbitai.com/2026/12/516403.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-    "original_title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-    "summary": "触觉训练数据暴涨近10倍",
-    "link": "https://www.qbitai.com/2026/12/516393.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-    "original_title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-    "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
-    "link": "https://www.qbitai.com/2026/12/516330.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-    "original_title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-    "link": "https://www.qbitai.com/2026/12/516326.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-    "original_title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-    "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
-    "link": "https://www.qbitai.com/2026/12/516318.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-    "original_title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-    "summary": "一句话，说给全世界听。",
-    "link": "https://www.qbitai.com/2026/12/516312.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-    "original_title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-    "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
-    "link": "https://www.qbitai.com/2026/12/516244.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1796950771,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "$π^2$: A Simple Framework for 2D-to-3D Registration",
-    "original_title": "$π^2$: A Simple Framework for 2D-to-3D Registration",
-    "summary": "In this paper, we present \\mymodel, a simple, efficient, and accurate image-to-point-cloud (I2P) registration framework.",
-    "link": "https://tldr.takara.ai/p/2612.14862",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796950775,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization",
-    "original_title": "Editability Map-Guided Morphing for 4D Gaussian Head Avatar Stylization",
-    "summary": "Transforming animatable 4D Gaussian head avatars into target styles requires modifying appearance and geometry while pre",
-    "link": "https://tldr.takara.ai/p/2612.14733",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796950775,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
-    "original_title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
-    "summary": "Reliable detection of distant obstacles is essential for autonomous driving, as it enables timely hazard assessment and ",
-    "link": "https://tldr.takara.ai/p/2612.14576",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796950775,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "ChangeVF: Modeling Divergent Source Changes for Infrared-Visible Video Fusion",
-    "original_title": "ChangeVF: Modeling Divergent Source Changes for Infrared-Visible Video Fusion",
-    "summary": "Infrared-visible video fusion combines complementary thermal and visual information while maintaining temporal continuit",
-    "link": "https://tldr.takara.ai/p/2612.14942",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796950775,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
-    "original_title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
-    "summary": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a",
-    "link": "https://tldr.takara.ai/p/2612.15329",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796950775,
-    "date_str": "12-11 00:59"
-  },
-  {
-    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-    "original_title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
-    "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact,",
-    "link": "https://tldr.takara.ai/p/2612.15111",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1796950775,
-    "date_str": "12-11 00:59"
   }
 ]

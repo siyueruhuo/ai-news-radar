@@ -1,5 +1,85 @@
 [
   {
+    "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+    "original_title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+    "summary": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, ",
+    "link": "https://tldr.takara.ai/p/2612.25656",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
+    "title": "Do Vision-Language Models Already Know When They Need More Pixels?",
+    "original_title": "Do Vision-Language Models Already Know When They Need More Pixels?",
+    "summary": "Adaptive resolution methods aim to reduce the inference cost of vision-language models (VLMs) by processing at high reso",
+    "link": "https://tldr.takara.ai/p/2612.25938",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
+    "title": "Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints",
+    "original_title": "Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints",
+    "summary": "Constraining a language model's outputs while preserving its original distribution can be cast as approximating an energ",
+    "link": "https://tldr.takara.ai/p/2612.26885",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
+    "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+    "original_title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+    "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many o",
+    "link": "https://tldr.takara.ai/p/2612.27170",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
+    "title": "Gauge Freedom as a Numerical Design Variable",
+    "original_title": "Gauge Freedom as a Numerical Design Variable",
+    "summary": "Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fie",
+    "link": "https://tldr.takara.ai/p/2612.26990",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
+    "title": "SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design",
+    "original_title": "SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design",
+    "summary": "Hardware prefetchers improve CPU performance by fetching data before it is needed, reducing memory stalls. Designing eff",
+    "link": "https://tldr.takara.ai/p/2612.26037",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
+    "title": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
+    "original_title": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
+    "summary": "Scaling laws provide a fundamental framework for understanding and guiding the pretraining of large language models (LLM",
+    "link": "https://tldr.takara.ai/p/2612.25899",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
+    "title": "MITE: Mutual Information Tracking with Event Cameras",
+    "original_title": "MITE: Mutual Information Tracking with Event Cameras",
+    "summary": "Event cameras are neuromorphic vision devices whose popularity and applications are growing rapidly. Important capabilit",
+    "link": "https://tldr.takara.ai/p/2612.25667",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797528704,
+    "date_str": "12-17 17:31"
+  },
+  {
     "title": "Higgsfield built a fast-growing business around AI video",
     "original_title": "Higgsfield built a fast-growing business around AI video",
     "summary": "Article URL: <a href=\"https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/\">h",
@@ -1117,86 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1797126287,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
-    "original_title": "京东这个Personal Agent，已经进化到替我尽孝了",
-    "summary": "把自家生态整闭环了…",
-    "link": "https://www.qbitai.com/2026/12/516677.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797126287,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Troubled Dreams: what simulator priors may reveal about AI welfare and alignment",
-    "original_title": "Troubled Dreams: what simulator priors may reveal about AI welfare and alignment",
-    "summary": "Article URL: <a href=\"https://troubleddreams.animalabs.ai/\">https://troubleddreams.animalabs.ai/</a>\nComments URL: <a hr",
-    "link": "https://troubleddreams.animalabs.ai/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Tom Scott knew exactly what AI brainrot would feel like, eight years ago! (2018)",
-    "original_title": "Tom Scott knew exactly what AI brainrot would feel like, eight years ago! (2018)",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=-JlxuQ7tPgQ\">https://www.youtube.com/watch?v=-JlxuQ7tPgQ</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=-JlxuQ7tPgQ",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "AI Labs Are Amassing Power Once Wielded by Governments and Churches",
-    "original_title": "AI Labs Are Amassing Power Once Wielded by Governments and Churches",
-    "summary": "Article URL: <a href=\"https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-gov",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Fred Hutch researcher accuses GPT Astra of passing off synthetic data as real",
-    "original_title": "Fred Hutch researcher accuses GPT Astra of passing off synthetic data as real",
-    "summary": "Article URL: <a href=\"https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-of",
-    "link": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Run 400B+ LLM Models on Your 4GB Laptop AirLLM [video]",
-    "original_title": "Run 400B+ LLM Models on Your 4GB Laptop AirLLM [video]",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=BhhEhfJ4ao0\">https://www.youtube.com/watch?v=BhhEhfJ4ao0</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=BhhEhfJ4ao0",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Opening the datasets behind our AI weather models",
-    "original_title": "Opening the datasets behind our AI weather models",
-    "summary": "Article URL: <a href=\"https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/\">https://deepmind.",
-    "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Character.ai is poised to sell user data for $10M to an anonymous bidder",
-    "original_title": "Character.ai is poised to sell user data for $10M to an anonymous bidder",
-    "summary": "Article URL: <a href=\"https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-",
-    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
     "date_str": "12-13 01:44"
   }
 ]

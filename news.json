@@ -1,5 +1,165 @@
 [
   {
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "original_title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "summary": "跨本体跨任务零样本泛化",
+    "link": "https://www.qbitai.com/2026/12/517829.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "original_title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "summary": "24小时AI自主科研系统，完全开源",
+    "link": "https://www.qbitai.com/2026/12/517821.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "original_title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "summary": "国产算力生态迎来新变量",
+    "link": "https://www.qbitai.com/2026/12/517805.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "original_title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "link": "https://www.qbitai.com/2026/12/517786.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "original_title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+    "link": "https://www.qbitai.com/2026/12/517780.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+    "original_title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/517765.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+    "original_title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+    "summary": "亚马逊云科技提出「纵深信任」",
+    "link": "https://www.qbitai.com/2026/12/517698.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+    "original_title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+    "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+    "link": "https://www.qbitai.com/2026/12/517693.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797543784,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "Afaia: Agentic Framework for AI-Driven Analysis",
+    "original_title": "Afaia: Agentic Framework for AI-Driven Analysis",
+    "summary": "Article URL: <a href=\"https://github.com/rodispantelis/AFAIA\">https://github.com/rodispantelis/AFAIA</a>\nComments URL: <",
+    "link": "https://github.com/rodispantelis/AFAIA",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "Marshall AI",
+    "original_title": "Marshall AI",
+    "summary": "Article URL: <a href=\"https://whoismarshall.com/\">https://whoismarshall.com/</a>\nComments URL: <a href=\"https://news.yco",
+    "link": "https://whoismarshall.com/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "Google's AI traffic light project now covers 44 Seattle intersections",
+    "original_title": "Google's AI traffic light project now covers 44 Seattle intersections",
+    "summary": "Article URL: <a href=\"https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections",
+    "link": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "AI companies said the quiet part out loud",
+    "original_title": "AI companies said the quiet part out loud",
+    "summary": "Article URL: <a href=\"https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud\">https://coryalth",
+    "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
+    "original_title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
+    "summary": "Article URL: <a href=\"https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension\">https://github.com/michae",
+    "link": "https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "Connect YNAB to ChatGPT, Claude, and Gemini",
+    "original_title": "Connect YNAB to ChatGPT, Claude, and Gemini",
+    "summary": "Article URL: <a href=\"https://www.ynab.com/whats-new/connect-ynab-to-chatgpt-claude-gemini\">https://www.ynab.com/whats-n",
+    "link": "https://www.ynab.com/whats-new/connect-ynab-to-chatgpt-claude-gemini",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
+    "original_title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
+    "summary": "Article URL: <a href=\"https://baremetalbrawl.co.uk/\">https://baremetalbrawl.co.uk/</a>\nComments URL: <a href=\"https://ne",
+    "link": "https://baremetalbrawl.co.uk/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
+    "title": "Justice Department Hit in AI-Powered Cyberattack Wave",
+    "original_title": "Justice Department Hit in AI-Powered Cyberattack Wave",
+    "summary": "Article URL: <a href=\"https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powere",
+    "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797543795,
+    "date_str": "12-17 21:43"
+  },
+  {
     "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
     "original_title": "Comet: Growing Full-Body Motion from Egocentric Observations",
     "summary": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, ",
@@ -1038,165 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1797228034,
     "date_str": "12-14 06:00"
-  },
-  {
-    "title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
-    "original_title": "Auditing Evidence Use in LLM Judges: An Evidence-Contract Pilot",
-    "summary": "A dialogue judge can identify a factual error yet miss what the user reported about the answer. We tested whether judges",
-    "link": "https://tldr.takara.ai/p/2612.15729",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797228034,
-    "date_str": "12-14 06:00"
-  },
-  {
-    "title": "Time Flies: Preserving Temporal Information in Video LLMs at Ultra-Low Token Budgets",
-    "original_title": "Time Flies: Preserving Temporal Information in Video LLMs at Ultra-Low Token Budgets",
-    "summary": "Video large language models (Video-LLMs) excel at video understanding, yet processing dense visual-token sequences remai",
-    "link": "https://tldr.takara.ai/p/2612.12221",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797228034,
-    "date_str": "12-14 06:00"
-  },
-  {
-    "title": "Learning to Be Biased: Controlled Bias Specialization for Debiased Image Classification",
-    "original_title": "Learning to Be Biased: Controlled Bias Specialization for Debiased Image Classification",
-    "summary": "Deep neural networks exhibit a strong inductive bias towards simplicity, often latching onto spurious correlations such ",
-    "link": "https://tldr.takara.ai/p/2612.16263",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797228034,
-    "date_str": "12-14 06:00"
-  },
-  {
-    "title": "Ask Before You Guess: Using Belief Rule Bases of Expert Knowledge to Warm Start EMO",
-    "original_title": "Ask Before You Guess: Using Belief Rule Bases of Expert Knowledge to Warm Start EMO",
-    "summary": "Evolutionary multiobjective optimization (EMO) methods often start from a random population, assuming minimal prior know",
-    "link": "https://tldr.takara.ai/p/2612.16759",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797228034,
-    "date_str": "12-14 06:00"
-  },
-  {
-    "title": "Just Point Transformers",
-    "original_title": "Just Point Transformers",
-    "summary": "Point cloud Transformers achieve strong performance but often rely on specialized spatial data structures, sparse convol",
-    "link": "https://tldr.takara.ai/p/2612.11389",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797228034,
-    "date_str": "12-14 06:00"
-  },
-  {
-    "title": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
-    "original_title": "Microsoft president Smith:AI accident could hit critical infrastructure ≤60 days",
-    "summary": "Article URL: <a href=\"https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/\">https://fo",
-    "link": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "original_title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "summary": "Article URL: <a href=\"https://openai.com/business/customer-stories/mozilla-firefox-security/\">https://openai.com/busines",
-    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "Show HN: Execlock – a lockfile for the files AI coding agents run automatically",
-    "original_title": "Show HN: Execlock – a lockfile for the files AI coding agents run automatically",
-    "summary": "Article URL: <a href=\"https://github.com/gkganesh12/execlock\">https://github.com/gkganesh12/execlock</a>\nComments URL: <",
-    "link": "https://github.com/gkganesh12/execlock",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
-    "original_title": "The Hardest Math Class Has a Brutal New Problem–and AI Can't Solve It",
-    "summary": "Article URL: <a href=\"https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa\">https://www.wsj.com/tech/ai/har",
-    "link": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "Show HN: OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon",
-    "original_title": "Show HN: OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon",
-    "summary": "Article URL: <a href=\"https://github.com/zach0028/oxil\">https://github.com/zach0028/oxil</a>\nComments URL: <a href=\"http",
-    "link": "https://github.com/zach0028/oxil",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "AI attacked AWS,got down playing games",
-    "original_title": "AI attacked AWS,got down playing games",
-    "summary": "Article URL: <a href=\"https://agentic.tracebit.com/agents-play-games/\">https://agentic.tracebit.com/agents-play-games/</",
-    "link": "https://agentic.tracebit.com/agents-play-games/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "AI capabilities in theoretical physics outpace attempts to measure them",
-    "original_title": "AI capabilities in theoretical physics outpace attempts to measure them",
-    "summary": "Article URL: <a href=\"https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measu",
-    "link": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
-    "original_title": "Show HN: I built a fake $10M bank and asked AI agents to rob it",
-    "summary": "So I have been building Flit for the past 2 years because of an article I read about bank fraud in my home country, Nige",
-    "link": "https://play.agentflit.com/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797175410,
-    "date_str": "12-13 15:23"
-  },
-  {
-    "title": "Qwen-SVG离大谱，连声音都能Coding了",
-    "original_title": "Qwen-SVG离大谱，连声音都能Coding了",
-    "summary": "纯代码Coding出有声视频",
-    "link": "https://www.qbitai.com/2026/12/516721.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797126287,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-    "original_title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-    "summary": "机器人必须及时应对变化",
-    "link": "https://www.qbitai.com/2026/12/516713.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797126287,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-    "original_title": "听懂，正在成为端侧智能的“第一瓶颈”",
-    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
-    "link": "https://www.qbitai.com/2026/12/516705.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797126287,
-    "date_str": "12-13 01:44"
   }
 ]

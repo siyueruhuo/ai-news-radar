@@ -1,5 +1,85 @@
 [
   {
+    "title": "Higgsfield built a fast-growing business around AI video",
+    "original_title": "Higgsfield built a fast-growing business around AI video",
+    "summary": "Article URL: <a href=\"https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/\">h",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
+    "title": "I got tired of \"free\" AI sites asking for money, so I made my own true list",
+    "original_title": "I got tired of \"free\" AI sites asking for money, so I made my own true list",
+    "summary": "Article URL: <a href=\"https://freeainexus.com\">https://freeainexus.com</a>\nComments URL: <a href=\"https://news.ycombinat",
+    "link": "https://freeainexus.com",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
+    "title": "Google to pay $1B and allow US schools to turn off AI mode as part of FTC deal",
+    "original_title": "Google to pay $1B and allow US schools to turn off AI mode as part of FTC deal",
+    "summary": "Article URL: <a href=\"https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools\">https://www.thegu",
+    "link": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
+    "title": "GPT-6.3 Astra reconstructed shredded documents from a pile of paper fragments",
+    "original_title": "GPT-6.3 Astra reconstructed shredded documents from a pile of paper fragments",
+    "summary": "Article URL: <a href=\"https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-per",
+    "link": "https://www.techradar.com/ai-platforms-assistants/chatgpt/think-your-paper-shredder-keeps-your-personal-information-safe-gpt-6-3-astra-reconstructed-4-shredded-documents-from-a-pile-of-paper-fragments-in-just-20-minutes",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
+    "title": "Show HN: Better Humanizer – a free AI text humanizer that keeps citations",
+    "original_title": "Show HN: Better Humanizer – a free AI text humanizer that keeps citations",
+    "summary": "Article URL: <a href=\"https://betterhumanizer.ai/\">https://betterhumanizer.ai/</a>\nComments URL: <a href=\"https://news.y",
+    "link": "https://betterhumanizer.ai/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
+    "title": "Show HN: Ritto AI – teach a Windows app a web form task by example",
+    "original_title": "Show HN: Ritto AI – teach a Windows app a web form task by example",
+    "summary": "Article URL: <a href=\"https://ritto.ai\">https://ritto.ai</a>\nComments URL: <a href=\"https://news.ycombinator.com/item?id",
+    "link": "https://ritto.ai",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
+    "title": "Sabi-Noema-1.5: open 27B beats GPT-6 Luna and Claude Haiku 5.5 on 8 of 11",
+    "original_title": "Sabi-Noema-1.5: open 27B beats GPT-6 Luna and Claude Haiku 5.5 on 8 of 11",
+    "summary": "Article URL: <a href=\"https://huggingface.co/sabicap/sabi-noema-1.5\">https://huggingface.co/sabicap/sabi-noema-1.5</a>\nC",
+    "link": "https://huggingface.co/sabicap/sabi-noema-1.5",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
+    "title": "Pamet: Local-first, event-sourced AI agent memory in Rust/SQLite",
+    "original_title": "Pamet: Local-first, event-sourced AI agent memory in Rust/SQLite",
+    "summary": "Article URL: <a href=\"https://github.com/thewulf7/pamet\">https://github.com/thewulf7/pamet</a>\nComments URL: <a href=\"ht",
+    "link": "https://github.com/thewulf7/pamet",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797504238,
+    "date_str": "12-17 10:43"
+  },
+  {
     "title": "李连杰，已经在用Seedance 2.6了！",
     "original_title": "李连杰，已经在用Seedance 2.6了！",
     "summary": "用上了5年前的芯片",
@@ -1117,86 +1197,6 @@
     "source": "Hacker News AI",
     "category": "极客热议",
     "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "The Superpowers plugin is probably making your AI coding agent worse",
-    "original_title": "The Superpowers plugin is probably making your AI coding agent worse",
-    "summary": "Article URL: <a href=\"https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/\">https://www.randalolson.c",
-    "link": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797126297,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-    "original_title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
-    "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent ",
-    "link": "https://tldr.takara.ai/p/2612.11660",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter",
-    "original_title": "A False Sense of Security: How FLAME Collapses into a Biased Update-Norm Filter",
-    "summary": "FLAME aims to filter malicious directions in federated learning, yet our geometric and empirical audit shows it structur",
-    "link": "https://tldr.takara.ai/p/2612.12487",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models",
-    "original_title": "From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models",
-    "summary": "Masked Diffusion Language Models (MDLMs) generate text by unmasking several tokens per step, so their output quality dep",
-    "link": "https://tldr.takara.ai/p/2612.14222",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
-    "original_title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
-    "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observati",
-    "link": "https://tldr.takara.ai/p/2612.13005",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
-    "original_title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
-    "summary": "Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of querie",
-    "link": "https://tldr.takara.ai/p/2612.16865",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
-    "original_title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
-    "summary": "Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is",
-    "link": "https://tldr.takara.ai/p/2612.16769",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
-    "date_str": "12-13 01:44"
-  },
-  {
-    "title": "LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache",
-    "original_title": "LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache",
-    "summary": "Streaming video understanding requires answering queries at any time as frames arrive, using only observations available",
-    "link": "https://tldr.takara.ai/p/2612.12010",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797126298,
     "date_str": "12-13 01:44"
   }
 ]

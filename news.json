@@ -1,5 +1,165 @@
 [
   {
+    "title": "Exposing the student behind a global AI scam [video]",
+    "original_title": "Exposing the student behind a global AI scam [video]",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=o4F8j8a364g\">https://www.youtube.com/watch?v=o4F8j8a364g</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=o4F8j8a364g",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Anthropic debates whether AI chatbot might deserve rights",
+    "original_title": "Anthropic debates whether AI chatbot might deserve rights",
+    "summary": "Article URL: <a href=\"https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd\">https://www.ft.com/content/162b3a",
+    "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
+    "original_title": "Show HN: Firma – Open-source, self-hosted e-signatures for AI agents (MCP)",
+    "summary": "Article URL: <a href=\"https://github.com/mmajoris/firma\">https://github.com/mmajoris/firma</a>\nComments URL: <a href=\"ht",
+    "link": "https://github.com/mmajoris/firma",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Manually developing a TUI RSS reader in the age of AI: eilmeldung 2.0 released",
+    "original_title": "Manually developing a TUI RSS reader in the age of AI: eilmeldung 2.0 released",
+    "summary": "Article URL: <a href=\"https://github.com/christo-auer/eilmeldung\">https://github.com/christo-auer/eilmeldung</a>\nComment",
+    "link": "https://github.com/christo-auer/eilmeldung",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "IDE-agnostic projects and parallel processing update for AI delegation scheme",
+    "original_title": "IDE-agnostic projects and parallel processing update for AI delegation scheme",
+    "summary": "Article URL: <a href=\"https://twitter.com/boogiefromzk/status/2133928076513890662\">https://twitter.com/boogiefromzk/stat",
+    "link": "https://twitter.com/boogiefromzk/status/2133928076513890662",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "VEIR and the Superconducting Future of AI Data Center Power",
+    "original_title": "VEIR and the Superconducting Future of AI Data Center Power",
+    "summary": "Article URL: <a href=\"https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-",
+    "link": "https://www.datacenterfrontier.com/energy/article/55420023/veir-and-the-superconducting-future-of-ai-data-center-power",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Reaching 92.2% on LoCoMo with zero retrieval LLM calls on PostgreSQL",
+    "original_title": "Reaching 92.2% on LoCoMo with zero retrieval LLM calls on PostgreSQL",
+    "summary": "Article URL: <a href=\"https://memnos.net/blog-v0211-benchmarks.html\">https://memnos.net/blog-v0211-benchmarks.html</a>\nC",
+    "link": "https://memnos.net/blog-v0211-benchmarks.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Show HN: dcut.studio – Auto-expand simple prompts into cinematic AI video prompt",
+    "original_title": "Show HN: dcut.studio – Auto-expand simple prompts into cinematic AI video prompt",
+    "summary": "Article URL: <a href=\"https://dcut.studio\">https://dcut.studio</a>\nComments URL: <a href=\"https://news.ycombinator.com/i",
+    "link": "https://dcut.studio",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
+    "original_title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
+    "summary": "ITSM tickets contain heterogeneous information combining textual, categorical, and numerical data. In this study, we inv",
+    "link": "https://tldr.takara.ai/p/2612.28790",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "DreamTeam4D: Collaborative Motion Understanding via Forecasting",
+    "original_title": "DreamTeam4D: Collaborative Motion Understanding via Forecasting",
+    "summary": "Understanding collaborative group behavior is essential for AI agents to anticipate how to respond to one another and op",
+    "link": "https://tldr.takara.ai/p/2612.27848",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+    "original_title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+    "summary": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer que",
+    "link": "https://tldr.takara.ai/p/2612.27759",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Provenance Verification for Vision-Language Models Robust to Downstream Adaptation",
+    "original_title": "Provenance Verification for Vision-Language Models Robust to Downstream Adaptation",
+    "summary": "The widespread adoption of open-source vision-language models (VLMs) accelerates technological innovation while introduc",
+    "link": "https://tldr.takara.ai/p/2612.28008",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+    "original_title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+    "summary": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but",
+    "link": "https://tldr.takara.ai/p/2612.28098",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "A Benchmark for Compact Aerial Face Recognition Across Acquisition Days",
+    "original_title": "A Benchmark for Compact Aerial Face Recognition Across Acquisition Days",
+    "summary": "We investigate how well compact models recognize faces recorded from unmanned aerial vehicles on different days. We intr",
+    "link": "https://tldr.takara.ai/p/2612.28378",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose",
+    "original_title": "Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose",
+    "summary": "Evaluating free-form answers requires accepting changes in phrasing while detecting changes in meaning. We introduce Off",
+    "link": "https://tldr.takara.ai/p/2612.27728",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
+    "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
+    "original_title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
+    "summary": "Pattern-reconfigurable MIMO (PR-MIMO) arrays switch modes between sounding and data, making single-packet recovery of un",
+    "link": "https://tldr.takara.ai/p/2612.27721",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797604643,
+    "date_str": "12-18 14:37"
+  },
+  {
     "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
     "original_title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
     "summary": "Article URL: <a href=\"https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol\">https://wgx.gemlogger.com/",
@@ -1038,165 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1797308500,
     "date_str": "12-15 04:21"
-  },
-  {
-    "title": "OpenAI's Skydive shifts how we interact with AI",
-    "original_title": "OpenAI's Skydive shifts how we interact with AI",
-    "summary": "Article URL: <a href=\"https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai\">https://www.",
-    "link": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797308500,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "The AI-driven Russian cyberattack on Kyiv Independent and other targets",
-    "original_title": "The AI-driven Russian cyberattack on Kyiv Independent and other targets",
-    "summary": "Article URL: <a href=\"https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-tar",
-    "link": "https://kyivindependent.com/inside-the-ai-driven-russian-cyberattack-on-kyiv-independent-other-targets/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797308500,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-    "original_title": "UK orders Meta to open WhatsApp to third-party AI agents",
-    "summary": "Article URL: <a href=\"https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/\">https://www.",
-    "link": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797308500,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "Information mutation across AI-agent communication architectures",
-    "original_title": "Information mutation across AI-agent communication architectures",
-    "summary": "Article URL: <a href=\"https://www.nature.com/articles/s41598-026-77364-1\">https://www.nature.com/articles/s41598-026-773",
-    "link": "https://www.nature.com/articles/s41598-026-77364-1",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797308500,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "London protesters call for public control of AI privacy",
-    "original_title": "London protesters call for public control of AI privacy",
-    "summary": "Article URL: <a href=\"https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the",
-    "link": "https://www.techradar.com/vpn/vpn-privacy-security/london-protesters-call-to-put-ai-privacy-in-the-peoples-hands",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797308500,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex",
-    "original_title": "Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex",
-    "summary": "Article URL: <a href=\"https://github.com/zhuzhuc/ccode\">https://github.com/zhuzhuc/ccode</a>\nComments URL: <a href=\"http",
-    "link": "https://github.com/zhuzhuc/ccode",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797308500,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-    "original_title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-    "summary": "Article URL: <a href=\"https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1",
-    "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797308500,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
-    "original_title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
-    "summary": "E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and rankin",
-    "link": "https://tldr.takara.ai/p/2612.12974",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797308501,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "OmniSG: Omni-modal Scene Graph Parser",
-    "original_title": "OmniSG: Omni-modal Scene Graph Parser",
-    "summary": "Scene graphs represent a scene as object instances and their relations. Existing parsers are trained for a single modali",
-    "link": "https://tldr.takara.ai/p/2612.16466",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797308501,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction",
-    "original_title": "Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction",
-    "summary": "Being curious and actively exploring for information is often a foundation of effective learning and adaptive decision-m",
-    "link": "https://tldr.takara.ai/p/2612.18362",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797308501,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
-    "original_title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
-    "summary": "Autoregressive video generation relies on a growing key-value (KV) cache to retain information from previous frames, whi",
-    "link": "https://tldr.takara.ai/p/2612.15740",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797308501,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
-    "original_title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
-    "summary": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered ag",
-    "link": "https://tldr.takara.ai/p/2612.16953",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797308501,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-    "original_title": "Why Does Deep Learning Generalize? Coherent Fitting",
-    "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting",
-    "link": "https://tldr.takara.ai/p/2612.13660",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797308501,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
-    "original_title": "RF-Keypoint: Continuous Density for Efficient Pose Estimation",
-    "summary": "The most accurate keypoint estimators lean on choices tied to one domain: pretraining on a corpus curated for humans, ex",
-    "link": "https://tldr.takara.ai/p/2612.15952",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797308501,
-    "date_str": "12-15 04:21"
-  },
-  {
-    "title": "2026年度AI十大趋势发布｜量子位智库",
-    "original_title": "2026年度AI十大趋势发布｜量子位智库",
-    "summary": "如何组织智能成为关键命题",
-    "link": "https://www.qbitai.com/2026/12/516918.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797228028,
-    "date_str": "12-14 06:00"
-  },
-  {
-    "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-    "original_title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-    "summary": "量子计算将以“双指数规律”增长",
-    "link": "https://www.qbitai.com/2026/12/516805.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797228028,
-    "date_str": "12-14 06:00"
   }
 ]

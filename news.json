@@ -1,5 +1,85 @@
 [
   {
+    "title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
+    "original_title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
+    "summary": "Article URL: <a href=\"https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-f",
+    "link": "https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
+    "title": "Email writing in the age of AI: my paradox",
+    "original_title": "Email writing in the age of AI: my paradox",
+    "summary": "A few years ago, while writing a professional email, I would spend considerable time proofing it before sending. Similar",
+    "link": "https://news.ycombinator.com/item?id=50962378",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
+    "title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi",
+    "original_title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi",
+    "summary": "Article URL: <a href=\"https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi\">https://www.eff.org/deeplinks/2026/1",
+    "link": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
+    "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+    "original_title": "I'm resigning from Google DeepMind. We must slow AI development – now",
+    "summary": "Article URL: <a href=\"https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development\">https://www.",
+    "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
+    "title": "Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors",
+    "original_title": "Banks Facing AI-Fueled Cyberattacks Suspected from China, State Actors",
+    "summary": "Article URL: <a href=\"https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state",
+    "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
+    "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+    "original_title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+    "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe ",
+    "link": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
+    "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+    "original_title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+    "summary": "Article URL: <a href=\"https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown\">https://",
+    "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
+    "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
+    "original_title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
+    "summary": "Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu",
+    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797664830,
+    "date_str": "12-19 07:20"
+  },
+  {
     "title": "OpenAI is hiring 'Blade Runners' to hunt down rogue AI",
     "original_title": "OpenAI is hiring 'Blade Runners' to hunt down rogue AI",
     "summary": "Article URL: <a href=\"https://www.machinesociety.ai/p/openai-is-hiring-blade-runners-to\">https://www.machinesociety.ai/p",
@@ -1117,86 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-    "original_title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-    "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
-    "link": "https://www.qbitai.com/2026/12/517377.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-    "original_title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/12/517350.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-    "original_title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-    "summary": "真机闭环决策迈入亚秒级",
-    "link": "https://www.qbitai.com/2026/12/517336.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-    "original_title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-    "summary": "刚官宣超亿元融资就交卷",
-    "link": "https://www.qbitai.com/2026/12/517316.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-    "original_title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-    "summary": "给出AI走出手机的新方向",
-    "link": "https://www.qbitai.com/2026/12/517305.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "Open Source GPT Skydive",
-    "original_title": "Open Source GPT Skydive",
-    "summary": "Article URL: <a href=\"https://github.com/castor639/airglide\">https://github.com/castor639/airglide</a>\nComments URL: <a ",
-    "link": "https://github.com/castor639/airglide",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797385792,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "AI-assisted attacker stole vCenter's SSO signing key in 69 seconds",
-    "original_title": "AI-assisted attacker stole vCenter's SSO signing key in 69 seconds",
-    "summary": "Article URL: <a href=\"https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-",
-    "link": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797385792,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "A Word on Generative AI",
-    "original_title": "A Word on Generative AI",
-    "summary": "Article URL: <a href=\"https://lowendmac.com/2026/a-word-on-generative-ai/\">https://lowendmac.com/2026/a-word-on-generati",
-    "link": "https://lowendmac.com/2026/a-word-on-generative-ai/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797385792,
     "date_str": "12-16 01:49"
   }
 ]

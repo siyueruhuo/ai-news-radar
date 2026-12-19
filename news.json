@@ -1,5 +1,145 @@
 [
   {
+    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+    "original_title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+    "summary": "想成为死前发财的游戏界梵高。",
+    "link": "https://www.qbitai.com/2026/12/518011.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797720183,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "original_title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "summary": "没拍到的东西，也能被AI猜出来了！",
+    "link": "https://www.qbitai.com/2026/12/518009.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797720183,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "original_title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/517999.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797720183,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+    "original_title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+    "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+    "link": "https://www.qbitai.com/2026/12/517993.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797720183,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "original_title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "summary": "未来数学论文的价值更多体现在叙事上",
+    "link": "https://www.qbitai.com/2026/12/517995.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797720183,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+    "original_title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+    "summary": "编程成本暴降30%",
+    "link": "https://www.qbitai.com/2026/12/517989.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797720183,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+    "original_title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+    "summary": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent execute",
+    "link": "https://tldr.takara.ai/p/2612.22689",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+    "original_title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+    "summary": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the ris",
+    "link": "https://tldr.takara.ai/p/2612.29045",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation",
+    "original_title": "Slice-aware topological priors for myocardium segmentation in cardiac MRI: a base-to-apex evaluation",
+    "summary": "Topological priors for myocardium segmentation assume that every short-axis slice shows one ring (Betti numbers $β_0=1$,",
+    "link": "https://tldr.takara.ai/p/2612.26101",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "Emergent Effective Physics Inside Frozen Neural World Models",
+    "original_title": "Emergent Effective Physics Inside Frozen Neural World Models",
+    "summary": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simula",
+    "link": "https://tldr.takara.ai/p/2612.25794",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+    "original_title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+    "summary": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream t",
+    "link": "https://tldr.takara.ai/p/2612.22714",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "Complete Causal Structure Identification with Background Knowledge is NP-hard in the Presence of Latent Variables",
+    "original_title": "Complete Causal Structure Identification with Background Knowledge is NP-hard in the Presence of Latent Variables",
+    "summary": "Maximal ancestral graphs (MAGs) characterize causal relations in the presence of latent and selection variables, and a p",
+    "link": "https://tldr.takara.ai/p/2612.24476",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+    "original_title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+    "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct proc",
+    "link": "https://tldr.takara.ai/p/2612.27206",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
+    "title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
+    "original_title": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
+    "summary": "Benchmark contamination can overstate the performance of medical multimodal large language models (MLLMs), yet independe",
+    "link": "https://tldr.takara.ai/p/2612.28670",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797720188,
+    "date_str": "12-19 22:43"
+  },
+  {
     "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
     "original_title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
     "summary": "Device-free human activity recognition (HAR) via Wi-Fi Channel State Information (CSI) is fundamentally restricted by do",
@@ -1058,145 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1797458384,
     "date_str": "12-16 21:59"
-  },
-  {
-    "title": "Understanding and Enhancing the Phase-Dependent Acceleration of SAM",
-    "original_title": "Understanding and Enhancing the Phase-Dependent Acceleration of SAM",
-    "summary": "Sharpness-Aware Minimization (SAM) has achieved remarkable empirical success across machine learning applications, large",
-    "link": "https://tldr.takara.ai/p/2612.23798",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797458384,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation",
-    "original_title": "Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation",
-    "summary": "Human-scene interaction (HSI) synthesis aims to generate natural human motion that accomplishes intended actions while r",
-    "link": "https://tldr.takara.ai/p/2612.23561",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797458384,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-    "original_title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
-    "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, s",
-    "link": "https://tldr.takara.ai/p/2612.25016",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797458384,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "Performance of AI radiographic suite across 258,373 X-rays from 26 countries",
-    "original_title": "Performance of AI radiographic suite across 258,373 X-rays from 26 countries",
-    "summary": "Article URL: <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S1078817426000374?dgcid=author\">https://www.",
-    "link": "https://www.sciencedirect.com/science/article/abs/pii/S1078817426000374?dgcid=author",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "States sue AI companies, seeking halt to new models",
-    "original_title": "States sue AI companies, seeking halt to new models",
-    "summary": "Article URL: <a href=\"https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai\">https://www.axios.com/2026/12/",
-    "link": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Ask HN: Am I the only one addicted to LLM tokens?",
-    "original_title": "Ask HN: Am I the only one addicted to LLM tokens?",
-    "summary": "The problem is, guys, I'm actively looking for a job, and while I don't have one, I'm having such FOMO.So I'm spending a",
-    "link": "https://news.ycombinator.com/item?id=50918847",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Show HN: Snowman- Local AI, running on wllama spreading through WebTorrent",
-    "original_title": "Show HN: Snowman- Local AI, running on wllama spreading through WebTorrent",
-    "summary": "While waiting at New Delhi railway station for the train to stop, I thought about the amazing architecture thePirateBay ",
-    "link": "https://adoptasnowman.vercel.app",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-    "original_title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
-    "summary": "I had a separate \"search\" tool but I realized bash can handle that too, so I deleted it and now it's down to 69 lines fr",
-    "link": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "What makes this AI revolution scary – A SWE perspective",
-    "original_title": "What makes this AI revolution scary – A SWE perspective",
-    "summary": "Article URL: <a href=\"https://bytesizedchunks.net/blog/20261216/\">https://bytesizedchunks.net/blog/20261216/</a>\nComment",
-    "link": "https://bytesizedchunks.net/blog/20261216/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
-    "original_title": "Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
-    "summary": "Article URL: <a href=\"https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-",
-    "link": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-    "original_title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-    "summary": "Article URL: <a href=\"https://thezvi.substack.com/p/dario-amodei-downplays-misalignment\">https://thezvi.substack.com/p/d",
-    "link": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement",
-    "original_title": "Bayesian Variational Deep Learning with Stochastic Perturbations and Langevin Expectation Maximization for Unsupervised Image-Quality Enhancement",
-    "summary": "Unsupervised learning of deep neural networks (DNNs) for image-quality enhancement can overcome real-world challenges re",
-    "link": "https://tldr.takara.ai/p/2612.22266",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
-    "original_title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
-    "summary": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where ",
-    "link": "https://tldr.takara.ai/p/2612.22897",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "ShinySDF: Neural Surface Rendering for Anisotropic Reflectance",
-    "original_title": "ShinySDF: Neural Surface Rendering for Anisotropic Reflectance",
-    "summary": "Reconstructing objects with anisotropic reflective materials is challenging because their appearance depends jointly on ",
-    "link": "https://tldr.takara.ai/p/2612.22592",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
   }
 ]

@@ -1,5 +1,85 @@
 [
   {
+    "title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
+    "original_title": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing",
+    "summary": "Device-free human activity recognition (HAR) via Wi-Fi Channel State Information (CSI) is fundamentally restricted by do",
+    "link": "https://tldr.takara.ai/p/2612.22668",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
+    "title": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+    "original_title": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+    "summary": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on sta",
+    "link": "https://tldr.takara.ai/p/2612.28687",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
+    "title": "Lifted Geometry-Aligned GNNs for Max-k-Cut",
+    "original_title": "Lifted Geometry-Aligned GNNs for Max-k-Cut",
+    "summary": "Max-$k$-Cut is a fundamental NP-hard combinatorial optimization problem. Although learning methods have shown promise, g",
+    "link": "https://tldr.takara.ai/p/2612.22340",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
+    "title": "Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography",
+    "original_title": "Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography",
+    "summary": "Fetal echocardiographic object detection is challenging because cardiac structures vary in size, and smaller structures ",
+    "link": "https://tldr.takara.ai/p/2612.25942",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
+    "title": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
+    "original_title": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
+    "summary": "Hospitals that cannot send data to cloud models can instead use small language models (SLMs) that run on premises to dra",
+    "link": "https://tldr.takara.ai/p/2612.23323",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
+    "title": "Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
+    "original_title": "Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
+    "summary": "Video generation models show strong potential for architectural visualization and interior design, motivating floor-plan",
+    "link": "https://tldr.takara.ai/p/2612.24569",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
+    "title": "SOLAR: Neural Operator Training with Solver Online Labeling and Replay",
+    "original_title": "SOLAR: Neural Operator Training with Solver Online Labeling and Replay",
+    "summary": "We propose a novel training paradigm for neural operators where the learning targets are provided by a classical PDE sol",
+    "link": "https://tldr.takara.ai/p/2612.27738",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
+    "title": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
+    "original_title": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
+    "summary": "Complex spoken tasks require agents to reason about goals, constraints, and actions while keeping the conversation movin",
+    "link": "https://tldr.takara.ai/p/2612.28768",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797703239,
+    "date_str": "12-19 18:00"
+  },
+  {
     "title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
     "original_title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
     "summary": "Article URL: <a href=\"https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-f",
@@ -1118,85 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1797426318,
     "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Same Text, More Tokens: A Controlled Test of the Token Tax on Bangla",
-    "original_title": "Same Text, More Tokens: A Controlled Test of the Token Tax on Bangla",
-    "summary": "Tokenizers split Bangla into far more tokens per word than English, and languages with more tokens per word tend to get ",
-    "link": "https://tldr.takara.ai/p/2612.21574",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "A Model-Agnostic Randomized Learning Framework based on Random Model Ensemble",
-    "original_title": "A Model-Agnostic Randomized Learning Framework based on Random Model Ensemble",
-    "summary": "Randomized machine learning algorithms have been studied for different hypothesis classes. In this paper, we propose a m",
-    "link": "https://tldr.takara.ai/p/2612.22256",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
-    "original_title": "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
-    "summary": "Sparse autoencoders (SAEs) decompose activations into sparse, interpretable features and have become a central tool for ",
-    "link": "https://tldr.takara.ai/p/2612.21282",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Systematic lumbar vertebral trabecula assessment: micro photon-counting CT vs. clinical CT",
-    "original_title": "Systematic lumbar vertebral trabecula assessment: micro photon-counting CT vs. clinical CT",
-    "summary": "Purpose To quantify the gaps between clinical CT and photon-counting CT (PCCT) in lumbar vertebrae CT, and to identify c",
-    "link": "https://tldr.takara.ai/p/2612.22205",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "Humor Tax: Post-Training Improves LLM Humor But At What Cost?",
-    "original_title": "Humor Tax: Post-Training Improves LLM Humor But At What Cost?",
-    "summary": "Does post-training impose a measurable \"humor tax\" on language models? We start by separating three outcomes often confl",
-    "link": "https://tldr.takara.ai/p/2612.21459",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797426318,
-    "date_str": "12-16 13:05"
-  },
-  {
-    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-    "original_title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-    "summary": "商汤SenseNova 6.9 Flash",
-    "link": "https://www.qbitai.com/2026/12/517454.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-    "original_title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-    "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
-    "link": "https://www.qbitai.com/2026/12/517395.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
-  },
-  {
-    "title": "国产超节点，“旗舰”来了！",
-    "original_title": "国产超节点，“旗舰”来了！",
-    "summary": "单柜192卡全互连",
-    "link": "https://www.qbitai.com/2026/12/517388.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797385778,
-    "date_str": "12-16 01:49"
   }
 ]

@@ -1,5 +1,75 @@
 [
   {
+    "title": "Using AI agents to test a bank's security",
+    "original_title": "Using AI agents to test a bank's security",
+    "summary": "Article URL: <a href=\"https://monzo.com/blog/using-ai-agents-to-test-our-banks-security\">https://monzo.com/blog/using-ai",
+    "link": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797808418,
+    "date_str": "12-20 23:13"
+  },
+  {
+    "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+    "original_title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=es0ezExKniE\">https://www.youtube.com/watch?v=es0ezExKniE</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=es0ezExKniE",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797808418,
+    "date_str": "12-20 23:13"
+  },
+  {
+    "title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+    "original_title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+    "summary": "Article URL: <a href=\"https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-",
+    "link": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797808418,
+    "date_str": "12-20 23:13"
+  },
+  {
+    "title": "Anytok – Offline LLM token counter and context X-Ray in Rust",
+    "original_title": "Anytok – Offline LLM token counter and context X-Ray in Rust",
+    "summary": "Article URL: <a href=\"https://github.com/tidert/anytok\">https://github.com/tidert/anytok</a>\nComments URL: <a href=\"http",
+    "link": "https://github.com/tidert/anytok",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797808418,
+    "date_str": "12-20 23:13"
+  },
+  {
+    "title": "Unversal Paperclips – Simulation of an AI Played by an AI",
+    "original_title": "Unversal Paperclips – Simulation of an AI Played by an AI",
+    "summary": "Article URL: <a href=\"https://banyek.net/language/en/universal-paperclips-2/\">https://banyek.net/language/en/universal-p",
+    "link": "https://banyek.net/language/en/universal-paperclips-2/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797808418,
+    "date_str": "12-20 23:13"
+  },
+  {
+    "title": "Taking the joy out of Minecraft with AI",
+    "original_title": "Taking the joy out of Minecraft with AI",
+    "summary": "Article URL: <a href=\"https://paper-birch-house.mrhazard.workers.dev/minecraft-ai/\">https://paper-birch-house.mrhazard.w",
+    "link": "https://paper-birch-house.mrhazard.workers.dev/minecraft-ai/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797808418,
+    "date_str": "12-20 23:13"
+  },
+  {
+    "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+    "original_title": "'Strict liability': The legal standard states are using to try to rein in AI",
+    "summary": "Article URL: <a href=\"https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to",
+    "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1797808418,
+    "date_str": "12-20 23:13"
+  },
+  {
     "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
     "original_title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
     "summary": "模型与硬件的协同边界，正在被重新定义",
@@ -1128,75 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1797543795,
     "date_str": "12-17 21:43"
-  },
-  {
-    "title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
-    "original_title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
-    "summary": "Article URL: <a href=\"https://baremetalbrawl.co.uk/\">https://baremetalbrawl.co.uk/</a>\nComments URL: <a href=\"https://ne",
-    "link": "https://baremetalbrawl.co.uk/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797543795,
-    "date_str": "12-17 21:43"
-  },
-  {
-    "title": "Justice Department Hit in AI-Powered Cyberattack Wave",
-    "original_title": "Justice Department Hit in AI-Powered Cyberattack Wave",
-    "summary": "Article URL: <a href=\"https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powere",
-    "link": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797543795,
-    "date_str": "12-17 21:43"
-  },
-  {
-    "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
-    "original_title": "Comet: Growing Full-Body Motion from Egocentric Observations",
-    "summary": "Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, ",
-    "link": "https://tldr.takara.ai/p/2612.25656",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797528704,
-    "date_str": "12-17 17:31"
-  },
-  {
-    "title": "Do Vision-Language Models Already Know When They Need More Pixels?",
-    "original_title": "Do Vision-Language Models Already Know When They Need More Pixels?",
-    "summary": "Adaptive resolution methods aim to reduce the inference cost of vision-language models (VLMs) by processing at high reso",
-    "link": "https://tldr.takara.ai/p/2612.25938",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797528704,
-    "date_str": "12-17 17:31"
-  },
-  {
-    "title": "Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints",
-    "original_title": "Climbing the Ladder: Quantile-based Curricula for the Distributional Approximation of LLMs under Rare Constraints",
-    "summary": "Constraining a language model's outputs while preserving its original distribution can be cast as approximating an energ",
-    "link": "https://tldr.takara.ai/p/2612.26885",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797528704,
-    "date_str": "12-17 17:31"
-  },
-  {
-    "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
-    "original_title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
-    "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many o",
-    "link": "https://tldr.takara.ai/p/2612.27170",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797528704,
-    "date_str": "12-17 17:31"
-  },
-  {
-    "title": "Gauge Freedom as a Numerical Design Variable",
-    "original_title": "Gauge Freedom as a Numerical Design Variable",
-    "summary": "Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fie",
-    "link": "https://tldr.takara.ai/p/2612.26990",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797528704,
-    "date_str": "12-17 17:31"
   }
 ]

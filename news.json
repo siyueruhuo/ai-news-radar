@@ -1,5 +1,75 @@
 [
   {
+    "title": "Random-Token Replacement Shifts Grammatical Errors Toward Frequent Words",
+    "original_title": "Random-Token Replacement Shifts Grammatical Errors Toward Frequent Words",
+    "summary": "Random-token replacement and masking are input-corruption augmentations for pretraining autoregressive language models. ",
+    "link": "https://tldr.takara.ai/p/2612.22587",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797780625,
+    "date_str": "12-20 15:30"
+  },
+  {
+    "title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
+    "original_title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
+    "summary": "Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforc",
+    "link": "https://tldr.takara.ai/p/2612.28806",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797780625,
+    "date_str": "12-20 15:30"
+  },
+  {
+    "title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images",
+    "original_title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images",
+    "summary": "Reconstructing roadside infrastructure from street-view imagery supports urban mapping and infrastructure inventory, but",
+    "link": "https://tldr.takara.ai/p/2612.26194",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797780625,
+    "date_str": "12-20 15:30"
+  },
+  {
+    "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+    "original_title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+    "summary": "Large language model judges are increasingly asked to audit whether an agent trajectory obeys a natural language rubric,",
+    "link": "https://tldr.takara.ai/p/2612.25888",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797780625,
+    "date_str": "12-20 15:30"
+  },
+  {
+    "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
+    "original_title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
+    "summary": "Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests o",
+    "link": "https://tldr.takara.ai/p/2612.23655",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797780625,
+    "date_str": "12-20 15:30"
+  },
+  {
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "original_title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM ",
+    "link": "https://tldr.takara.ai/p/2612.24280",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797780625,
+    "date_str": "12-20 15:30"
+  },
+  {
+    "title": "PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts",
+    "original_title": "PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts",
+    "summary": "We question whether there exist any conflicts when learning multi-reference subject-driven image generation and content-",
+    "link": "https://tldr.takara.ai/p/2612.26844",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797780625,
+    "date_str": "12-20 15:30"
+  },
+  {
     "title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
     "original_title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
     "summary": "Article URL: <a href=\"https://tokenppr.com/\">https://tokenppr.com/</a>\nComments URL: <a href=\"https://news.ycombinator.c",
@@ -1127,76 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1797458376,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-    "original_title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
-    "summary": "怎么开的？没准你也能自己搓一个",
-    "link": "https://www.qbitai.com/2026/12/517519.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797458376,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-    "original_title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
-    "summary": "“每瓦吞吐量就是收入。”",
-    "link": "https://www.qbitai.com/2026/12/517511.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797458376,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
-    "original_title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
-    "summary": "重塑算力分配",
-    "link": "https://www.qbitai.com/2026/12/517503.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797458376,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "Show HN: Hush – Local encrypted vault for temporary LLM chats",
-    "original_title": "Show HN: Hush – Local encrypted vault for temporary LLM chats",
-    "summary": "Article URL: <a href=\"https://github.com/leiaru/Hush\">https://github.com/leiaru/Hush</a>\nComments URL: <a href=\"https://",
-    "link": "https://github.com/leiaru/Hush",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797458383,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "Show HN: DRYScala – compiler plugin makes it harder for AI to repeat itself",
-    "original_title": "Show HN: DRYScala – compiler plugin makes it harder for AI to repeat itself",
-    "summary": "I wanted to see whether a compiler plugin could catch cases where developers or AI coding assistants reimplement somethi",
-    "link": "https://github.com/paveljee/dryscala",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797458383,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "Ask HN: What should tech interviews even be like in the age of AI?",
-    "original_title": "Ask HN: What should tech interviews even be like in the age of AI?",
-    "summary": "I kind of stepped away for a few years to help out with a startup which I now know isn't going to lead to income so I'm ",
-    "link": "https://news.ycombinator.com/item?id=50926250",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797458383,
-    "date_str": "12-16 21:59"
-  },
-  {
-    "title": "How we made snow with GPT-6.3 Astra",
-    "original_title": "How we made snow with GPT-6.3 Astra",
-    "summary": "Article URL: <a href=\"https://faceport.com/blog/how-we-made-snow-fall-twice\">https://faceport.com/blog/how-we-made-snow-",
-    "link": "https://faceport.com/blog/how-we-made-snow-fall-twice",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797458383,
     "date_str": "12-16 21:59"
   }
 ]

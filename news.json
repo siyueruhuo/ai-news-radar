@@ -1,5 +1,165 @@
 [
   {
+    "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+    "original_title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+    "summary": "“把AI当外挂换不来生产力”",
+    "link": "https://www.qbitai.com/2026/12/518444.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+    "original_title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+    "summary": "聚焦物理世界感知和本体控制",
+    "link": "https://www.qbitai.com/2026/12/518393.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "original_title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+    "link": "https://www.qbitai.com/2026/12/518369.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+    "original_title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+    "summary": "一场实操、六场分享，全景透视大模型高性能推理",
+    "link": "https://www.qbitai.com/2026/12/518337.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+    "original_title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
+    "summary": "行业首个RUA实时动态操作评测基准",
+    "link": "https://www.qbitai.com/2026/12/518311.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+    "original_title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+    "summary": "五款Agent中仅一款通过率超50%",
+    "link": "https://www.qbitai.com/2026/12/518294.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "original_title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "summary": "把“人机共生社会”装进一个手机App",
+    "link": "https://www.qbitai.com/2026/12/518289.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+    "original_title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/518286.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1797885698,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
+    "original_title": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
+    "summary": "Fetal heart rate (FHR) monitoring is widely used to assess fetal well-being, yet its predictive value across maternal an",
+    "link": "https://tldr.takara.ai/p/2612.26290",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "Stochastic Generalised Second-Price Auctions",
+    "original_title": "Stochastic Generalised Second-Price Auctions",
+    "summary": "Sponsored advertisements in marketplaces are typically allocated deterministically through a Generalised Second-Price au",
+    "link": "https://tldr.takara.ai/p/2612.26479",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits",
+    "original_title": "Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits",
+    "summary": "When a discrete action space is too large to enumerate within the query budget, a learned generator can propose new acti",
+    "link": "https://tldr.takara.ai/p/2612.28430",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+    "original_title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+    "summary": "A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a Jav",
+    "link": "https://tldr.takara.ai/p/2612.27996",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "Trail Detection in night sky images on HPC",
+    "original_title": "Trail Detection in night sky images on HPC",
+    "summary": "Smartphone photography has advanced considerably over the years, particularly in low-light conditions. With improved sen",
+    "link": "https://tldr.takara.ai/p/2612.28171",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+    "original_title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
+    "summary": "Game development is a continual process of building interacting gameplay mechanics while keeping their program logic, ru",
+    "link": "https://tldr.takara.ai/p/2612.28293",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
+    "original_title": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
+    "summary": "Event cameras capture visual changes with high temporal resolution and dynamic range, but understanding event observatio",
+    "link": "https://tldr.takara.ai/p/2612.26759",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
+    "title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+    "original_title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
+    "summary": "The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainabl",
+    "link": "https://tldr.takara.ai/p/2612.26658",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1797885702,
+    "date_str": "12-21 20:41"
+  },
+  {
     "title": "Burrow – a pixel kangaroo that acts out what your AI coding agent does",
     "original_title": "Burrow – a pixel kangaroo that acts out what your AI coding agent does",
     "summary": "Article URL: <a href=\"https://github.com/louis-xiv14/burrow\">https://github.com/louis-xiv14/burrow</a>\nComments URL: <a ",
@@ -1038,165 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1797604643,
     "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Reaching 92.2% on LoCoMo with zero retrieval LLM calls on PostgreSQL",
-    "original_title": "Reaching 92.2% on LoCoMo with zero retrieval LLM calls on PostgreSQL",
-    "summary": "Article URL: <a href=\"https://memnos.net/blog-v0211-benchmarks.html\">https://memnos.net/blog-v0211-benchmarks.html</a>\nC",
-    "link": "https://memnos.net/blog-v0211-benchmarks.html",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Show HN: dcut.studio – Auto-expand simple prompts into cinematic AI video prompt",
-    "original_title": "Show HN: dcut.studio – Auto-expand simple prompts into cinematic AI video prompt",
-    "summary": "Article URL: <a href=\"https://dcut.studio\">https://dcut.studio</a>\nComments URL: <a href=\"https://news.ycombinator.com/i",
-    "link": "https://dcut.studio",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
-    "original_title": "Prediction of SLA Violation and Resolution Time in ITSM: Multi-Task Learning and Time Binning",
-    "summary": "ITSM tickets contain heterogeneous information combining textual, categorical, and numerical data. In this study, we inv",
-    "link": "https://tldr.takara.ai/p/2612.28790",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "DreamTeam4D: Collaborative Motion Understanding via Forecasting",
-    "original_title": "DreamTeam4D: Collaborative Motion Understanding via Forecasting",
-    "summary": "Understanding collaborative group behavior is essential for AI agents to anticipate how to respond to one another and op",
-    "link": "https://tldr.takara.ai/p/2612.27848",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
-    "original_title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
-    "summary": "Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer que",
-    "link": "https://tldr.takara.ai/p/2612.27759",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Provenance Verification for Vision-Language Models Robust to Downstream Adaptation",
-    "original_title": "Provenance Verification for Vision-Language Models Robust to Downstream Adaptation",
-    "summary": "The widespread adoption of open-source vision-language models (VLMs) accelerates technological innovation while introduc",
-    "link": "https://tldr.takara.ai/p/2612.28008",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
-    "original_title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
-    "summary": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but",
-    "link": "https://tldr.takara.ai/p/2612.28098",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "A Benchmark for Compact Aerial Face Recognition Across Acquisition Days",
-    "original_title": "A Benchmark for Compact Aerial Face Recognition Across Acquisition Days",
-    "summary": "We investigate how well compact models recognize faces recorded from unmanned aerial vehicles on different days. We intr",
-    "link": "https://tldr.takara.ai/p/2612.28378",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose",
-    "original_title": "Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose",
-    "summary": "Evaluating free-form answers requires accepting changes in phrasing while detecting changes in meaning. We introduce Off",
-    "link": "https://tldr.takara.ai/p/2612.27728",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
-    "original_title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
-    "summary": "Pattern-reconfigurable MIMO (PR-MIMO) arrays switch modes between sounding and data, making single-packet recovery of un",
-    "link": "https://tldr.takara.ai/p/2612.27721",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797604643,
-    "date_str": "12-18 14:37"
-  },
-  {
-    "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
-    "original_title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
-    "summary": "Article URL: <a href=\"https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol\">https://wgx.gemlogger.com/",
-    "link": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797556227,
-    "date_str": "12-18 01:10"
-  },
-  {
-    "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-    "original_title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-    "summary": "Article URL: <a href=\"https://github.com/12123124/0prompt\">https://github.com/12123124/0prompt</a>\nComments URL: <a href",
-    "link": "https://github.com/12123124/0prompt",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797556227,
-    "date_str": "12-18 01:10"
-  },
-  {
-    "title": "Someone used GPT 6.3 Astra to piece together shredded paper",
-    "original_title": "Someone used GPT 6.3 Astra to piece together shredded paper",
-    "summary": "Article URL: <a href=\"https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-reconstruct-shredded-documents-fr",
-    "link": "https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-reconstruct-shredded-documents-from-pile-of-cut-up-paper/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797556227,
-    "date_str": "12-18 01:10"
-  },
-  {
-    "title": "The year AI blindsided math [video]",
-    "original_title": "The year AI blindsided math [video]",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=-cc1C_UGvjU\">https://www.youtube.com/watch?v=-cc1C_UGvjU</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797556227,
-    "date_str": "12-18 01:10"
-  },
-  {
-    "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
-    "original_title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
-    "summary": "Article URL: <a href=\"https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing",
-    "link": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797556227,
-    "date_str": "12-18 01:10"
-  },
-  {
-    "title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
-    "original_title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
-    "summary": "Article URL: <a href=\"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959\">https://papers.ssrn.com/sol3/papers.c",
-    "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797556227,
-    "date_str": "12-18 01:10"
   }
 ]

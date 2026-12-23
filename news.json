@@ -1,5 +1,85 @@
 [
   {
+    "title": "AI flags 250k cancer research papers as fake",
+    "original_title": "AI flags 250k cancer research papers as fake",
+    "summary": "Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/07/260714225538.htm\">https://www.sciencedaily.com/relea",
+    "link": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
+    "title": "Who Tests the Frontier AI Labs? What We Know",
+    "original_title": "Who Tests the Frontier AI Labs? What We Know",
+    "summary": "Article URL: <a href=\"https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators\">https://cleverhack.com/who-tests",
+    "link": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
+    "title": "Can you ask an LLM to fool Pangram?",
+    "original_title": "Can you ask an LLM to fool Pangram?",
+    "summary": "Article URL: <a href=\"https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/\">https://blog.enlyth.com/posts/can-",
+    "link": "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
+    "title": "Chinese pen giant uses AI to oversee workers' tasks",
+    "original_title": "Chinese pen giant uses AI to oversee workers' tasks",
+    "summary": "Article URL: <a href=\"https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/\">https://heavytechas",
+    "link": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
+    "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
+    "original_title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
+    "summary": "I want to donate to an organisation or initiative that genuinely cares about keeping open-source/open-weight AI accessib",
+    "link": "https://news.ycombinator.com/item?id=51029625",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
+    "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+    "original_title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+    "summary": "Article URL: <a href=\"https://github.com/Scalerize/InfiniteGpu\">https://github.com/Scalerize/InfiniteGpu</a>\nComments UR",
+    "link": "https://github.com/Scalerize/InfiniteGpu",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
+    "title": "AI Developer Warnings [Comic]",
+    "original_title": "AI Developer Warnings [Comic]",
+    "summary": "Article URL: <a href=\"https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23\">https://bsky.app/profile/mindf",
+    "link": "https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
+    "title": "Ford used AI for its bronco safety testing. 2 people died",
+    "original_title": "Ford used AI for its bronco safety testing. 2 people died",
+    "summary": "Article URL: <a href=\"https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-",
+    "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798064965,
+    "date_str": "12-23 22:29"
+  },
+  {
     "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
     "original_title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
     "summary": "从数据基座到统一训练，让具身模型更快跑起来",
@@ -1117,86 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1797795859,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-    "original_title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-    "summary": "俄罗斯方块专治顶级AI",
-    "link": "https://www.qbitai.com/2026/12/518072.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797795859,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-    "original_title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-    "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-    "link": "https://www.qbitai.com/2026/12/518024.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797795859,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-    "original_title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-    "summary": "科学大模型正在突破人类感知极限",
-    "link": "https://www.qbitai.com/2026/12/518027.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797795859,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-    "original_title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-    "summary": "一方客厅养一方机器人，专治买完吃灰",
-    "link": "https://www.qbitai.com/2026/12/518025.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797795859,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-    "original_title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-    "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-    "link": "https://www.qbitai.com/2026/12/518022.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797795859,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-    "original_title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-    "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-    "link": "https://www.qbitai.com/2026/12/518015.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797795859,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "ElementaryOS Generative AI Policy",
-    "original_title": "ElementaryOS Generative AI Policy",
-    "summary": "Article URL: <a href=\"https://docs.elementary.io/contributor-guide/development/generative-ai-policy\">https://docs.elemen",
-    "link": "https://docs.elementary.io/contributor-guide/development/generative-ai-policy",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "GPUDojo – GPU prices ranked by practical AI value",
-    "original_title": "GPUDojo – GPU prices ranked by practical AI value",
-    "summary": "Article URL: <a href=\"https://gpudojo.com/\">https://gpudojo.com/</a>\nComments URL: <a href=\"https://news.ycombinator.com",
-    "link": "https://gpudojo.com/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
     "date_str": "12-20 19:44"
   }
 ]

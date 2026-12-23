@@ -1,5 +1,185 @@
 [
   {
+    "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+    "original_title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+    "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+    "link": "https://www.qbitai.com/2026/12/519073.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798045148,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+    "original_title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+    "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+    "link": "https://www.qbitai.com/2026/12/519067.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798045148,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "227,187 damaged LLM streams through my SSE parser: one bug found and fixed",
+    "original_title": "227,187 damaged LLM streams through my SSE parser: one bug found and fixed",
+    "summary": "Article URL: <a href=\"https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-",
+    "link": "https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-12-21-stream-stress/report.md",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Saudi banks restrict overseas access amid AI-driven cyber threats",
+    "original_title": "Saudi banks restrict overseas access amid AI-driven cyber threats",
+    "summary": "Article URL: <a href=\"https://english.ajel.sa/business/jdfm7d2yh\">https://english.ajel.sa/business/jdfm7d2yh</a>\nComment",
+    "link": "https://english.ajel.sa/business/jdfm7d2yh",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Reflections on PMF and AI Startups",
+    "original_title": "Reflections on PMF and AI Startups",
+    "summary": "Article URL: <a href=\"https://www.doctormarket.fit/p/50-reflections-on-pmf-and-ai-startups\">https://www.doctormarket.fit",
+    "link": "https://www.doctormarket.fit/p/50-reflections-on-pmf-and-ai-startups",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+    "original_title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
+    "summary": "Article URL: <a href=\"https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b\">https://www.ft.com/content/0698c2",
+    "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "The Era of Cheap Tech Is Over. AI Is Only Part of the Story",
+    "original_title": "The Era of Cheap Tech Is Over. AI Is Only Part of the Story",
+    "summary": "Article URL: <a href=\"https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3\">http",
+    "link": "https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "The Ideological Totalism of AI Eschatology",
+    "original_title": "The Ideological Totalism of AI Eschatology",
+    "summary": "Article URL: <a href=\"https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&amp;r=9333390\">https://muse.jhu.edu",
+    "link": "https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&r=9333390",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "I've created a fork of SDL fixing ~1600 bugs with AI",
+    "original_title": "I've created a fork of SDL fixing ~1600 bugs with AI",
+    "summary": "Article URL: <a href=\"https://twitter.com/supahvee1234/status/2135771012478472305\">https://twitter.com/supahvee1234/stat",
+    "link": "https://twitter.com/supahvee1234/status/2135771012478472305",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Do you hate LLM crawlers? Here's how to block them using traefik",
+    "original_title": "Do you hate LLM crawlers? Here's how to block them using traefik",
+    "summary": "Article URL: <a href=\"https://yeldirium.de/2026/09/20/traefik-block-llm-crawlers/index.html\">https://yeldirium.de/2026/0",
+    "link": "https://yeldirium.de/2026/09/20/traefik-block-llm-crawlers/index.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798045153,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Material-Informed Agentic Framework for Unified STEM Image Restoration",
+    "original_title": "Material-Informed Agentic Framework for Unified STEM Image Restoration",
+    "summary": "Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, includ",
+    "link": "https://tldr.takara.ai/p/2612.36403",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage",
+    "original_title": "A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage",
+    "summary": "Large-scale probabilistic adequacy studies, particularly chronological simulations, are computationally costly, which mo",
+    "link": "https://tldr.takara.ai/p/2612.36325",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Identifying Semantic Changes Across Arbitrary Resolutions",
+    "original_title": "Identifying Semantic Changes Across Arbitrary Resolutions",
+    "summary": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their seman",
+    "link": "https://tldr.takara.ai/p/2612.36230",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+    "original_title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+    "summary": "Visual retrieval has to work under severe nuisance more and more often, where changes in sensor, viewpoint or modality a",
+    "link": "https://tldr.takara.ai/p/2612.37547",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "A Centered Convex $Q$-Formulation and Primal-Dual First-Order Methods for Robust MDPs",
+    "original_title": "A Centered Convex $Q$-Formulation and Primal-Dual First-Order Methods for Robust MDPs",
+    "summary": "Convex formulations of entropy-regularized robust Markov decision processes can be difficult to solve numerically when s",
+    "link": "https://tldr.takara.ai/p/2612.36835",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+    "original_title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+    "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a sing",
+    "link": "https://tldr.takara.ai/p/2612.36067",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization",
+    "original_title": "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization",
+    "summary": "Physics-informed neural surrogates can reduce the cost of PDE-constrained optimization, but an optimizer itself can driv",
+    "link": "https://tldr.takara.ai/p/2612.36920",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
+    "title": "CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue",
+    "original_title": "CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue",
+    "summary": "Speech language models have made substantial progress in spoken interaction, yet adapting response content and vocal del",
+    "link": "https://tldr.takara.ai/p/2612.36528",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798045154,
+    "date_str": "12-23 16:59"
+  },
+  {
     "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
     "original_title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
     "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
@@ -1018,185 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1797795862,
     "date_str": "12-20 19:44"
-  },
-  {
-    "title": "Compilation of Information Against the Use of AI",
-    "original_title": "Compilation of Information Against the Use of AI",
-    "summary": "Article URL: <a href=\"https://archive.org/details/coletanea-de-informacoes-contra-o-uso-de-ia-2\">https://archive.org/det",
-    "link": "https://archive.org/details/coletanea-de-informacoes-contra-o-uso-de-ia-2",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
-    "original_title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
-    "summary": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor fo",
-    "link": "https://motionscript.dev",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
-    "original_title": "Researchers develop energy-efficient LLM that cuts energy use 96%",
-    "summary": "Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-effi",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "Global environmental burdens of AI token activity",
-    "original_title": "Global environmental burdens of AI token activity",
-    "summary": "Article URL: <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0959652626027095\">https://www.sciencedirect",
-    "link": "https://www.sciencedirect.com/science/article/abs/pii/S0959652626027095",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
-    "original_title": "Autoresearching Apple's \"LLM in a Flash\" to run Qwen 397B locally",
-    "summary": "Article URL: <a href=\"https://simonwillison.net/2026/Mar/18/llm-in-a-flash/\">https://simonwillison.net/2026/Mar/18/llm-i",
-    "link": "https://simonwillison.net/2026/Mar/18/llm-in-a-flash/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
-    "original_title": "A Serious Fact Check of Timothee Chalamet's AI Speech on SNL",
-    "summary": "Article URL: <a href=\"https://decipher.sc/2026/12/20/a-very-serious-fact-check-of-timothee-chalamets-ai-speech/\">https:/",
-    "link": "https://decipher.sc/2026/12/20/a-very-serious-fact-check-of-timothee-chalamets-ai-speech/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797795862,
-    "date_str": "12-20 19:44"
-  },
-  {
-    "title": "Random-Token Replacement Shifts Grammatical Errors Toward Frequent Words",
-    "original_title": "Random-Token Replacement Shifts Grammatical Errors Toward Frequent Words",
-    "summary": "Random-token replacement and masking are input-corruption augmentations for pretraining autoregressive language models. ",
-    "link": "https://tldr.takara.ai/p/2612.22587",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797780625,
-    "date_str": "12-20 15:30"
-  },
-  {
-    "title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
-    "original_title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
-    "summary": "Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforc",
-    "link": "https://tldr.takara.ai/p/2612.28806",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797780625,
-    "date_str": "12-20 15:30"
-  },
-  {
-    "title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images",
-    "original_title": "InfraGen: Metric-Anchored and Morphology-Consistent Generative 3D Reconstruction of Roadside Infrastructure from Sparse Street-view Images",
-    "summary": "Reconstructing roadside infrastructure from street-view imagery supports urban mapping and infrastructure inventory, but",
-    "link": "https://tldr.takara.ai/p/2612.26194",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797780625,
-    "date_str": "12-20 15:30"
-  },
-  {
-    "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
-    "original_title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
-    "summary": "Large language model judges are increasingly asked to audit whether an agent trajectory obeys a natural language rubric,",
-    "link": "https://tldr.takara.ai/p/2612.25888",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797780625,
-    "date_str": "12-20 15:30"
-  },
-  {
-    "title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
-    "original_title": "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
-    "summary": "Large language models are being studied for psychiatric diagnosis, but accuracy does not reveal what a diagnosis rests o",
-    "link": "https://tldr.takara.ai/p/2612.23655",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797780625,
-    "date_str": "12-20 15:30"
-  },
-  {
-    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-    "original_title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
-    "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM ",
-    "link": "https://tldr.takara.ai/p/2612.24280",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797780625,
-    "date_str": "12-20 15:30"
-  },
-  {
-    "title": "PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts",
-    "original_title": "PromptRoute: Routing Different Image Customization Tasks in a Unified Model via Simple Prompts",
-    "summary": "We question whether there exist any conflicts when learning multi-reference subject-driven image generation and content-",
-    "link": "https://tldr.takara.ai/p/2612.26844",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797780625,
-    "date_str": "12-20 15:30"
-  },
-  {
-    "title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
-    "original_title": "Show HN: Token Purchasing Parity- a Big Mac Index for AI Lab Credits",
-    "summary": "Article URL: <a href=\"https://tokenppr.com/\">https://tokenppr.com/</a>\nComments URL: <a href=\"https://news.ycombinator.c",
-    "link": "https://tokenppr.com/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797736545,
-    "date_str": "12-20 03:15"
-  },
-  {
-    "title": "Models' stances on AI debates depend on who's asking",
-    "original_title": "Models' stances on AI debates depend on who's asking",
-    "summary": "Article URL: <a href=\"https://sophronresearch.org/singularity-sycophancy/\">https://sophronresearch.org/singularity-sycop",
-    "link": "https://sophronresearch.org/singularity-sycophancy/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797736545,
-    "date_str": "12-20 03:15"
-  },
-  {
-    "title": "LLM Spam",
-    "original_title": "LLM Spam",
-    "summary": "Article URL: <a href=\"https://sjer.red/blog/2026/llm-spam/\">https://sjer.red/blog/2026/llm-spam/</a>\nComments URL: <a hr",
-    "link": "https://sjer.red/blog/2026/llm-spam/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797736545,
-    "date_str": "12-20 03:15"
-  },
-  {
-    "title": "Alibaba's HappyWan model drives AI revenue past growth target",
-    "original_title": "Alibaba's HappyWan model drives AI revenue past growth target",
-    "summary": "Article URL: <a href=\"https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chine",
-    "link": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797736545,
-    "date_str": "12-20 03:15"
-  },
-  {
-    "title": "AI observability vs. evals: Why you need both (with real examples)",
-    "original_title": "AI observability vs. evals: Why you need both (with real examples)",
-    "summary": "Article URL: <a href=\"https://posthog.com/blog/ai-observability-vs-ai-evals\">https://posthog.com/blog/ai-observability-v",
-    "link": "https://posthog.com/blog/ai-observability-vs-ai-evals",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797736545,
-    "date_str": "12-20 03:15"
   }
 ]

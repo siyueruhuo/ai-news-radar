@@ -1,5 +1,165 @@
 [
   {
+    "title": "To Kill an AI Company",
+    "original_title": "To Kill an AI Company",
+    "summary": "Article URL: <a href=\"https://tornikeo.com/to-kill-an-ai-company/\">https://tornikeo.com/to-kill-an-ai-company/</a>\nComme",
+    "link": "https://tornikeo.com/to-kill-an-ai-company/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "AI Freedom Is the Most Important Issue of Our Time",
+    "original_title": "AI Freedom Is the Most Important Issue of Our Time",
+    "summary": "Article URL: <a href=\"https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429\">htt",
+    "link": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Agentic AI running nonstop for less than $5 a month",
+    "original_title": "Agentic AI running nonstop for less than $5 a month",
+    "summary": "Article URL: <a href=\"https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-mon",
+    "link": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Local LLM Leaderboard",
+    "original_title": "Local LLM Leaderboard",
+    "summary": "Article URL: <a href=\"https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard\">https://huggingface.co/spaces/OpenE",
+    "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "I'm an engineering student designing a chip with AI and zero fab experience",
+    "original_title": "I'm an engineering student designing a chip with AI and zero fab experience",
+    "summary": "Hi HN, I'm an engineering student, so I wanted to make a project related to my field with using AI, so I started to look",
+    "link": "https://news.ycombinator.com/item?id=51041382",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
+    "original_title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
+    "summary": "Article URL: <a href=\"https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271\">https://www.cbc.ca/n",
+    "link": "https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Show HN: AI-moderated space for sharing anti-AI opinions",
+    "original_title": "Show HN: AI-moderated space for sharing anti-AI opinions",
+    "summary": "A fun, cynical space where AI generates anti-AI opinions or judges those submitted by humans.I'm not against AI. I'm a s",
+    "link": "https://whyaiisbad.com/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+    "original_title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+    "summary": "Article URL: <a href=\"https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/\">https://www.theatl",
+    "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798141526,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
+    "original_title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
+    "summary": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent con",
+    "link": "https://tldr.takara.ai/p/2612.38906",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "original_title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at c",
+    "link": "https://tldr.takara.ai/p/2612.39625",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Optimal Spend Perturbation for Campaign Budget Allocation",
+    "original_title": "Optimal Spend Perturbation for Campaign Budget Allocation",
+    "summary": "An advertising budget allocator must learn how each campaign's value responds to spend as these responses drift over tim",
+    "link": "https://tldr.takara.ai/p/2612.38547",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "The Price of Noise in Online Imitation Learning",
+    "original_title": "The Price of Noise in Online Imitation Learning",
+    "summary": "An expert can teach by example even if it makes mistakes. In online imitation learning, the learner attempts the task an",
+    "link": "https://tldr.takara.ai/p/2612.38141",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
+    "original_title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
+    "summary": "Crop calendars are central to agricultural planning, but they are difficult for visual document QA because tables, figur",
+    "link": "https://tldr.takara.ai/p/2612.38426",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+    "original_title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
+    "summary": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing ",
+    "link": "https://tldr.takara.ai/p/2612.39371",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
+    "original_title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
+    "summary": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a ",
+    "link": "https://tldr.takara.ai/p/2612.39258",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
+    "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+    "original_title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+    "summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learn",
+    "link": "https://tldr.takara.ai/p/2612.39656",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798141527,
+    "date_str": "12-24 19:45"
+  },
+  {
     "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
     "original_title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
     "summary": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会",
@@ -1038,165 +1198,5 @@
     "category": "国内前沿",
     "timestamp": 1797885698,
     "date_str": "12-21 20:41"
-  },
-  {
-    "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-    "original_title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
-    "summary": "聚焦物理世界感知和本体控制",
-    "link": "https://www.qbitai.com/2026/12/518393.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797885698,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-    "original_title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
-    "summary": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
-    "link": "https://www.qbitai.com/2026/12/518369.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797885698,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-    "original_title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
-    "summary": "一场实操、六场分享，全景透视大模型高性能推理",
-    "link": "https://www.qbitai.com/2026/12/518337.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797885698,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
-    "original_title": "清华团队等20余家机构开源RUABench，覆盖73项动态任务与四类机器人本体",
-    "summary": "行业首个RUA实时动态操作评测基准",
-    "link": "https://www.qbitai.com/2026/12/518311.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797885698,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
-    "original_title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
-    "summary": "五款Agent中仅一款通过率超50%",
-    "link": "https://www.qbitai.com/2026/12/518294.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797885698,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
-    "original_title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
-    "summary": "把“人机共生社会”装进一个手机App",
-    "link": "https://www.qbitai.com/2026/12/518289.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797885698,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-    "original_title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/12/518286.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797885698,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
-    "original_title": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
-    "summary": "Fetal heart rate (FHR) monitoring is widely used to assess fetal well-being, yet its predictive value across maternal an",
-    "link": "https://tldr.takara.ai/p/2612.26290",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "Stochastic Generalised Second-Price Auctions",
-    "original_title": "Stochastic Generalised Second-Price Auctions",
-    "summary": "Sponsored advertisements in marketplaces are typically allocated deterministically through a Generalised Second-Price au",
-    "link": "https://tldr.takara.ai/p/2612.26479",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits",
-    "original_title": "Controlling Generative Sampling to Reduce Early-Horizon Regret in Bandits",
-    "summary": "When a discrete action space is too large to enumerate within the query budget, a learned generator can propose new acti",
-    "link": "https://tldr.takara.ai/p/2612.28430",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
-    "original_title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
-    "summary": "A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a Jav",
-    "link": "https://tldr.takara.ai/p/2612.27996",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "Trail Detection in night sky images on HPC",
-    "original_title": "Trail Detection in night sky images on HPC",
-    "summary": "Smartphone photography has advanced considerably over the years, particularly in low-light conditions. With improved sen",
-    "link": "https://tldr.takara.ai/p/2612.28171",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
-    "original_title": "GameEvoBench: Evaluating Multimodal Coding Agents under Evolving Game Requirements",
-    "summary": "Game development is a continual process of building interacting gameplay mechanics while keeping their program logic, ru",
-    "link": "https://tldr.takara.ai/p/2612.28293",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
-    "original_title": "EventReasoner: Event-based Visual Reasoning with Verifiable Rewards",
-    "summary": "Event cameras capture visual changes with high temporal resolution and dynamic range, but understanding event observatio",
-    "link": "https://tldr.takara.ai/p/2612.26759",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
-    "original_title": "Reassessing the value of explainable AI (XAI) in medicine: Current and future perspective",
-    "summary": "The rapid integration of artificial intelligence (AI) into healthcare has intensified debate over the role of explainabl",
-    "link": "https://tldr.takara.ai/p/2612.26658",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797885702,
-    "date_str": "12-21 20:41"
-  },
-  {
-    "title": "Burrow – a pixel kangaroo that acts out what your AI coding agent does",
-    "original_title": "Burrow – a pixel kangaroo that acts out what your AI coding agent does",
-    "summary": "Article URL: <a href=\"https://github.com/louis-xiv14/burrow\">https://github.com/louis-xiv14/burrow</a>\nComments URL: <a ",
-    "link": "https://github.com/louis-xiv14/burrow",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797852426,
-    "date_str": "12-21 11:27"
   }
 ]

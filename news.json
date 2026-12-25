@@ -1,5 +1,215 @@
 [
   {
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "original_title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/519501.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798203383,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "original_title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "summary": "Adam之父也差点丢饭碗",
+    "link": "https://www.qbitai.com/2026/12/519486.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798203383,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+    "original_title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+    "summary": "脏数据清洗、网页开发一句话搞定",
+    "link": "https://www.qbitai.com/2026/12/519467.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798203383,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "罕见，马斯克刚收购了一家德国公司",
+    "original_title": "罕见，马斯克刚收购了一家德国公司",
+    "summary": "“需要制造制造机器的机器”",
+    "link": "https://www.qbitai.com/2026/12/519455.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798203383,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+    "original_title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+    "summary": "模型、MCP、Agent三大网关合一",
+    "link": "https://www.qbitai.com/2026/12/519436.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798203383,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
+    "original_title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
+    "summary": "Article URL: <a href=\"https://github.com/jillesvangurp/local-rag\">https://github.com/jillesvangurp/local-rag</a>\nComment",
+    "link": "https://github.com/jillesvangurp/local-rag",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+    "original_title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+    "summary": "Article URL: <a href=\"https://github.com/rgcglobalnetservices/agentvitrina\">https://github.com/rgcglobalnetservices/agen",
+    "link": "https://github.com/rgcglobalnetservices/agentvitrina",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Why AI giants publicize their own nightmares",
+    "original_title": "Why AI giants publicize their own nightmares",
+    "summary": "Article URL: <a href=\"https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents\">https://www.axios.com",
+    "link": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
+    "original_title": "Will AI mean fewer software jobs? What the Jevons paradox leaves out",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=jnURKe-svn0\">https://www.youtube.com/watch?v=jnURKe-svn0</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=jnURKe-svn0",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "A better way to secure LLM agents",
+    "original_title": "A better way to secure LLM agents",
+    "summary": "Article URL: <a href=\"https://computronium.causalens.com/blog/actions-not-keys\">https://computronium.causalens.com/blog/",
+    "link": "https://computronium.causalens.com/blog/actions-not-keys",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+    "original_title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
+    "summary": "Article URL: <a href=\"https://github.com/ZainYoussef/Ephem\">https://github.com/ZainYoussef/Ephem</a>\nComments URL: <a hr",
+    "link": "https://github.com/ZainYoussef/Ephem",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+    "original_title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+    "summary": "Article URL: <a href=\"https://pydantic.dev/articles/trustworthy-agent-primitives\">https://pydantic.dev/articles/trustwor",
+    "link": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "More AI requires more mathematicians",
+    "original_title": "More AI requires more mathematicians",
+    "summary": "Article URL: <a href=\"https://www.science.org/doi/10.1126/science.aen5026\">https://www.science.org/doi/10.1126/science.a",
+    "link": "https://www.science.org/doi/10.1126/science.aen5026",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
+    "original_title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
+    "summary": "World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining t",
+    "link": "https://tldr.takara.ai/p/2612.40588",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+    "original_title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
+    "summary": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, ye",
+    "link": "https://tldr.takara.ai/p/2612.40610",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
+    "original_title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
+    "summary": "Selecting a program from language-model samples can require thousands of program-test executions after generation has fi",
+    "link": "https://tldr.takara.ai/p/2612.40978",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+    "original_title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+    "summary": "We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel p",
+    "link": "https://tldr.takara.ai/p/2612.40356",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+    "original_title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+    "summary": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomal",
+    "link": "https://tldr.takara.ai/p/2612.40863",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
+    "original_title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
+    "summary": "In human trajectory prediction, multiple candidate trajectories are generated to represent multimodal futures, and each ",
+    "link": "https://tldr.takara.ai/p/2612.40600",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+    "original_title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+    "summary": "Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over dire",
+    "link": "https://tldr.takara.ai/p/2612.41138",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
+    "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+    "original_title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
+    "summary": "When selecting among functionally equivalent tools, large language models (LLMs) rely heavily on tool descriptions, maki",
+    "link": "https://tldr.takara.ai/p/2612.40575",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798203394,
+    "date_str": "12-25 12:56"
+  },
+  {
     "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
     "original_title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
     "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
@@ -988,215 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1798013569,
     "date_str": "12-23 08:12"
-  },
-  {
-    "title": "Show HN: Airlock – let AI agents query production databases without a password",
-    "original_title": "Show HN: Airlock – let AI agents query production databases without a password",
-    "summary": "Article URL: <a href=\"https://dbshifts.com/demo\">https://dbshifts.com/demo</a>\nComments URL: <a href=\"https://news.ycomb",
-    "link": "https://dbshifts.com/demo",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798013569,
-    "date_str": "12-23 08:12"
-  },
-  {
-    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-    "original_title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-    "summary": "允悲！",
-    "link": "https://www.qbitai.com/2026/12/518871.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797964722,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-    "original_title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/12/518852.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797964722,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-    "original_title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-    "summary": "WALL-B具身通用模型撑起复杂任务",
-    "link": "https://www.qbitai.com/2026/12/518834.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797964722,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)",
-    "original_title": "Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)",
-    "summary": "Article URL: <a href=\"https://github.com/bartosl/aultrai/releases\">https://github.com/bartosl/aultrai/releases</a>\nComme",
-    "link": "https://github.com/bartosl/aultrai/releases",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
-    "original_title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
-    "summary": "Article URL: <a href=\"https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81",
-    "link": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Reflection AI opens access to Beam 2.0 Base for custom post-trained models",
-    "original_title": "Reflection AI opens access to Beam 2.0 Base for custom post-trained models",
-    "summary": "Article URL: <a href=\"https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-e",
-    "link": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "17 years of commits, animated: before and after AI",
-    "original_title": "17 years of commits, animated: before and after AI",
-    "summary": "Article URL: <a href=\"https://ryanoneill.com/blog/seventeen-years-of-commits-in-bricks/\">https://ryanoneill.com/blog/sev",
-    "link": "https://ryanoneill.com/blog/seventeen-years-of-commits-in-bricks/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "SlipHaul – pay-per-use trucking paperwork, also callable by AI agents",
-    "original_title": "SlipHaul – pay-per-use trucking paperwork, also callable by AI agents",
-    "summary": "Article URL: <a href=\"https://sliphaul.com\">https://sliphaul.com</a>\nComments URL: <a href=\"https://news.ycombinator.com",
-    "link": "https://sliphaul.com",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Anthropic expects self-improving AI to arrive by next summer",
-    "original_title": "Anthropic expects self-improving AI to arrive by next summer",
-    "summary": "Article URL: <a href=\"https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7\">https://www.ft.com/content/ae669e",
-    "link": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Best AI Certification Programs for Beginners (2027)",
-    "original_title": "Best AI Certification Programs for Beginners (2027)",
-    "summary": "Article URL: <a href=\"https://upperclasscareer.com/20-best-ai-certification-programs-for-beginners-to-get-in-2027/\">http",
-    "link": "https://upperclasscareer.com/20-best-ai-certification-programs-for-beginners-to-get-in-2027/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "The Nuclear Death Horse: How to Stop the AI Apocalypse with One Weird Trick",
-    "original_title": "The Nuclear Death Horse: How to Stop the AI Apocalypse with One Weird Trick",
-    "summary": "Article URL: <a href=\"https://www.thebulwark.com/p/the-nuclear-death-horse\">https://www.thebulwark.com/p/the-nuclear-dea",
-    "link": "https://www.thebulwark.com/p/the-nuclear-death-horse",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "The Depth Tax: How Looped Language Models Spend Recurrence Across Languages",
-    "original_title": "The Depth Tax: How Looped Language Models Spend Recurrence Across Languages",
-    "summary": "Looped language models reuse one block of layers a variable number of times, so the depth each token receives can be rai",
-    "link": "https://tldr.takara.ai/p/2612.35043",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
-    "original_title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
-    "summary": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-t",
-    "link": "https://tldr.takara.ai/p/2612.35406",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
-    "original_title": "Testing the Test Oracles of Enterprise Agents: An Execution-Grounded Audit of EnterpriseOps-Gym",
-    "summary": "Do the SQL checks in EnterpriseOps-Gym capture what enterprise users ask agents to do, and how do errors in those checks",
-    "link": "https://tldr.takara.ai/p/2612.35219",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Minimax Limits of Adaptive Averaging and Batching in SGD",
-    "original_title": "Minimax Limits of Adaptive Averaging and Batching in SGD",
-    "summary": "Averaging SGD checkpoints can improve on the last iterate, while larger batches reduce gradient noise but consume more s",
-    "link": "https://tldr.takara.ai/p/2612.34814",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Are Well-Trained Surrogates Optimal? Rethinking the Surrogate Role with Instability for Unlearnable Examples",
-    "original_title": "Are Well-Trained Surrogates Optimal? Rethinking the Surrogate Role with Instability for Unlearnable Examples",
-    "summary": "Unlearnable Examples (UEs) aim to protect data from unauthorized model training by injecting imperceptible perturbations",
-    "link": "https://tldr.takara.ai/p/2612.33967",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates",
-    "original_title": "NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates",
-    "summary": "Personalized dietary analysis requires accurate nutrition estimation together with consideration of individual needs and",
-    "link": "https://tldr.takara.ai/p/2612.35468",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
-    "original_title": "From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging",
-    "summary": "Thermal surrogates accelerate chiplet design, but developing them requires researchers to decide which models to build, ",
-    "link": "https://tldr.takara.ai/p/2612.34105",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion",
-    "original_title": "Sparse Hotspot Readouts for Early Seed Triage in Text-to-Video Diffusion",
-    "summary": "Text-to-video (T2V) diffusion models exhibit large seed-dependent quality variation, and the standard best-of-\n  workflo",
-    "link": "https://tldr.takara.ai/p/2612.34419",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1797964731,
-    "date_str": "12-22 18:38"
-  },
-  {
-    "title": "腾势Z9S预售，迪迪虾也要上车了",
-    "original_title": "腾势Z9S预售，迪迪虾也要上车了",
-    "summary": "纯电续航1100km",
-    "link": "https://www.qbitai.com/2026/12/518830.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
   }
 ]

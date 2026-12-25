@@ -1,5 +1,115 @@
 [
   {
+    "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+    "original_title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+    "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+    "link": "https://www.qbitai.com/2026/12/519396.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798172095,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "original_title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+    "summary": "方言也没问题",
+    "link": "https://www.qbitai.com/2026/12/519374.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798172095,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+    "original_title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+    "summary": "17个Agent，自己把婚结了、娃养了",
+    "link": "https://www.qbitai.com/2026/12/519354.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798172095,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "AITA – AI Tax Act",
+    "original_title": "AITA – AI Tax Act",
+    "summary": "As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending of",
+    "link": "https://news.ycombinator.com/item?id=51046028",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "original_title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "summary": "Article URL: <a href=\"https://github.com/2501224066/yolo-ai\">https://github.com/2501224066/yolo-ai</a>\nComments URL: <a ",
+    "link": "https://github.com/2501224066/yolo-ai",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "Santa is in town with gifts, resetting Gemini quota on Antigravity",
+    "original_title": "Santa is in town with gifts, resetting Gemini quota on Antigravity",
+    "summary": "Article URL: <a href=\"https://twitter.com/_mohansolo/status/2136233307503525904\">https://twitter.com/_mohansolo/status/2",
+    "link": "https://twitter.com/_mohansolo/status/2136233307503525904",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "Show HN: Read what AI said about a company you know",
+    "original_title": "Show HN: Read what AI said about a company you know",
+    "summary": "Article URL: <a href=\"https://app.broadcastwell.com/named\">https://app.broadcastwell.com/named</a>\nComments URL: <a href",
+    "link": "https://app.broadcastwell.com/named",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "A photo transcription benchmark for AI",
+    "original_title": "A photo transcription benchmark for AI",
+    "summary": "Article URL: <a href=\"https://sielen.me/a-photo-transcription-benchmark-for-ai/\">https://sielen.me/a-photo-transcription",
+    "link": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "Show HN: Have your AI create a plan to",
+    "original_title": "Show HN: Have your AI create a plan to",
+    "summary": "Build a recommendation engine to discover HN users with similar favorites using vector embeddings.\n<hr />\nComments URL: ",
+    "link": "https://news.ycombinator.com/item?id=51045614",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+    "original_title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+    "summary": "Article URL: <a href=\"https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier\">https://essays.johnloeber.com/p",
+    "link": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
+    "title": "Somebody: Humans Replace AI",
+    "original_title": "Somebody: Humans Replace AI",
+    "summary": "Article URL: <a href=\"https://fake-ai.online/\">https://fake-ai.online/</a>\nComments URL: <a href=\"https://news.ycombinat",
+    "link": "https://fake-ai.online/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798172098,
+    "date_str": "12-25 04:14"
+  },
+  {
     "title": "Teach AI Unconditional Love",
     "original_title": "Teach AI Unconditional Love",
     "summary": "Article URL: <a href=\"https://arunc.dev/essays/teach-ai-unconditional-love/\">https://arunc.dev/essays/teach-ai-unconditi",
@@ -1087,116 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-    "original_title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-    "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-    "link": "https://www.qbitai.com/2026/12/518786.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "5系报价跌破23万？！宝马降价降出热搜了",
-    "original_title": "5系报价跌破23万？！宝马降价降出热搜了",
-    "summary": "宝马紧急回应",
-    "link": "https://www.qbitai.com/2026/12/518770.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-    "original_title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-    "summary": "Token 用得起，也用得放心",
-    "link": "https://www.qbitai.com/2026/12/518764.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-    "original_title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-    "summary": "本来只是查个小漏洞，结果一路追到了1996年",
-    "link": "https://www.qbitai.com/2026/12/518752.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-    "original_title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-    "summary": "奥特曼&#038;达里奥专属小情歌笑拉了",
-    "link": "https://www.qbitai.com/2026/12/518730.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
-    "original_title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/12/518713.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-    "original_title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
-    "summary": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
-    "link": "https://www.qbitai.com/2026/12/518701.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1797937041,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "Hacker News sentiment towards AI labs",
-    "original_title": "Hacker News sentiment towards AI labs",
-    "summary": "Article URL: <a href=\"https://www.adriankrebs.ch/hn-lab-sentiment\">https://www.adriankrebs.ch/hn-lab-sentiment</a>\nComme",
-    "link": "https://www.adriankrebs.ch/hn-lab-sentiment",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797937046,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
-    "original_title": "The Legal Risks Posed by AI Agents Accessing Bank Accounts",
-    "summary": "Article URL: <a href=\"https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accoun",
-    "link": "https://law-and-economy.law.columbia.edu/content/legal-risks-posed-ai-agents-accessing-bank-accounts",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797937046,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
-    "original_title": "Show HN: A deterministic anomaly detector for nondeterministic AI agents",
-    "summary": "Article URL: <a href=\"https://kyde.com/demo/\">https://kyde.com/demo/</a>\nComments URL: <a href=\"https://news.ycombinator",
-    "link": "https://kyde.com/demo/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797937046,
-    "date_str": "12-22 10:57"
-  },
-  {
-    "title": "Does Software Architecture Still Matter When AI Writes All the Code",
-    "original_title": "Does Software Architecture Still Matter When AI Writes All the Code",
-    "summary": "Article URL: <a href=\"https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-co",
-    "link": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1797937046,
     "date_str": "12-22 10:57"
   }
 ]

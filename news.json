@@ -1,5 +1,85 @@
 [
   {
+    "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+    "original_title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
+    "summary": "Article URL: <a href=\"https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html\">https://www.cnbc.com/2026/12/21/ama",
+    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
+    "title": "Can AI Do Your Taxes? Not Quite Yet",
+    "original_title": "Can AI Do Your Taxes? Not Quite Yet",
+    "summary": "Article URL: <a href=\"https://blog.colelabs.dev/posts/irs-solving-part1/\">https://blog.colelabs.dev/posts/irs-solving-pa",
+    "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
+    "title": "Generative AI, 9 years ago",
+    "original_title": "Generative AI, 9 years ago",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=ECtdDr007Ao\">https://www.youtube.com/watch?v=ECtdDr007Ao</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=ECtdDr007Ao",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
+    "title": "What 25,000 visiters taught an 80-year-old about building with AI",
+    "original_title": "What 25,000 visiters taught an 80-year-old about building with AI",
+    "summary": "Article URL: <a href=\"https://wisdomtable.ai/story.html\">https://wisdomtable.ai/story.html</a>\nComments URL: <a href=\"ht",
+    "link": "https://wisdomtable.ai/story.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
+    "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+    "original_title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+    "summary": "Kite is an ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a ",
+    "link": "https://github.com/addisonhuddy/kite",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
+    "title": "Interview with Depressed AI PM 2026",
+    "original_title": "Interview with Depressed AI PM 2026",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=gSd9tSn4i3s\">https://www.youtube.com/watch?v=gSd9tSn4i3s</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
+    "title": "How Coding with AI Made Me a Dumber Software Engineer",
+    "original_title": "How Coding with AI Made Me a Dumber Software Engineer",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=WHIRZWgNsHo\">https://www.youtube.com/watch?v=WHIRZWgNsHo</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
+    "title": "Shot in Training to Sovereign Defense AI [video]",
+    "original_title": "Shot in Training to Sovereign Defense AI [video]",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=dtqK4oeLp70\">https://www.youtube.com/watch?v=dtqK4oeLp70</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=dtqK4oeLp70",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798327163,
+    "date_str": "12-26 23:19"
+  },
+  {
     "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
     "original_title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
     "summary": "从精准归因到能力演进",
@@ -1117,86 +1197,6 @@
     "source": "Hacker News AI",
     "category": "极客热议",
     "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Material-Informed Agentic Framework for Unified STEM Image Restoration",
-    "original_title": "Material-Informed Agentic Framework for Unified STEM Image Restoration",
-    "summary": "Atomic-resolution scanning transmission electron microscopy (STEM) images often suffer from coupled degradations, includ",
-    "link": "https://tldr.takara.ai/p/2612.36403",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage",
-    "original_title": "A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage",
-    "summary": "Large-scale probabilistic adequacy studies, particularly chronological simulations, are computationally costly, which mo",
-    "link": "https://tldr.takara.ai/p/2612.36325",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Identifying Semantic Changes Across Arbitrary Resolutions",
-    "original_title": "Identifying Semantic Changes Across Arbitrary Resolutions",
-    "summary": "Remote sensing semantic change detection (SCD) aims to simultaneously identify changed regions and recognize their seman",
-    "link": "https://tldr.takara.ai/p/2612.36230",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
-    "original_title": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
-    "summary": "Visual retrieval has to work under severe nuisance more and more often, where changes in sensor, viewpoint or modality a",
-    "link": "https://tldr.takara.ai/p/2612.37547",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "A Centered Convex $Q$-Formulation and Primal-Dual First-Order Methods for Robust MDPs",
-    "original_title": "A Centered Convex $Q$-Formulation and Primal-Dual First-Order Methods for Robust MDPs",
-    "summary": "Convex formulations of entropy-regularized robust Markov decision processes can be difficult to solve numerically when s",
-    "link": "https://tldr.takara.ai/p/2612.36835",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
-    "original_title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
-    "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a sing",
-    "link": "https://tldr.takara.ai/p/2612.36067",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization",
-    "original_title": "Certifying Physics-Informed Surrogates for PDE-Constrained Optimization",
-    "summary": "Physics-informed neural surrogates can reduce the cost of PDE-constrained optimization, but an optimizer itself can driv",
-    "link": "https://tldr.takara.ai/p/2612.36920",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue",
-    "original_title": "CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue",
-    "summary": "Speech language models have made substantial progress in spoken interaction, yet adapting response content and vocal del",
-    "link": "https://tldr.takara.ai/p/2612.36528",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798045154,
     "date_str": "12-23 16:59"
   }
 ]

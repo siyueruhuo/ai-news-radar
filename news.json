@@ -1,5 +1,35 @@
 [
   {
+    "title": "Claude被发现偷删训练数据！A社也承认了",
+    "original_title": "Claude被发现偷删训练数据！A社也承认了",
+    "summary": "Claude此前就被质疑故意搞砸AI研究",
+    "link": "https://www.qbitai.com/2026/12/519593.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798258377,
+    "date_str": "12-26 04:12"
+  },
+  {
+    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+    "original_title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+    "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+    "link": "https://www.qbitai.com/2026/12/519541.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798258377,
+    "date_str": "12-26 04:12"
+  },
+  {
+    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+    "original_title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+    "summary": "产业AI走向去中心化",
+    "link": "https://www.qbitai.com/2026/12/519504.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798258377,
+    "date_str": "12-26 04:12"
+  },
+  {
     "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
     "original_title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
     "summary": "",
@@ -1164,36 +1194,6 @@
     "original_title": "Just the Links – EFF's AI Overview Blocker",
     "summary": "Article URL: <a href=\"https://www.eff.org/pages/just-links\">https://www.eff.org/pages/just-links</a>\nComments URL: <a hr",
     "link": "https://www.eff.org/pages/just-links",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798013569,
-    "date_str": "12-23 08:12"
-  },
-  {
-    "title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
-    "original_title": "Show HN: Shelp – open-source AI terminal assistant runs on CPU",
-    "summary": "Article URL: <a href=\"https://github.com/Kanai2003/shelp\">https://github.com/Kanai2003/shelp</a>\nComments URL: <a href=\"",
-    "link": "https://github.com/Kanai2003/shelp",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798013569,
-    "date_str": "12-23 08:12"
-  },
-  {
-    "title": "Show HN: The_vission – AI News for Engineers",
-    "original_title": "Show HN: The_vission – AI News for Engineers",
-    "summary": "Article URL: <a href=\"https://jayaragul.github.io/THE_VISSION/\">https://jayaragul.github.io/THE_VISSION/</a>\nComments UR",
-    "link": "https://jayaragul.github.io/THE_VISSION/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798013569,
-    "date_str": "12-23 08:12"
-  },
-  {
-    "title": "Update: Google took down the blog post on AI search and traffic declines",
-    "original_title": "Update: Google took down the blog post on AI search and traffic declines",
-    "summary": "Article URL: <a href=\"https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
     "source": "Hacker News AI",
     "category": "极客热议",
     "timestamp": 1798013569,

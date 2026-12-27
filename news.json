@@ -1,5 +1,85 @@
 [
   {
+    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+    "original_title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+    "summary": "AI正式进入许愿创作时代",
+    "link": "https://www.qbitai.com/2026/12/519794.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
+    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "original_title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "summary": "神经网络只是通向AGI的「脚手架」吗？",
+    "link": "https://www.qbitai.com/2026/12/519778.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
+    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+    "original_title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+    "summary": "终极目标是亲手下架Claude Code",
+    "link": "https://www.qbitai.com/2026/12/519770.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
+    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+    "original_title": "原来OpenAI找到了数学猜想的万能钥匙！",
+    "summary": "张量的欧几里得几何",
+    "link": "https://www.qbitai.com/2026/12/519757.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
+    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+    "original_title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+    "summary": "一场AI之外的创业潮，已悄然展开",
+    "link": "https://www.qbitai.com/2026/12/519737.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
+    "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+    "original_title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+    "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+    "link": "https://www.qbitai.com/2026/12/519715.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
+    "title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "original_title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "summary": "OpenAI要办学校了。",
+    "link": "https://www.qbitai.com/2026/12/519708.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
+    "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+    "original_title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+    "summary": "AI的数据供给，也要拼工业化",
+    "link": "https://www.qbitai.com/2026/12/519693.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798368898,
+    "date_str": "12-27 10:54"
+  },
+  {
     "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
     "original_title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
     "summary": "Article URL: <a href=\"https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html\">https://www.cnbc.com/2026/12/21/ama",
@@ -1117,86 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1798045148,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "227,187 damaged LLM streams through my SSE parser: one bug found and fixed",
-    "original_title": "227,187 damaged LLM streams through my SSE parser: one bug found and fixed",
-    "summary": "Article URL: <a href=\"https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-",
-    "link": "https://github.com/ShatteredSovereign/sovereign-llm-stream-parsers/blob/main/docs/benchmarks/2026-12-21-stream-stress/report.md",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Saudi banks restrict overseas access amid AI-driven cyber threats",
-    "original_title": "Saudi banks restrict overseas access amid AI-driven cyber threats",
-    "summary": "Article URL: <a href=\"https://english.ajel.sa/business/jdfm7d2yh\">https://english.ajel.sa/business/jdfm7d2yh</a>\nComment",
-    "link": "https://english.ajel.sa/business/jdfm7d2yh",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Reflections on PMF and AI Startups",
-    "original_title": "Reflections on PMF and AI Startups",
-    "summary": "Article URL: <a href=\"https://www.doctormarket.fit/p/50-reflections-on-pmf-and-ai-startups\">https://www.doctormarket.fit",
-    "link": "https://www.doctormarket.fit/p/50-reflections-on-pmf-and-ai-startups",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-    "original_title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-    "summary": "Article URL: <a href=\"https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b\">https://www.ft.com/content/0698c2",
-    "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "The Era of Cheap Tech Is Over. AI Is Only Part of the Story",
-    "original_title": "The Era of Cheap Tech Is Over. AI Is Only Part of the Story",
-    "summary": "Article URL: <a href=\"https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3\">http",
-    "link": "https://www.wsj.com/tech/the-era-of-cheap-tech-is-over-ai-is-only-part-of-the-story-ed959ad3",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "The Ideological Totalism of AI Eschatology",
-    "original_title": "The Ideological Totalism of AI Eschatology",
-    "summary": "Article URL: <a href=\"https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&amp;r=9333390\">https://muse.jhu.edu",
-    "link": "https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&r=9333390",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "I've created a fork of SDL fixing ~1600 bugs with AI",
-    "original_title": "I've created a fork of SDL fixing ~1600 bugs with AI",
-    "summary": "Article URL: <a href=\"https://twitter.com/supahvee1234/status/2135771012478472305\">https://twitter.com/supahvee1234/stat",
-    "link": "https://twitter.com/supahvee1234/status/2135771012478472305",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "Do you hate LLM crawlers? Here's how to block them using traefik",
-    "original_title": "Do you hate LLM crawlers? Here's how to block them using traefik",
-    "summary": "Article URL: <a href=\"https://yeldirium.de/2026/09/20/traefik-block-llm-crawlers/index.html\">https://yeldirium.de/2026/0",
-    "link": "https://yeldirium.de/2026/09/20/traefik-block-llm-crawlers/index.html",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798045153,
     "date_str": "12-23 16:59"
   }
 ]

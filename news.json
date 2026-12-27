@@ -1,5 +1,165 @@
 [
   {
+    "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
+    "original_title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
+    "summary": "Article URL: <a href=\"https://twitter.com/mahimaica/status/2136670868042326197\">https://twitter.com/mahimaica/status/213",
+    "link": "https://twitter.com/mahimaica/status/2136670868042326197",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "Large AI data centers reach 100 MW in a median of 2.5 years",
+    "original_title": "Large AI data centers reach 100 MW in a median of 2.5 years",
+    "summary": "Article URL: <a href=\"https://epoch.ai/data-insights/ai-data-center-build-times\">https://epoch.ai/data-insights/ai-data-",
+    "link": "https://epoch.ai/data-insights/ai-data-center-build-times",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+    "original_title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
+    "summary": "A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new ",
+    "link": "https://news.ycombinator.com/item?id=51076089",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "I put AI in a Soviet toy car",
+    "original_title": "I put AI in a Soviet toy car",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=6ObvhGhQrnI\">https://www.youtube.com/watch?v=6ObvhGhQrnI</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=6ObvhGhQrnI",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "LLM-Written Transformers for Long Algorithmic Reasoning",
+    "original_title": "LLM-Written Transformers for Long Algorithmic Reasoning",
+    "summary": "Article URL: <a href=\"https://github.com/mbzuai-oryx/LoopedWSP\">https://github.com/mbzuai-oryx/LoopedWSP</a>\nComments UR",
+    "link": "https://github.com/mbzuai-oryx/LoopedWSP",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "Quisling AI Devs",
+    "original_title": "Quisling AI Devs",
+    "summary": "Article URL: <a href=\"https://kolektiva.social/@LeftistLawyer/117859236972552656\">https://kolektiva.social/@LeftistLawye",
+    "link": "https://kolektiva.social/@LeftistLawyer/117859236972552656",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "AI agent swarm and a terminated 18-year family YouTube archive",
+    "original_title": "AI agent swarm and a terminated 18-year family YouTube archive",
+    "summary": "Article URL: <a href=\"https://channel-recovery.apps.grok.bot\">https://channel-recovery.apps.grok.bot</a>\nComments URL: <",
+    "link": "https://channel-recovery.apps.grok.bot",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "The human workforce behind AI",
+    "original_title": "The human workforce behind AI",
+    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=HYo5TSF_TR4\">https://www.youtube.com/watch?v=HYo5TSF_TR4</a>\nComme",
+    "link": "https://www.youtube.com/watch?v=HYo5TSF_TR4",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798393379,
+    "date_str": "12-27 17:42"
+  },
+  {
+    "title": "A Pruned Multi-Scale Large-Kernel CNN for Data-Limited Brain Tumor MRI Classification",
+    "original_title": "A Pruned Multi-Scale Large-Kernel CNN for Data-Limited Brain Tumor MRI Classification",
+    "summary": "Medical image classification often requires capturing both fine-grained lesion characteristics and long-range contextual",
+    "link": "https://tldr.takara.ai/p/2612.38628",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
+    "title": "Spatial Supervision from Reference Masks for 3D Hippocampal Segmentation under Limited Training Budgets",
+    "original_title": "Spatial Supervision from Reference Masks for 3D Hippocampal Segmentation under Limited Training Budgets",
+    "summary": "Hippocampal segmentation supports measurements of structure size and shape, but expert annotations are costly and three-",
+    "link": "https://tldr.takara.ai/p/2612.39278",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
+    "title": "Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning",
+    "original_title": "Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning",
+    "summary": "Group-in-Group Policy Optimization (GiGPO) improves credit assignment in reinforcement learning for LLM agents by compar",
+    "link": "https://tldr.takara.ai/p/2612.36829",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
+    "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+    "original_title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+    "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques ",
+    "link": "https://tldr.takara.ai/p/2612.39708",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "original_title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the",
+    "link": "https://tldr.takara.ai/p/2612.34628",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
+    "title": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
+    "original_title": "Detecting Hallucinations on the Fly with Ensembles of Linear Probes",
+    "summary": "Automatically detecting hallucinations in large language models (LLMs) is essential for the reliability and safety of AI",
+    "link": "https://tldr.takara.ai/p/2612.34542",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
+    "title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
+    "original_title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
+    "summary": "Activation steering modifies model behavior at inference time using directions extracted from internal representations. ",
+    "link": "https://tldr.takara.ai/p/2612.36266",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
+    "title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
+    "original_title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
+    "summary": "Open small language models can turn shop-floor text into a knowledge graph inside the plant, usually grounded by the dom",
+    "link": "https://tldr.takara.ai/p/2612.34915",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798393380,
+    "date_str": "12-27 17:43"
+  },
+  {
     "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
     "original_title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
     "summary": "AI正式进入许愿创作时代",
@@ -1038,165 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1798086901,
     "date_str": "12-24 04:35"
-  },
-  {
-    "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
-    "original_title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
-    "summary": "Article URL: <a href=\"https://www.calcalistech.com/ctechnews/article/cn64e4wv6\">https://www.calcalistech.com/ctechnews/a",
-    "link": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
-  },
-  {
-    "title": "Ask HN: What do you do while waiting for AI to finish its output?",
-    "original_title": "Ask HN: What do you do while waiting for AI to finish its output?",
-    "summary": "When working on a project, an AI agent may take tens of minutes to hours or even days to complete.During this time, I ca",
-    "link": "https://news.ycombinator.com/item?id=51032957",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
-  },
-  {
-    "title": "Partners in thought: AI helps humans search through memory",
-    "original_title": "Partners in thought: AI helps humans search through memory",
-    "summary": "Article URL: <a href=\"https://www.fchampalimaud.org/news/partners-thought-ai-helps-humans-search-through-memory\">https:/",
-    "link": "https://www.fchampalimaud.org/news/partners-thought-ai-helps-humans-search-through-memory",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
-  },
-  {
-    "title": "An astonishing year in AI (Welch Labs) [video]",
-    "original_title": "An astonishing year in AI (Welch Labs) [video]",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=CPYJvyDx9QE\">https://www.youtube.com/watch?v=CPYJvyDx9QE</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=CPYJvyDx9QE",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
-  },
-  {
-    "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
-    "original_title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
-    "summary": "Article URL: <a href=\"https://models.bggpt.ai/blog/bggpt-4-release-en/\">https://models.bggpt.ai/blog/bggpt-4-release-en/",
-    "link": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
-  },
-  {
-    "title": "Time to start saying sorry to GPT",
-    "original_title": "Time to start saying sorry to GPT",
-    "summary": "Article URL: <a href=\"https://twitter.com/Figure_robot/status/2135405145169047564\">https://twitter.com/Figure_robot/stat",
-    "link": "https://twitter.com/Figure_robot/status/2135405145169047564",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
-  },
-  {
-    "title": "AI flags 250k cancer research papers as fake",
-    "original_title": "AI flags 250k cancer research papers as fake",
-    "summary": "Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/07/260714225538.htm\">https://www.sciencedaily.com/relea",
-    "link": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "Who Tests the Frontier AI Labs? What We Know",
-    "original_title": "Who Tests the Frontier AI Labs? What We Know",
-    "summary": "Article URL: <a href=\"https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators\">https://cleverhack.com/who-tests",
-    "link": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "Can you ask an LLM to fool Pangram?",
-    "original_title": "Can you ask an LLM to fool Pangram?",
-    "summary": "Article URL: <a href=\"https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/\">https://blog.enlyth.com/posts/can-",
-    "link": "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "Chinese pen giant uses AI to oversee workers' tasks",
-    "original_title": "Chinese pen giant uses AI to oversee workers' tasks",
-    "summary": "Article URL: <a href=\"https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/\">https://heavytechas",
-    "link": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
-    "original_title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
-    "summary": "I want to donate to an organisation or initiative that genuinely cares about keeping open-source/open-weight AI accessib",
-    "link": "https://news.ycombinator.com/item?id=51029625",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
-    "original_title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
-    "summary": "Article URL: <a href=\"https://github.com/Scalerize/InfiniteGpu\">https://github.com/Scalerize/InfiniteGpu</a>\nComments UR",
-    "link": "https://github.com/Scalerize/InfiniteGpu",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "AI Developer Warnings [Comic]",
-    "original_title": "AI Developer Warnings [Comic]",
-    "summary": "Article URL: <a href=\"https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23\">https://bsky.app/profile/mindf",
-    "link": "https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "Ford used AI for its bronco safety testing. 2 people died",
-    "original_title": "Ford used AI for its bronco safety testing. 2 people died",
-    "summary": "Article URL: <a href=\"https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-",
-    "link": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798064965,
-    "date_str": "12-23 22:29"
-  },
-  {
-    "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-    "original_title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-    "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-    "link": "https://www.qbitai.com/2026/12/519073.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798045148,
-    "date_str": "12-23 16:59"
-  },
-  {
-    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-    "original_title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-    "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-    "link": "https://www.qbitai.com/2026/12/519067.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798045148,
-    "date_str": "12-23 16:59"
   }
 ]

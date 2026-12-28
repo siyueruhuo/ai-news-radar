@@ -1,5 +1,165 @@
 [
   {
+    "title": "Weight-space pruning: LLM agents prune models by editing weights",
+    "original_title": "Weight-space pruning: LLM agents prune models by editing weights",
+    "summary": "Article URL: <a href=\"https://research.bioscope.ai/posts/agentic-weight-space-pruning/\">https://research.bioscope.ai/pos",
+    "link": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+    "original_title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+    "summary": "Article URL: <a href=\"https://github.com/Aligned-Institute/owasp-llm-procurement-checklist\">https://github.com/Aligned-I",
+    "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Ask HN: What are you building with LLM?",
+    "original_title": "Ask HN: What are you building with LLM?",
+    "summary": "While there is a great amount of new software produced with slop, LLM also enabled us to build custom software for perso",
+    "link": "https://news.ycombinator.com/item?id=51093465",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+    "original_title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
+    "summary": "Article URL: <a href=\"https://github.com/SOCRAMbt/AI-OFFICE\">https://github.com/SOCRAMbt/AI-OFFICE</a>\nComments URL: <a ",
+    "link": "https://github.com/SOCRAMbt/AI-OFFICE",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Ask HN: What's the #1 thing bio folks don't get about AI?",
+    "original_title": "Ask HN: What's the #1 thing bio folks don't get about AI?",
+    "summary": "If you are an AI folk working on AI x Bio, what’s the #1 thing bio folks don’t get about AI?PS: The opposite was discuss",
+    "link": "https://news.ycombinator.com/item?id=51093231",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Are biological systems more intelligent than AI?",
+    "original_title": "Are biological systems more intelligent than AI?",
+    "summary": "Article URL: <a href=\"https://arxiv.org/abs/2405.02325\">https://arxiv.org/abs/2405.02325</a>\nComments URL: <a href=\"http",
+    "link": "https://arxiv.org/abs/2405.02325",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "2026 was the year that AI changed security forever",
+    "original_title": "2026 was the year that AI changed security forever",
+    "summary": "Article URL: <a href=\"https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/\">http",
+    "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Why AI Permitting Isn't Speeding Up Construction (Yet)",
+    "original_title": "Why AI Permitting Isn't Speeding Up Construction (Yet)",
+    "summary": "Article URL: <a href=\"https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-const",
+    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment",
+    "original_title": "Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment",
+    "summary": "Deploying LLM agents often requires selecting responses that are helpful and meet relevant safety requirements. Approach",
+    "link": "https://tldr.takara.ai/p/2612.38706",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "What Really Changes When a Language Model Unlearns a Skill?",
+    "original_title": "What Really Changes When a Language Model Unlearns a Skill?",
+    "summary": "When a language model unlearns a skill, an incorrect answer may reflect three distinct mechanisms: a failure to activate",
+    "link": "https://tldr.takara.ai/p/2612.40214",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+    "original_title": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+    "summary": "Pointwise neural rerankers are widely deployed for their O(N) inference efficiency, yet learning them effectively involv",
+    "link": "https://tldr.takara.ai/p/2612.36574",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+    "original_title": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Looping",
+    "summary": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding ",
+    "link": "https://tldr.takara.ai/p/2612.39586",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "HALBench: Evaluating Agents on a French Live Scholarly API",
+    "original_title": "HALBench: Evaluating Agents on a French Live Scholarly API",
+    "summary": "Questions about research papers, such as how many conference papers a laboratory published in a period, need complete pa",
+    "link": "https://tldr.takara.ai/p/2612.34938",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation",
+    "original_title": "Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation",
+    "summary": "Search-query moderation requires a model to distinguish harmful requests from legitimate searches in just a few words an",
+    "link": "https://tldr.takara.ai/p/2612.34794",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+    "original_title": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+    "summary": "LLM agents read emails, files, and web pages that an attacker can write, and a hidden instruction can make the agent act",
+    "link": "https://tldr.takara.ai/p/2612.36015",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
+    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "original_title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "summary": "We introduce \\textbf{Hy-World 3}, a multimodal world model that systematically advances Hy-World 2 toward high-resolutio",
+    "link": "https://tldr.takara.ai/p/2612.34622",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798489978,
+    "date_str": "12-28 20:32"
+  },
+  {
     "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
     "original_title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
     "summary": "巨头集体拉闸",
@@ -1038,165 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1798141526,
     "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Agentic AI running nonstop for less than $5 a month",
-    "original_title": "Agentic AI running nonstop for less than $5 a month",
-    "summary": "Article URL: <a href=\"https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-mon",
-    "link": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Local LLM Leaderboard",
-    "original_title": "Local LLM Leaderboard",
-    "summary": "Article URL: <a href=\"https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard\">https://huggingface.co/spaces/OpenE",
-    "link": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "I'm an engineering student designing a chip with AI and zero fab experience",
-    "original_title": "I'm an engineering student designing a chip with AI and zero fab experience",
-    "summary": "Hi HN, I'm an engineering student, so I wanted to make a project related to my field with using AI, so I started to look",
-    "link": "https://news.ycombinator.com/item?id=51041382",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
-    "original_title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
-    "summary": "Article URL: <a href=\"https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271\">https://www.cbc.ca/n",
-    "link": "https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Show HN: AI-moderated space for sharing anti-AI opinions",
-    "original_title": "Show HN: AI-moderated space for sharing anti-AI opinions",
-    "summary": "A fun, cynical space where AI generates anti-AI opinions or judges those submitted by humans.I'm not against AI. I'm a s",
-    "link": "https://whyaiisbad.com/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-    "original_title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-    "summary": "Article URL: <a href=\"https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/\">https://www.theatl",
-    "link": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
-    "original_title": "LFBx: A Fluency Benchmark from Post-Edits and Synthetic Distractors for 23 European Languages",
-    "summary": "We introduce the Multilingual Lingsoft Fluency Benchmark (LFBx), which tests whether models identify the most fluent con",
-    "link": "https://tldr.takara.ai/p/2612.38906",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-    "original_title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-    "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at c",
-    "link": "https://tldr.takara.ai/p/2612.39625",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Optimal Spend Perturbation for Campaign Budget Allocation",
-    "original_title": "Optimal Spend Perturbation for Campaign Budget Allocation",
-    "summary": "An advertising budget allocator must learn how each campaign's value responds to spend as these responses drift over tim",
-    "link": "https://tldr.takara.ai/p/2612.38547",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "The Price of Noise in Online Imitation Learning",
-    "original_title": "The Price of Noise in Online Imitation Learning",
-    "summary": "An expert can teach by example even if it makes mistakes. In online imitation learning, the learner attempts the task an",
-    "link": "https://tldr.takara.ai/p/2612.38141",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
-    "original_title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
-    "summary": "Crop calendars are central to agricultural planning, but they are difficult for visual document QA because tables, figur",
-    "link": "https://tldr.takara.ai/p/2612.38426",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
-    "original_title": "M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition",
-    "summary": "Micro-expression recognition (MER) requires capturing subtle facial movements with low computational cost and providing ",
-    "link": "https://tldr.takara.ai/p/2612.39371",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
-    "original_title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
-    "summary": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a ",
-    "link": "https://tldr.takara.ai/p/2612.39258",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
-    "original_title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
-    "summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learn",
-    "link": "https://tldr.takara.ai/p/2612.39656",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798141527,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-    "original_title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-    "summary": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会",
-    "link": "https://www.qbitai.com/2026/12/519330.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-    "original_title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-    "summary": "亮出中国版“AI联合科学家”",
-    "link": "https://www.qbitai.com/2026/12/519324.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
   }
 ]

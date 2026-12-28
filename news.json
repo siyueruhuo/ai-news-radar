@@ -1,5 +1,85 @@
 [
   {
+    "title": "REST API for AI agents to delegate real-world tasks to human proxies",
+    "original_title": "REST API for AI agents to delegate real-world tasks to human proxies",
+    "summary": "Article URL: <a href=\"https://proxysack.ai/for-developers\">https://proxysack.ai/for-developers</a>\nComments URL: <a href",
+    "link": "https://proxysack.ai/for-developers",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
+    "title": "Skill for leveraging Claude to save money on Flux.ai PCB design",
+    "original_title": "Skill for leveraging Claude to save money on Flux.ai PCB design",
+    "summary": "Article URL: <a href=\"https://github.com/chrissnell/flux-pcb-design\">https://github.com/chrissnell/flux-pcb-design</a>\nC",
+    "link": "https://github.com/chrissnell/flux-pcb-design",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
+    "title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
+    "original_title": "John Ioannidis: AI is generating \"false, fraudulent and fake\" medical research",
+    "summary": "Article URL: <a href=\"https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research",
+    "link": "https://iai.tv/articles/john-ioannidis-ai-is-generating-false-fraudulent-and-fake-medical-research-auid-3703",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
+    "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+    "original_title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+    "summary": "Article URL: <a href=\"https://study1central.pages.dev/\">https://study1central.pages.dev/</a>\nComments URL: <a href=\"http",
+    "link": "https://study1central.pages.dev/",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
+    "title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+    "original_title": "BurnGuard – a local circuit breaker for runaway AI coding agent spend",
+    "summary": "Article URL: <a href=\"https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL\">https://burnguard.app.workbuddy.host/?",
+    "link": "https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
+    "title": "How hospitals are integrating AI while trying to protect privacy",
+    "original_title": "How hospitals are integrating AI while trying to protect privacy",
+    "summary": "Article URL: <a href=\"https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581\">https://www",
+    "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
+    "title": "Indian courts have more than 50M pending cases – can AI help?",
+    "original_title": "Indian courts have more than 50M pending cases – can AI help?",
+    "summary": "Article URL: <a href=\"https://www.bbc.com/news/articles/cj93rx4wy4dro\">https://www.bbc.com/news/articles/cj93rx4wy4dro</",
+    "link": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
+    "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+    "original_title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+    "summary": "Article URL: <a href=\"https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-j",
+    "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+    "source": "Hacker News AI",
+    "category": "极客热议",
+    "timestamp": 1798422862,
+    "date_str": "12-28 01:54"
+  },
+  {
     "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
     "original_title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
     "summary": "Article URL: <a href=\"https://twitter.com/mahimaica/status/2136670868042326197\">https://twitter.com/mahimaica/status/213",
@@ -1118,85 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1798117516,
     "date_str": "12-24 13:05"
-  },
-  {
-    "title": "Can an AI learn what to remember without seeing the questions?",
-    "original_title": "Can an AI learn what to remember without seeing the questions?",
-    "summary": "Article URL: <a href=\"https://arxiv.org/abs/2612.37536\">https://arxiv.org/abs/2612.37536</a>\nComments URL: <a href=\"http",
-    "link": "https://arxiv.org/abs/2612.37536",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
-    "original_title": "By 2029, some of China's top AI models will likely be trained without Nvidia",
-    "summary": "Article URL: <a href=\"https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models\">https://www.the-substrate.ne",
-    "link": "https://www.the-substrate.net/p/by-2029-some-of-chinas-top-ai-models",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
-    "original_title": "Show HN: OpenNöe – A memory layer for all MCP agents and AI-native teams",
-    "summary": "As a developer, I had a difficult time changing AI tools while continuing my project's context and records. So I decided",
-    "link": "https://opennoe.com/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "The Muggles Who Never Left – AI allows fans to roam inside Harry Potter's world",
-    "original_title": "The Muggles Who Never Left – AI allows fans to roam inside Harry Potter's world",
-    "summary": "Article URL: <a href=\"https://www.vulture.com/article/harry-potter-fans-are-using-ai-to-make-their-own-hogwarts.html\">ht",
-    "link": "https://www.vulture.com/article/harry-potter-fans-are-using-ai-to-make-their-own-hogwarts.html",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "Use Several AI Accounts in Claude Code Without Mixing Them Up",
-    "original_title": "Use Several AI Accounts in Claude Code Without Mixing Them Up",
-    "summary": "Article URL: <a href=\"https://sergentanguc.com/blog/aystack-one-port-many-ai-accounts/\">https://sergentanguc.com/blog/ay",
-    "link": "https://sergentanguc.com/blog/aystack-one-port-many-ai-accounts/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "Show HN: FindChats – Local Cmd+K Search Across ChatGPT, Claude, and Gemini",
-    "original_title": "Show HN: FindChats – Local Cmd+K Search Across ChatGPT, Claude, and Gemini",
-    "summary": "Article URL: <a href=\"https://getfindchats.com/\">https://getfindchats.com/</a>\nComments URL: <a href=\"https://news.ycomb",
-    "link": "https://getfindchats.com/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
-    "original_title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
-    "summary": "Article URL: <a href=\"https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks\">https://www.rameznaam.com/p/ant",
-    "link": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
-  },
-  {
-    "title": "LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls",
-    "original_title": "LLM that 96% more efficient and uses only 2.5W for 100 wps, ditches matmuls",
-    "summary": "Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-effi",
-    "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798086901,
-    "date_str": "12-24 04:35"
   }
 ]

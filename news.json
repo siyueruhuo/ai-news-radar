@@ -1,5 +1,85 @@
 [
   {
+    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+    "original_title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+    "summary": "巨头集体拉闸",
+    "link": "https://www.qbitai.com/2026/12/519945.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
+    "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+    "original_title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+    "summary": "成本节省率最高达66.5%",
+    "link": "https://www.qbitai.com/2026/12/519915.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
+    "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+    "original_title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+    "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+    "link": "https://www.qbitai.com/2026/12/519897.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
+    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "original_title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+    "link": "https://www.qbitai.com/2026/12/519893.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
+    "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+    "original_title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+    "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+    "link": "https://www.qbitai.com/2026/12/519889.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
+    "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+    "original_title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+    "summary": "6天时间，从弱BSD干到强BSD",
+    "link": "https://www.qbitai.com/2026/12/519877.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
+    "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+    "original_title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/519851.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
+    "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+    "original_title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/519825.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798449170,
+    "date_str": "12-28 09:12"
+  },
+  {
     "title": "REST API for AI agents to delegate real-world tasks to human proxies",
     "original_title": "REST API for AI agents to delegate real-world tasks to human proxies",
     "summary": "Article URL: <a href=\"https://proxysack.ai/for-developers\">https://proxysack.ai/for-developers</a>\nComments URL: <a href",
@@ -1117,86 +1197,6 @@
     "source": "量子位",
     "category": "国内前沿",
     "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-    "original_title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-    "summary": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-    "link": "https://www.qbitai.com/2026/12/519301.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-    "original_title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-    "summary": "售价20万元一台",
-    "link": "https://www.qbitai.com/2026/12/519293.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "Claude Code之父自曝已告别命令行",
-    "original_title": "Claude Code之父自曝已告别命令行",
-    "summary": "95%任务在云端运行",
-    "link": "https://www.qbitai.com/2026/12/519147.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-    "original_title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-    "summary": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-    "link": "https://www.qbitai.com/2026/12/519232.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-    "original_title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-    "summary": "",
-    "link": "https://www.qbitai.com/2026/12/519214.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-    "original_title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-    "summary": "AI办公四强浮出水面。",
-    "link": "https://www.qbitai.com/2026/12/519165.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798117509,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "Massively Collaborative Mathematics in the AI Era",
-    "original_title": "Massively Collaborative Mathematics in the AI Era",
-    "summary": "Article URL: <a href=\"https://arxiv.org/abs/2612.38135\">https://arxiv.org/abs/2612.38135</a>\nComments URL: <a href=\"http",
-    "link": "https://arxiv.org/abs/2612.38135",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
-    "date_str": "12-24 13:05"
-  },
-  {
-    "title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
-    "original_title": "AI threatens security online, but these Cold War broadcasts remain uncrackable",
-    "summary": "Article URL: <a href=\"https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-sta",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798117516,
     "date_str": "12-24 13:05"
   }
 ]

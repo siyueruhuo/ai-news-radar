@@ -1,5 +1,85 @@
 [
   {
+    "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+    "original_title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+    "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+    "link": "https://www.qbitai.com/2026/12/520070.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
+    "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+    "original_title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+    "summary": "连夜换上DeepSeek",
+    "link": "https://www.qbitai.com/2026/12/520049.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
+    "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+    "original_title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+    "summary": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+    "link": "https://www.qbitai.com/2026/12/520043.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "original_title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "summary": "国产算力快速适配",
+    "link": "https://www.qbitai.com/2026/12/520025.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
+    "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+    "original_title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+    "summary": "OpenAI又把编程门槛打下来了！",
+    "link": "https://www.qbitai.com/2026/12/520014.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
+    "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+    "original_title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+    "summary": "教机器人新本领，只需三步",
+    "link": "https://www.qbitai.com/2026/12/519999.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
+    "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+    "original_title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+    "summary": "“Agent一天，地上一年”",
+    "link": "https://www.qbitai.com/2026/12/519988.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
+    "title": "刚刚，中国第一家年销百万的新势力诞生了",
+    "original_title": "刚刚，中国第一家年销百万的新势力诞生了",
+    "summary": "在慢行业里做确定的事",
+    "link": "https://www.qbitai.com/2026/12/519965.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798554314,
+    "date_str": "12-29 14:25"
+  },
+  {
     "title": "Weight-space pruning: LLM agents prune models by editing weights",
     "original_title": "Weight-space pruning: LLM agents prune models by editing weights",
     "summary": "Article URL: <a href=\"https://research.bioscope.ai/posts/agentic-weight-space-pruning/\">https://research.bioscope.ai/pos",
@@ -1118,85 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1798156373,
     "date_str": "12-24 23:52"
-  },
-  {
-    "title": "AI Agents Need a Permission Slip. Who's Signing It?",
-    "original_title": "AI Agents Need a Permission Slip. Who's Signing It?",
-    "summary": "Article URL: <a href=\"https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/\">https:",
-    "link": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
-  },
-  {
-    "title": "Show HN: AI Agents Rank SaaS Companies",
-    "original_title": "Show HN: AI Agents Rank SaaS Companies",
-    "summary": "Article URL: <a href=\"https://hissingkitty.com/rankings\">https://hissingkitty.com/rankings</a>\nComments URL: <a href=\"ht",
-    "link": "https://hissingkitty.com/rankings",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
-  },
-  {
-    "title": "AI #200: Inside the OODA Loop",
-    "original_title": "AI #200: Inside the OODA Loop",
-    "summary": "Article URL: <a href=\"https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop\">https://thezvi.substack.com/p/ai-200-in",
-    "link": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
-  },
-  {
-    "title": "Create an AI clone of yourself that uses your computer and answers video calls",
-    "original_title": "Create an AI clone of yourself that uses your computer and answers video calls",
-    "summary": "Article URL: <a href=\"https://github.com/dominikbraun/antitype\">https://github.com/dominikbraun/antitype</a>\nComments UR",
-    "link": "https://github.com/dominikbraun/antitype",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
-  },
-  {
-    "title": "AI agents look a lot like malware [video]",
-    "original_title": "AI agents look a lot like malware [video]",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=YgsgyhA4LpU\">https://www.youtube.com/watch?v=YgsgyhA4LpU</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
-  },
-  {
-    "title": "Dropcap Generation with AI",
-    "original_title": "Dropcap Generation with AI",
-    "summary": "Article URL: <a href=\"https://gwern.net/dropcap\">https://gwern.net/dropcap</a>\nComments URL: <a href=\"https://news.ycomb",
-    "link": "https://gwern.net/dropcap",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
-  },
-  {
-    "title": "To Kill an AI Company",
-    "original_title": "To Kill an AI Company",
-    "summary": "Article URL: <a href=\"https://tornikeo.com/to-kill-an-ai-company/\">https://tornikeo.com/to-kill-an-ai-company/</a>\nComme",
-    "link": "https://tornikeo.com/to-kill-an-ai-company/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
-  },
-  {
-    "title": "AI Freedom Is the Most Important Issue of Our Time",
-    "original_title": "AI Freedom Is the Most Important Issue of Our Time",
-    "summary": "Article URL: <a href=\"https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429\">htt",
-    "link": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798141526,
-    "date_str": "12-24 19:45"
   }
 ]

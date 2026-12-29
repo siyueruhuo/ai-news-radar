@@ -1,5 +1,105 @@
 [
   {
+    "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+    "original_title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+    "summary": "",
+    "link": "https://www.qbitai.com/2026/12/519961.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798581545,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+    "original_title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+    "summary": "工业仿真迎来Scaling新维度",
+    "link": "https://www.qbitai.com/2026/12/519952.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798581545,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "original_title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+    "summary": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automa",
+    "link": "https://tldr.takara.ai/p/2612.45266",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+    "original_title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+    "summary": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, lea",
+    "link": "https://tldr.takara.ai/p/2612.44586",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
+    "original_title": "Universal machine learning electron density with a field-conditioned equivariant reciprocal-space neural operator",
+    "summary": "A universal machine learning model of the electron density, the central quantity of density functional theory, requires ",
+    "link": "https://tldr.takara.ai/p/2612.44902",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials",
+    "original_title": "PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials",
+    "summary": "Inspecting continuous surveillance video streams imposes two competing demands: high-frequency temporal prioritization t",
+    "link": "https://tldr.takara.ai/p/2612.44094",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+    "original_title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+    "summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoni",
+    "link": "https://tldr.takara.ai/p/2612.45386",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+    "original_title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+    "summary": "Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time ",
+    "link": "https://tldr.takara.ai/p/2612.45092",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers",
+    "original_title": "TreeStack: Bounded-State Tree Verification for Language Models with Recurrent Layers",
+    "summary": "Tree-structured speculative decoding can improve token acceptance over linear chains by verifying branching continuation",
+    "link": "https://tldr.takara.ai/p/2612.44947",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
+    "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+    "original_title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+    "summary": "Synthetic benchmarks for tool-using LLM agents are usually filtered by a validator, and the share of accepted items is r",
+    "link": "https://tldr.takara.ai/p/2612.44534",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798581552,
+    "date_str": "12-29 21:59"
+  },
+  {
     "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
     "original_title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
     "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
@@ -1098,105 +1198,5 @@
     "category": "国内前沿",
     "timestamp": 1798172095,
     "date_str": "12-25 04:14"
-  },
-  {
-    "title": "AITA – AI Tax Act",
-    "original_title": "AITA – AI Tax Act",
-    "summary": "As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending of",
-    "link": "https://news.ycombinator.com/item?id=51046028",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
-    "original_title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
-    "summary": "Article URL: <a href=\"https://github.com/2501224066/yolo-ai\">https://github.com/2501224066/yolo-ai</a>\nComments URL: <a ",
-    "link": "https://github.com/2501224066/yolo-ai",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "Santa is in town with gifts, resetting Gemini quota on Antigravity",
-    "original_title": "Santa is in town with gifts, resetting Gemini quota on Antigravity",
-    "summary": "Article URL: <a href=\"https://twitter.com/_mohansolo/status/2136233307503525904\">https://twitter.com/_mohansolo/status/2",
-    "link": "https://twitter.com/_mohansolo/status/2136233307503525904",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "Show HN: Read what AI said about a company you know",
-    "original_title": "Show HN: Read what AI said about a company you know",
-    "summary": "Article URL: <a href=\"https://app.broadcastwell.com/named\">https://app.broadcastwell.com/named</a>\nComments URL: <a href",
-    "link": "https://app.broadcastwell.com/named",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "A photo transcription benchmark for AI",
-    "original_title": "A photo transcription benchmark for AI",
-    "summary": "Article URL: <a href=\"https://sielen.me/a-photo-transcription-benchmark-for-ai/\">https://sielen.me/a-photo-transcription",
-    "link": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "Show HN: Have your AI create a plan to",
-    "original_title": "Show HN: Have your AI create a plan to",
-    "summary": "Build a recommendation engine to discover HN users with similar favorites using vector embeddings.\n<hr />\nComments URL: ",
-    "link": "https://news.ycombinator.com/item?id=51045614",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
-    "original_title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
-    "summary": "Article URL: <a href=\"https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier\">https://essays.johnloeber.com/p",
-    "link": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "Somebody: Humans Replace AI",
-    "original_title": "Somebody: Humans Replace AI",
-    "summary": "Article URL: <a href=\"https://fake-ai.online/\">https://fake-ai.online/</a>\nComments URL: <a href=\"https://news.ycombinat",
-    "link": "https://fake-ai.online/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798172098,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "Teach AI Unconditional Love",
-    "original_title": "Teach AI Unconditional Love",
-    "summary": "Article URL: <a href=\"https://arunc.dev/essays/teach-ai-unconditional-love/\">https://arunc.dev/essays/teach-ai-unconditi",
-    "link": "https://arunc.dev/essays/teach-ai-unconditional-love/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
-  },
-  {
-    "title": "What to Do with Our AI Rage?",
-    "original_title": "What to Do with Our AI Rage?",
-    "summary": "Article URL: <a href=\"https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/\">https://www.techdirt.com/2026/12",
-    "link": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798156373,
-    "date_str": "12-24 23:52"
   }
 ]

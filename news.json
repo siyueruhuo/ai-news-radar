@@ -1,5 +1,155 @@
 [
   {
+    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+    "original_title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+    "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+    "link": "https://www.qbitai.com/2026/12/520243.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798657015,
+    "date_str": "12-30 18:56"
+  },
+  {
+    "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "original_title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "summary": "10余款新品齐发，开发者突破100万",
+    "link": "https://www.qbitai.com/2026/12/520127.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798657015,
+    "date_str": "12-30 18:56"
+  },
+  {
+    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+    "original_title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+    "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+    "link": "https://www.qbitai.com/2026/12/520116.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798657015,
+    "date_str": "12-30 18:56"
+  },
+  {
+    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+    "original_title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+    "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+    "link": "https://www.qbitai.com/2026/12/520106.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798657015,
+    "date_str": "12-30 18:56"
+  },
+  {
+    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "original_title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+    "link": "https://www.qbitai.com/2026/12/520099.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798657015,
+    "date_str": "12-30 18:56"
+  },
+  {
+    "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+    "original_title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+    "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+    "link": "https://www.qbitai.com/2026/12/520088.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798657015,
+    "date_str": "12-30 18:56"
+  },
+  {
+    "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+    "original_title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+    "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+    "link": "https://www.qbitai.com/2026/12/520085.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798657015,
+    "date_str": "12-30 18:56"
+  },
+  {
+    "title": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+    "original_title": "Beyond the Chief Complaint: Learning to Ask What Matters for Diagnosis",
+    "summary": "Before a medical visit, a patient asks an AI assistant, \"What could this be, and can it wait?\" Both answers may hinge on",
+    "link": "https://tldr.takara.ai/p/2612.46587",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
+    "title": "The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models",
+    "original_title": "The Camera That Never Moved: How Wrong Focal Lengths Create False Motion in Feed-Forward 3D Models",
+    "summary": "When a camera on a tripod zooms in, a feed-forward 3D model estimates that the camera moved forward. Such models predict",
+    "link": "https://tldr.takara.ai/p/2612.46169",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
+    "title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+    "original_title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+    "summary": "Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether l",
+    "link": "https://tldr.takara.ai/p/2612.46279",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
+    "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+    "original_title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+    "summary": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB me",
+    "link": "https://tldr.takara.ai/p/2612.47041",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
+    "title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+    "original_title": "Generative AI and Customer Service Performance: Field Evidence from Automation and Augmentation at Scale",
+    "summary": "Generative Artificial Intelligence (GenAI) is increasingly entering customer service through two organizational configur",
+    "link": "https://tldr.takara.ai/p/2612.45694",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
+    "title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+    "original_title": "Can Embodied Agents Proactively Take Socially Appropriate Actions?",
+    "summary": "General-purpose robots in homes share space with people whose behavior may call for a response, so the robots should act",
+    "link": "https://tldr.takara.ai/p/2612.46056",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
+    "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+    "original_title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+    "summary": "Anticipating scene evolution can improve autonomous driving, but predicting complete future representations may devote m",
+    "link": "https://tldr.takara.ai/p/2612.46243",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
+    "title": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+    "original_title": "Multimodal Machine Learning Fusion: Error Analysis for Neural Networks with General Activation Functions and Local Spline Basis",
+    "summary": "Multimodal machine learning combines information from different sources to make predictions. In many scientific applicat",
+    "link": "https://tldr.takara.ai/p/2612.45877",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798657020,
+    "date_str": "12-30 18:57"
+  },
+  {
     "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
     "original_title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
     "summary": "",
@@ -1048,155 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1798203394,
     "date_str": "12-25 12:56"
-  },
-  {
-    "title": "A better way to secure LLM agents",
-    "original_title": "A better way to secure LLM agents",
-    "summary": "Article URL: <a href=\"https://computronium.causalens.com/blog/actions-not-keys\">https://computronium.causalens.com/blog/",
-    "link": "https://computronium.causalens.com/blog/actions-not-keys",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
-    "original_title": "Show HN: Ephem – Windows AI agent monitor and panic switch (Rust, ETW/WFP)",
-    "summary": "Article URL: <a href=\"https://github.com/ZainYoussef/Ephem\">https://github.com/ZainYoussef/Ephem</a>\nComments URL: <a hr",
-    "link": "https://github.com/ZainYoussef/Ephem",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
-    "original_title": "Bitter Lesson-proof primitives for trustworthy AI agents",
-    "summary": "Article URL: <a href=\"https://pydantic.dev/articles/trustworthy-agent-primitives\">https://pydantic.dev/articles/trustwor",
-    "link": "https://pydantic.dev/articles/trustworthy-agent-primitives",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "More AI requires more mathematicians",
-    "original_title": "More AI requires more mathematicians",
-    "summary": "Article URL: <a href=\"https://www.science.org/doi/10.1126/science.aen5026\">https://www.science.org/doi/10.1126/science.a",
-    "link": "https://www.science.org/doi/10.1126/science.aen5026",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
-    "original_title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
-    "summary": "World-action models (WAMs) mostly use future prediction as a training signal and report limited benefit from imagining t",
-    "link": "https://tldr.takara.ai/p/2612.40588",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
-    "original_title": "Deconstructing Selective Full-Parameter LLM Post-Training:ZeRO-2 State Integrity, Prefix Cost Laws, and When Static Masks Suffice",
-    "summary": "Freezing transformer blocks accelerates full-parameter LLM post-training without altering architectures or inference, ye",
-    "link": "https://tldr.takara.ai/p/2612.40610",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
-    "original_title": "CPE: Certified Partial Execution for Consensus-Based Program Selection",
-    "summary": "Selecting a program from language-model samples can require thousands of program-test executions after generation has fi",
-    "link": "https://tldr.takara.ai/p/2612.40978",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
-    "original_title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
-    "summary": "We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel p",
-    "link": "https://tldr.takara.ai/p/2612.40356",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
-    "original_title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
-    "summary": "A central problem in time series anomaly detection is how to define an anomaly. Existing methods typically define anomal",
-    "link": "https://tldr.takara.ai/p/2612.40863",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
-    "original_title": "Miss-Rate-Oriented Candidate Scoring for Human Trajectory Prediction",
-    "summary": "In human trajectory prediction, multiple candidate trajectories are generated to represent multimodal futures, and each ",
-    "link": "https://tldr.takara.ai/p/2612.40600",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
-    "original_title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
-    "summary": "Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over dire",
-    "link": "https://tldr.takara.ai/p/2612.41138",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
-    "original_title": "Ask2Attack: Manipulating LLM Tool Selection through Self-Reported Preferences",
-    "summary": "When selecting among functionally equivalent tools, large language models (LLMs) rely heavily on tool descriptions, maki",
-    "link": "https://tldr.takara.ai/p/2612.40575",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798203394,
-    "date_str": "12-25 12:56"
-  },
-  {
-    "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-    "original_title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-    "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-    "link": "https://www.qbitai.com/2026/12/519396.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798172095,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-    "original_title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-    "summary": "方言也没问题",
-    "link": "https://www.qbitai.com/2026/12/519374.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798172095,
-    "date_str": "12-25 04:14"
-  },
-  {
-    "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-    "original_title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-    "summary": "17个Agent，自己把婚结了、娃养了",
-    "link": "https://www.qbitai.com/2026/12/519354.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798172095,
-    "date_str": "12-25 04:14"
   }
 ]

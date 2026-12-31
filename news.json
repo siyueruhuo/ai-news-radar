@@ -1,5 +1,85 @@
 [
   {
+    "title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
+    "original_title": "Patronus: Lighting as Geometric Supervision for 3D Gaussian Splatting",
+    "summary": "While substantial work targets unreliable geometry in 3D Gaussian Splatting (3DGS), lighting is rarely used as geometric",
+    "link": "https://tldr.takara.ai/p/2612.47729",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
+    "title": "Flow Map Credit Assignment for Diffusion Reinforcement Learning",
+    "original_title": "Flow Map Credit Assignment for Diffusion Reinforcement Learning",
+    "summary": "Online reinforcement learning aligns diffusion and flow models to terminal rewards, but accurate step-level credit assig",
+    "link": "https://tldr.takara.ai/p/2612.48168",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
+    "title": "Refit or Average? Joint and Separate Ridge Fits on the Same Randomly Grown Trees",
+    "original_title": "Refit or Average? Joint and Separate Ridge Fits on the Same Randomly Grown Trees",
+    "summary": "Take K trees and all their nodes. One can fit the values of all nodes together, by a single ridge regression, or fit eac",
+    "link": "https://tldr.takara.ai/p/2612.48316",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
+    "title": "Cross-Statistic Conditional Feature Transport and Uncertainty-Marginalized Fusion for Incomplete Retinal OCT",
+    "original_title": "Cross-Statistic Conditional Feature Transport and Uncertainty-Marginalized Fusion for Incomplete Retinal OCT",
+    "summary": "Retinal optical coherence tomography (OCT) classifiers frequently face incomplete spatial observations. Missing regions ",
+    "link": "https://tldr.takara.ai/p/2612.48884",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
+    "title": "Attention Harness: An Intrinsic Dashboard for Monitoring Visual Reasoning",
+    "original_title": "Attention Harness: An Intrinsic Dashboard for Monitoring Visual Reasoning",
+    "summary": "Reliable visual reasoning requires a model to keep its evolving reasoning aligned with image evidence. Yet, as generatio",
+    "link": "https://tldr.takara.ai/p/2612.47852",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
+    "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+    "original_title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+    "summary": "Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adv",
+    "link": "https://tldr.takara.ai/p/2612.47508",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
+    "title": "An AI Emulator of State-of-the-Art Climate Models with Increased Agilities",
+    "original_title": "An AI Emulator of State-of-the-Art Climate Models with Increased Agilities",
+    "summary": "Climate projections from Earth system models remain computationally expensive, limiting exploration of emission scenario",
+    "link": "https://tldr.takara.ai/p/2612.48496",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
+    "title": "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
+    "original_title": "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
+    "summary": "This work proposes a hybrid approach that combines Physics and Artificial Intelligence (AI) for cloud cover nowcasting. ",
+    "link": "https://tldr.takara.ai/p/2612.48250",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798738825,
+    "date_str": "12-31 17:40"
+  },
+  {
     "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
     "original_title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
     "summary": "",
@@ -1118,85 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1798287429,
     "date_str": "12-26 12:17"
-  },
-  {
-    "title": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
-    "original_title": "Learning Hamiltonian dynamics on graphs with unobserved nodes",
-    "summary": "Physics-informed machine learning is a common approach for learning dynamical physical systems from data, since incorpor",
-    "link": "https://tldr.takara.ai/p/2612.36737",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798287429,
-    "date_str": "12-26 12:17"
-  },
-  {
-    "title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
-    "original_title": "Less Precision, Less Forgetting: How Weight Precision Shapes Skill Retention During LLM Fine-Tuning",
-    "summary": "Fine-tuning teaches a language model new skills, but often at the cost of forgetting old ones. Existing approaches to re",
-    "link": "https://tldr.takara.ai/p/2612.39602",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798287429,
-    "date_str": "12-26 12:17"
-  },
-  {
-    "title": "Soft Metrics: Continuous Relaxations of ChrF, BLEU, and ROUGE",
-    "original_title": "Soft Metrics: Continuous Relaxations of ChrF, BLEU, and ROUGE",
-    "summary": "Automatic surface-level metrics such as ChrF, BLEU, and ROUGE are widely used to measure the text output quality. Howeve",
-    "link": "https://tldr.takara.ai/p/2612.34587",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798287429,
-    "date_str": "12-26 12:17"
-  },
-  {
-    "title": "Seeing Through Corneal Reflections: Open-Vocabulary Object Recognition from Corneal Imagery",
-    "original_title": "Seeing Through Corneal Reflections: Open-Vocabulary Object Recognition from Corneal Imagery",
-    "summary": "The human cornea naturally reflects the surrounding scene, providing an unobtrusive modality for ambient perception. How",
-    "link": "https://tldr.takara.ai/p/2612.34491",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798287429,
-    "date_str": "12-26 12:17"
-  },
-  {
-    "title": "SLoHa: A 4D Human Locomotion Dataset of Scene-constrained Large-object Handling via a Democratic Data Acquisition Solution",
-    "original_title": "SLoHa: A 4D Human Locomotion Dataset of Scene-constrained Large-object Handling via a Democratic Data Acquisition Solution",
-    "summary": "Carrying large objects through cluttered environments is an important capability for robots in daily assistance, logisti",
-    "link": "https://tldr.takara.ai/p/2612.36192",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798287429,
-    "date_str": "12-26 12:17"
-  },
-  {
-    "title": "Homogenization Without Repetition in Verifiable LLM Post-Training",
-    "original_title": "Homogenization Without Repetition in Verifiable LLM Post-Training",
-    "summary": "Homogenization and knowledge collapse persist in large language models even when answers are valid and distinct. A model",
-    "link": "https://tldr.takara.ai/p/2612.34832",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798287429,
-    "date_str": "12-26 12:17"
-  },
-  {
-    "title": "Claude被发现偷删训练数据！A社也承认了",
-    "original_title": "Claude被发现偷删训练数据！A社也承认了",
-    "summary": "Claude此前就被质疑故意搞砸AI研究",
-    "link": "https://www.qbitai.com/2026/12/519593.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798258377,
-    "date_str": "12-26 04:12"
-  },
-  {
-    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-    "original_title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-    "summary": "6.3 Astra薅羊毛，薅了个寂寞",
-    "link": "https://www.qbitai.com/2026/12/519541.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798258377,
-    "date_str": "12-26 04:12"
   }
 ]

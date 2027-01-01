@@ -1,5 +1,85 @@
 [
   {
+    "title": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
+    "original_title": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
+    "summary": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), whi",
+    "link": "https://tldr.takara.ai/p/2612.50431",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
+    "title": "Size Matters in Anomaly Detection, Especially for Small Defects",
+    "original_title": "Size Matters in Anomaly Detection, Especially for Small Defects",
+    "summary": "Trained and training-free anomaly detectors alike almost always use a $28 \\times 28$ patch grid inherited from default b",
+    "link": "https://tldr.takara.ai/p/2612.49941",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
+    "title": "Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems",
+    "original_title": "Reproducibility and Model Evaluation Practices in Machine Learning Research on Building Energy Systems",
+    "summary": "Machine learning (ML) is widely used in research on building energy systems, but little is known about reproducibility a",
+    "link": "https://tldr.takara.ai/p/2612.50230",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
+    "title": "Rather Than Enforcing Gaussianity, Optimize Noise with Muon",
+    "original_title": "Rather Than Enforcing Gaussianity, Optimize Noise with Muon",
+    "summary": "We show that pretrained generators do not need Gaussian noise, and that what does break them leads noise optimization to",
+    "link": "https://tldr.takara.ai/p/2612.50115",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
+    "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+    "original_title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+    "summary": "When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exac",
+    "link": "https://tldr.takara.ai/p/2612.50984",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
+    "title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+    "original_title": "RoboLesson: Closing the Learning Loop for Robot-Use Agents via Adaptive Curricula",
+    "summary": "Improving the end-to-end task performance of robot-use agents requires scalable ways to learn from interactions. Simulat",
+    "link": "https://tldr.takara.ai/p/2612.50057",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
+    "title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+    "original_title": "TimesFM-Picker: Seismic Phase Picking With a General-Purpose Time-Series Foundation Model",
+    "summary": "Deep-learning phase pickers are typically trained from scratch on large labeled seismogram archives and often lose accur",
+    "link": "https://tldr.takara.ai/p/2612.50713",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
+    "title": "Smaller Classifiers, Same Decisions: When Does Compression Save Work?",
+    "original_title": "Smaller Classifiers, Same Decisions: When Does Compression Save Work?",
+    "summary": "Small classifiers often make yes-or-no decisions inside software, for example whether a comment should be reviewed. Stor",
+    "link": "https://tldr.takara.ai/p/2612.50670",
+    "source": "HuggingFace Papers",
+    "category": "开源论文",
+    "timestamp": 1798813322,
+    "date_str": "01-01 14:22"
+  },
+  {
     "title": "这年头具身大模型的就业面，属实有点广了啊…",
     "original_title": "这年头具身大模型的就业面，属实有点广了啊…",
     "summary": "模型能力用于新的行业作业任务",
@@ -1118,85 +1198,5 @@
     "category": "开源论文",
     "timestamp": 1798393380,
     "date_str": "12-27 17:43"
-  },
-  {
-    "title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
-    "original_title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
-    "summary": "Activation steering modifies model behavior at inference time using directions extracted from internal representations. ",
-    "link": "https://tldr.takara.ai/p/2612.36266",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798393380,
-    "date_str": "12-27 17:43"
-  },
-  {
-    "title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
-    "original_title": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
-    "summary": "Open small language models can turn shop-floor text into a knowledge graph inside the plant, usually grounded by the dom",
-    "link": "https://tldr.takara.ai/p/2612.34915",
-    "source": "HuggingFace Papers",
-    "category": "开源论文",
-    "timestamp": 1798393380,
-    "date_str": "12-27 17:43"
-  },
-  {
-    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-    "original_title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-    "summary": "AI正式进入许愿创作时代",
-    "link": "https://www.qbitai.com/2026/12/519794.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
-  },
-  {
-    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-    "original_title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-    "summary": "神经网络只是通向AGI的「脚手架」吗？",
-    "link": "https://www.qbitai.com/2026/12/519778.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
-  },
-  {
-    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-    "original_title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-    "summary": "终极目标是亲手下架Claude Code",
-    "link": "https://www.qbitai.com/2026/12/519770.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
-  },
-  {
-    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-    "original_title": "原来OpenAI找到了数学猜想的万能钥匙！",
-    "summary": "张量的欧几里得几何",
-    "link": "https://www.qbitai.com/2026/12/519757.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
-  },
-  {
-    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-    "original_title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-    "summary": "一场AI之外的创业潮，已悄然展开",
-    "link": "https://www.qbitai.com/2026/12/519737.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
-  },
-  {
-    "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-    "original_title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-    "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
-    "link": "https://www.qbitai.com/2026/12/519715.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
   }
 ]

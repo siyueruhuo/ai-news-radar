@@ -1,5 +1,75 @@
 [
   {
+    "title": "这年头具身大模型的就业面，属实有点广了啊…",
+    "original_title": "这年头具身大模型的就业面，属实有点广了啊…",
+    "summary": "模型能力用于新的行业作业任务",
+    "link": "https://www.qbitai.com/2026/12/520408.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798779505,
+    "date_str": "01-01 04:58"
+  },
+  {
+    "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+    "original_title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+    "summary": "「我们真是一群弱智。」",
+    "link": "https://www.qbitai.com/2026/12/520409.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798779505,
+    "date_str": "01-01 04:58"
+  },
+  {
+    "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+    "original_title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+    "summary": "唐诗、宋词、元曲、明清小说、AI短剧。",
+    "link": "https://www.qbitai.com/2026/12/520392.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798779505,
+    "date_str": "01-01 04:58"
+  },
+  {
+    "title": "清华三兄弟：Skydive还需要更本质的创新",
+    "original_title": "清华三兄弟：Skydive还需要更本质的创新",
+    "summary": "时空稀疏视觉大模型XeeAGI，面世了",
+    "link": "https://www.qbitai.com/2026/12/520348.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798779505,
+    "date_str": "01-01 04:58"
+  },
+  {
+    "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+    "original_title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+    "summary": "连10后都进命题组了",
+    "link": "https://www.qbitai.com/2026/12/520322.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798779505,
+    "date_str": "01-01 04:58"
+  },
+  {
+    "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+    "original_title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+    "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+    "link": "https://www.qbitai.com/2026/12/520317.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798779505,
+    "date_str": "01-01 04:58"
+  },
+  {
+    "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+    "original_title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+    "summary": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+    "link": "https://www.qbitai.com/2026/12/520306.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798779505,
+    "date_str": "01-01 04:58"
+  },
+  {
     "title": "CoolMaths AI",
     "original_title": "CoolMaths AI",
     "summary": "Article URL: <a href=\"https://coolmaths.ai/\">https://coolmaths.ai/</a>\nComments URL: <a href=\"https://news.ycombinator.c",
@@ -1128,75 +1198,5 @@
     "category": "国内前沿",
     "timestamp": 1798368898,
     "date_str": "12-27 10:54"
-  },
-  {
-    "title": "OpenAI要办学校了，年薪270万招六边形校长",
-    "original_title": "OpenAI要办学校了，年薪270万招六边形校长",
-    "summary": "OpenAI要办学校了。",
-    "link": "https://www.qbitai.com/2026/12/519708.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
-  },
-  {
-    "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-    "original_title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-    "summary": "AI的数据供给，也要拼工业化",
-    "link": "https://www.qbitai.com/2026/12/519693.html",
-    "source": "量子位",
-    "category": "国内前沿",
-    "timestamp": 1798368898,
-    "date_str": "12-27 10:54"
-  },
-  {
-    "title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
-    "original_title": "Amazon strikes AI deal with Instinct, ending ban on outside bots",
-    "summary": "Article URL: <a href=\"https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html\">https://www.cnbc.com/2026/12/21/ama",
-    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798327163,
-    "date_str": "12-26 23:19"
-  },
-  {
-    "title": "Can AI Do Your Taxes? Not Quite Yet",
-    "original_title": "Can AI Do Your Taxes? Not Quite Yet",
-    "summary": "Article URL: <a href=\"https://blog.colelabs.dev/posts/irs-solving-part1/\">https://blog.colelabs.dev/posts/irs-solving-pa",
-    "link": "https://blog.colelabs.dev/posts/irs-solving-part1/",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798327163,
-    "date_str": "12-26 23:19"
-  },
-  {
-    "title": "Generative AI, 9 years ago",
-    "original_title": "Generative AI, 9 years ago",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=ECtdDr007Ao\">https://www.youtube.com/watch?v=ECtdDr007Ao</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=ECtdDr007Ao",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798327163,
-    "date_str": "12-26 23:19"
-  },
-  {
-    "title": "What 25,000 visiters taught an 80-year-old about building with AI",
-    "original_title": "What 25,000 visiters taught an 80-year-old about building with AI",
-    "summary": "Article URL: <a href=\"https://wisdomtable.ai/story.html\">https://wisdomtable.ai/story.html</a>\nComments URL: <a href=\"ht",
-    "link": "https://wisdomtable.ai/story.html",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798327163,
-    "date_str": "12-26 23:19"
-  },
-  {
-    "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
-    "original_title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
-    "summary": "Kite is an ultra-lightweight Kafka CLI inspired by kcat. Designed for agents and humans. Written in Zig. All in about a ",
-    "link": "https://github.com/addisonhuddy/kite",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798327163,
-    "date_str": "12-26 23:19"
   }
 ]

@@ -1,5 +1,75 @@
 [
   {
+    "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+    "original_title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+    "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+    "link": "https://www.qbitai.com/2027/01/520632.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798887709,
+    "date_str": "01-02 11:01"
+  },
+  {
+    "title": "把AI训疯的研究，顶会ICLR给全满分",
+    "original_title": "把AI训疯的研究，顶会ICLR给全满分",
+    "summary": "岁月静好的数据也能训出“降临派”AI。",
+    "link": "https://www.qbitai.com/2027/01/520618.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798887709,
+    "date_str": "01-02 11:01"
+  },
+  {
+    "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+    "original_title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+    "summary": "16张卡单月抠出10万利润",
+    "link": "https://www.qbitai.com/2027/01/520603.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798887709,
+    "date_str": "01-02 11:01"
+  },
+  {
+    "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+    "original_title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+    "summary": "刚道歉又翻车了……",
+    "link": "https://www.qbitai.com/2027/01/520542.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798887709,
+    "date_str": "01-02 11:01"
+  },
+  {
+    "title": "OpenAI也在偷偷回传用户隐私数据……",
+    "original_title": "OpenAI也在偷偷回传用户隐私数据……",
+    "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+    "link": "https://www.qbitai.com/2027/01/520518.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798887709,
+    "date_str": "01-02 11:01"
+  },
+  {
+    "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+    "original_title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+    "summary": "每天摄入的热量少了，身体里的什么变了？",
+    "link": "https://www.qbitai.com/2027/01/520502.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798887709,
+    "date_str": "01-02 11:01"
+  },
+  {
+    "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+    "original_title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+    "summary": "Siri这下怕是真要提前退休了。",
+    "link": "https://www.qbitai.com/2027/01/520456.html",
+    "source": "量子位",
+    "category": "国内前沿",
+    "timestamp": 1798887709,
+    "date_str": "01-02 11:01"
+  },
+  {
     "title": "Reasons to be optimistic about software engineering and AI",
     "original_title": "Reasons to be optimistic about software engineering and AI",
     "summary": "Article URL: <a href=\"https://www.seangoedecke.com/reasons-to-be-optimistic/\">https://www.seangoedecke.com/reasons-to-be",
@@ -1128,75 +1198,5 @@
     "category": "极客热议",
     "timestamp": 1798422862,
     "date_str": "12-28 01:54"
-  },
-  {
-    "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-    "original_title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-    "summary": "Article URL: <a href=\"https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-j",
-    "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798422862,
-    "date_str": "12-28 01:54"
-  },
-  {
-    "title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
-    "original_title": "Show HN: System Design – I Learnt the Voice AI the Hard Way",
-    "summary": "Article URL: <a href=\"https://twitter.com/mahimaica/status/2136670868042326197\">https://twitter.com/mahimaica/status/213",
-    "link": "https://twitter.com/mahimaica/status/2136670868042326197",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798393379,
-    "date_str": "12-27 17:42"
-  },
-  {
-    "title": "Large AI data centers reach 100 MW in a median of 2.5 years",
-    "original_title": "Large AI data centers reach 100 MW in a median of 2.5 years",
-    "summary": "Article URL: <a href=\"https://epoch.ai/data-insights/ai-data-center-build-times\">https://epoch.ai/data-insights/ai-data-",
-    "link": "https://epoch.ai/data-insights/ai-data-center-build-times",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798393379,
-    "date_str": "12-27 17:42"
-  },
-  {
-    "title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
-    "original_title": "Weaponized AI makes cybersecurity my top play in 2027 – investor Rick Heitzmann",
-    "summary": "A tech investor known for his early stakes in Airbnb and Shopify lists cybersecurity as his top play going into the new ",
-    "link": "https://news.ycombinator.com/item?id=51076089",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798393379,
-    "date_str": "12-27 17:42"
-  },
-  {
-    "title": "I put AI in a Soviet toy car",
-    "original_title": "I put AI in a Soviet toy car",
-    "summary": "Article URL: <a href=\"https://www.youtube.com/watch?v=6ObvhGhQrnI\">https://www.youtube.com/watch?v=6ObvhGhQrnI</a>\nComme",
-    "link": "https://www.youtube.com/watch?v=6ObvhGhQrnI",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798393379,
-    "date_str": "12-27 17:42"
-  },
-  {
-    "title": "LLM-Written Transformers for Long Algorithmic Reasoning",
-    "original_title": "LLM-Written Transformers for Long Algorithmic Reasoning",
-    "summary": "Article URL: <a href=\"https://github.com/mbzuai-oryx/LoopedWSP\">https://github.com/mbzuai-oryx/LoopedWSP</a>\nComments UR",
-    "link": "https://github.com/mbzuai-oryx/LoopedWSP",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798393379,
-    "date_str": "12-27 17:42"
-  },
-  {
-    "title": "Quisling AI Devs",
-    "original_title": "Quisling AI Devs",
-    "summary": "Article URL: <a href=\"https://kolektiva.social/@LeftistLawyer/117859236972552656\">https://kolektiva.social/@LeftistLawye",
-    "link": "https://kolektiva.social/@LeftistLawyer/117859236972552656",
-    "source": "Hacker News AI",
-    "category": "极客热议",
-    "timestamp": 1798393379,
-    "date_str": "12-27 17:42"
   }
 ]
